@@ -8,6 +8,7 @@ export const blog = {
     title: 'Suscríbete para recibir novedades',
     description: 'Déjanos tu correo y te avisaremos cuando publiquemos nuevo contenido.',
     placeholder: 'Tu correo electrónico',
+    invalidEmail: 'Escribe un correo válido.',
     submitButton: 'Suscribirme',
     submitting: 'Enviando...',
     successTitle: '¡Listo!',

@@ -1,6 +1,6 @@
 "use client";
 
-import { useTransition } from "react";
+import { useMemo, useTransition } from "react";
 import Link from "next/link";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
@@ -22,11 +22,11 @@ import { useLanguage } from "@/hooks/use-language";
 import { translations } from "@/lib/i18n";
 import { subscribeToNewsletter } from "@/lib/firestore/newsletter";
 
-const newsletterSchema = z.object({
-  email: z.string().email(),
-});
+function createNewsletterSchema(invalidEmail: string) {
+  return z.object({ email: z.string().email({ message: invalidEmail }) });
+}
 
-type NewsletterFormValues = z.infer<typeof newsletterSchema>;
+type NewsletterFormValues = z.infer<ReturnType<typeof createNewsletterSchema>>;
 
 const PRIVACY_LINK_TEXT: Record<"es" | "en", string> = {
   es: "Aviso de Privacidad",
@@ -38,6 +38,7 @@ export default function NewsletterSection() {
   const { toast } = useToast();
   const { language } = useLanguage();
   const t = translations[language].blog.newsletter;
+  const newsletterSchema = useMemo(() => createNewsletterSchema(t.invalidEmail), [t.invalidEmail]);
 
   const form = useForm<NewsletterFormValues>({
     resolver: zodResolver(newsletterSchema),

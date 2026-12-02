@@ -126,7 +126,10 @@ export async function createManualCoupon(formData: FormData) {
   } catch (error) {
     console.error("Error creating manual coupon:", error);
     if (error instanceof z.ZodError) {
-      return { error: "Invalid data provided: " + error.flatten().fieldErrors };
+      const details = error.issues
+        .map((issue) => `${issue.path.join(".") || "form"}: ${issue.message}`)
+        .join("; ");
+      return { error: `Invalid data provided: ${details}` };
     }
     return { error: "Failed to create coupon." };
   }

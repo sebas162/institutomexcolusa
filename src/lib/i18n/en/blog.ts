@@ -8,6 +8,7 @@ export const blog = {
     title: 'Subscribe for updates',
     description: 'Leave us your email and we will let you know when we publish new content.',
     placeholder: 'Your email',
+    invalidEmail: 'Please enter a valid email.',
     submitButton: 'Subscribe',
     submitting: 'Submitting...',
     successTitle: 'All set!',
