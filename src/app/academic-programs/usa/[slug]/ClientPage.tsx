@@ -699,15 +699,15 @@ export default function ClientPage({ slug }: { slug: string }) {
             <CardContent className="pt-6 space-y-4">
               <Button className="w-full btn-modern" size="lg" asChild>
                 <a
-                  href={`https://wa.me/${language === "es" ? "5215566308602" : "14074540524"}${
-                    slug === "mini-lifting-usa"
-                      ? `?text=${encodeURIComponent(
-                          language === "es"
-                            ? `¡Hola! estoy interesado en el ${courseDetails.title} de Colombia`
-                            : `Hello! I would love to receive more information about the ${courseDetails.title} from Colombia`,
-                        )}`
-                      : ""
-                  }`}
+                  href={`https://wa.me/${
+                    language === "es" ? "5215566308602" : "14074540524"
+                  }?text=${encodeURIComponent(
+                    language === "es"
+                      ? slug === "mini-lifting-usa"
+                        ? `¡Hola! estoy interesado en el ${courseDetails.title} de Colombia`
+                        : `Hola, estoy interesado en el ${courseDetails.title} de Estados Unidos`
+                      : `Hello! I would love to receive more information about the ${courseDetails.title} from ${slug === "mini-lifting-usa" ? "Colombia" : "USA"}`,
+                  )}`}
                   target="_blank"
                   rel="noopener noreferrer"
                 >
