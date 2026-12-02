@@ -293,8 +293,8 @@ export default function ClientPage({ slug }: { slug: string }) {
                     language === "es" ? "5215566308602" : "14074540524"
                   }?text=${encodeURIComponent(
                     language === "es"
-                      ? `¡Hola! estoy interesado en el ${courseDetails.title} de México`
-                      : `Hello! I would love to receive more information about the ${courseDetails.title} from Mexico`,
+                      ? `¡Hola! estoy interesado en el ${courseDetails.title} de ${slug === "mini-lifting-techniques" ? "Colombia" : "México"}`
+                      : `Hello! I would love to receive more information about the ${courseDetails.title} from ${slug === "mini-lifting-techniques" ? "Colombia" : "Mexico"}`,
                   )}`;
 
                   return (
@@ -777,8 +777,8 @@ export default function ClientPage({ slug }: { slug: string }) {
                   language === "es" ? "5215566308602" : "14074540524"
                 }?text=${encodeURIComponent(
                   language === "es"
-                    ? `¡Hola! estoy interesado en el ${courseDetails.title} de México`
-                    : `Hello! I would love to receive more information about the course: ${courseDetails.title} from Mexico`,
+                    ? `¡Hola! estoy interesado en el ${courseDetails.title} de ${slug === "mini-lifting-techniques" ? "Colombia" : "México"}`
+                    : `Hello! I would love to receive more information about the course: ${courseDetails.title} from ${slug === "mini-lifting-techniques" ? "Colombia" : "Mexico"}`,
                 )}`;
 
                 return (
