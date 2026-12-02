@@ -778,7 +778,7 @@ export default function ClientPage({ slug }: { slug: string }) {
                 }?text=${encodeURIComponent(
                   language === "es"
                     ? `¡Hola! estoy interesado en el ${courseDetails.title} de ${slug === "mini-lifting-techniques" ? "Colombia" : "México"}`
-                    : `Hello! I would love to receive more information about the course: ${courseDetails.title} from ${slug === "mini-lifting-techniques" ? "Colombia" : "Mexico"}`,
+                    : `Hello! I would love to receive more information about the ${courseDetails.title} from ${slug === "mini-lifting-techniques" ? "Colombia" : "Mexico"}`,
                 )}`;
 
                 return (
