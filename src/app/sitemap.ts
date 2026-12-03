@@ -261,7 +261,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...usaCourses,
     ...mexicoCourses,
     ...colombiaCourses,
-    ...blogListingPage,
+    // El listado del blog solo entra al sitemap cuando hay artículos publicados.
+    ...(posts.length > 0 ? blogListingPage : []),
     ...blogPages,
   ];
 }
