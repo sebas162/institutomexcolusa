@@ -1,6 +1,8 @@
 const nextConfig = {
   trailingSlash: true,
   images: {
+    // Next 16 solo permite quality 75 por defecto; el sitio usa 80 y 95.
+    qualities: [75, 80, 95],
     remotePatterns: [
       {
         protocol: 'https',
