@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 import { translations } from "@/lib/i18n";
 import RootLayoutClient from "./RootLayoutClient";
+import GoogleTag from "@/components/analytics/GoogleTag";
 
 export const metadata: Metadata = {
   title: translations.es.metadata.title,
@@ -99,6 +100,7 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd) }}
         />
         <RootLayoutClient>{children}</RootLayoutClient>
+        <GoogleTag />
       </body>
     </html>
   );
