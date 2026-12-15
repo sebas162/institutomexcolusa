@@ -3,6 +3,7 @@ import "./globals.css";
 import { translations } from "@/lib/i18n";
 import RootLayoutClient from "./RootLayoutClient";
 import GoogleTag from "@/components/analytics/GoogleTag";
+import WhatsAppClickTracker from "@/components/analytics/WhatsAppClickTracker";
 
 export const metadata: Metadata = {
   title: translations.es.metadata.title,
@@ -101,6 +102,7 @@ export default function RootLayout({
         />
         <RootLayoutClient>{children}</RootLayoutClient>
         <GoogleTag />
+        <WhatsAppClickTracker />
       </body>
     </html>
   );

@@ -14,6 +14,7 @@ import Curso3Image from "@/assets/logos-cursos/formacion en linea curso 3.png";
 import Curso4Image from "@/assets/logos-cursos/formacion en linea curso 4.png";
 import Curso5Image from "@/assets/logos-cursos/formacion en linea curso 5.png";
 import HeroFormacionEnLinea from "@/assets/img-heros/hero-formacion-en-linea.webp";
+import { trackWhatsAppClick } from "@/lib/analytics/track";
 // ...existing code...
 
 export default function OnlineTrainingClient() {
@@ -27,6 +28,7 @@ export default function OnlineTrainingClient() {
   ) => {
     event.preventDefault();
     // ...existing code...
+    trackWhatsAppClick(whatsappUrl, `Formación en línea: ${courseName}`);
 
     window.setTimeout(() => {
       window.open(whatsappUrl, "_blank", "noopener,noreferrer");

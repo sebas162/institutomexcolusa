@@ -35,6 +35,7 @@ import LogoUSAVerde from "@/assets/logo-sello-blanco2.png";
 import { resolveHeroImage } from "@/lib/utils/hero-image-resolver";
 import { useAutoPauseVideos } from "@/hooks/use-auto-pause-videos";
 import { useIsMobile } from "@/hooks/use-mobile";
+import { trackWhatsAppClick } from "@/lib/analytics/track";
 
 declare global {
   interface Window {
@@ -302,6 +303,7 @@ export default function ClientPage({ slug }: { slug: string }) {
                       className="w-full btn-modern"
                       size="lg"
                       onClick={() => {
+                        trackWhatsAppClick(whatsappUrl, "Solicitar Información");
                         if (typeof window.fbq === "function") {
                           window.fbq("track", "Lead");
                           console.log("🔥 Lead disparado correctamente");
@@ -786,6 +788,7 @@ export default function ClientPage({ slug }: { slug: string }) {
                     className="w-full btn-modern"
                     size="lg"
                     onClick={() => {
+                      trackWhatsAppClick(whatsappUrl, "Solicitar Información (final móvil)");
                       if (typeof window.fbq === "function") {
                         window.fbq("track", "Lead");
                         console.log("🔥 Lead mobile");
