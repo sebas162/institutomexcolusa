@@ -26,7 +26,6 @@ import {
   navigationMenuContainerStyle,
 } from "@/components/ui/navigation-menu";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
-import { useAuth } from "@/hooks/use-auth";
 import { useLanguage } from "@/hooks/use-language";
 import { translations } from "@/lib/i18n";
 import logo from "@/assets/Logo-USA-Verde.webp";
@@ -146,7 +145,6 @@ function SlidingUnderline({
 export function Navbar() {
   const [open, setOpen] = React.useState(false);
   const [hoverIndex, setHoverIndex] = React.useState<number | null>(null);
-  const { user, loading } = useAuth();
   const pathname = usePathname();
   const { language, setLanguage } = useLanguage();
   const t = translations[language].navbar;
@@ -172,14 +170,6 @@ export function Navbar() {
   };
 
   const isAdminPage = pathname.startsWith("/admin");
-
-  if (loading) {
-    return (
-      <header className="sticky top-0 z-50 w-full border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
-        <div className="container flex h-16 items-center"></div>
-      </header>
-    );
-  }
 
   return (
     <header className="sticky top-0 z-50 w-full border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/80">
