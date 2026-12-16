@@ -143,7 +143,6 @@ const detectLanguageFromIP = async (): Promise<Language> => {
 
 export const LanguageProvider = ({ children }: { children: ReactNode }) => {
   const [language, setLanguageState] = useState<Language>("es");
-  const [isMounted, setIsMounted] = useState(false);
 
   useEffect(() => {
     /**
@@ -171,7 +170,6 @@ export const LanguageProvider = ({ children }: { children: ReactNode }) => {
       // ── Priority 1: explicit user choice ──────────────────────────────────
       if (storedLang && storedMeta?.origin === "user") {
         setLanguageState(storedLang);
-        setIsMounted(true);
         return;
       }
 
@@ -184,7 +182,6 @@ export const LanguageProvider = ({ children }: { children: ReactNode }) => {
           origin: "auto",
           detectedAt: new Date().toISOString(),
         });
-        setIsMounted(true);
         return;
       }
 
@@ -204,8 +201,6 @@ export const LanguageProvider = ({ children }: { children: ReactNode }) => {
           origin: "auto",
           detectedAt: new Date().toISOString(),
         });
-      } finally {
-        setIsMounted(true);
       }
     };
 
@@ -221,11 +216,8 @@ export const LanguageProvider = ({ children }: { children: ReactNode }) => {
     setLanguageState(lang);
   };
 
-  // Avoid hydration mismatch: render nothing until client-side init is complete
-  if (!isMounted) {
-    return null;
-  }
-
+  // El servidor y la primera pintura usan "es"; el idioma detectado se aplica después.
+  // No ocultar children aquí: el HTML saldría vacío para los buscadores.
   return (
     <LanguageContext.Provider value={{ language, setLanguage }}>
       {children}

@@ -7,8 +7,8 @@ import { Button } from "@/components/ui/button";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { useLanguage } from "@/hooks/use-language";
 import { translations } from "@/lib/i18n";
-import { useRouter, useSearchParams } from "next/navigation";
-import { useEffect, useState } from "react";
+import { useSearchParams } from "next/navigation";
+import { Suspense, useEffect, useState } from "react";
 import LogoUSAVerde from "@/assets/logo-sello-blanco2.png";
 import heroimg from "@/assets/img-heros/hero-programas-academico.webp";
 import MasterClassUSA from "@/assets/img-heros/img-hero-cursos/master-class-usa.webp";
@@ -36,44 +36,25 @@ const imageMap: Record<string, any> = {
   "@/assets/img-heros/img-hero-cursos/flebotomia-usa.webp": FlebotomiaUSA,
 };
 
+type Country = "usa" | "mexico" | "colombia";
+
+// Aparte y dentro de Suspense: useSearchParams en la página dejaría su HTML vacío en el servidor.
+function CountryFromUrl({ onChange }: { onChange: (country: Country) => void }) {
+  const country = useSearchParams().get("country");
+
+  useEffect(() => {
+    if (country === "colombia" || country === "mexico" || country === "usa") {
+      onChange(country);
+    }
+  }, [country, onChange]);
+
+  return null;
+}
+
 export default function AcademicProgramsClient() {
   const { language } = useLanguage();
   const t = translations[language].academicPrograms;
-  const router = useRouter();
-  const searchParams = useSearchParams();
-  const countryParam = searchParams.get("country");
-
-  const [selectedTab, setSelectedTab] = useState<"usa" | "mexico" | "colombia">(
-    countryParam === "colombia" ||
-      countryParam === "mexico" ||
-      countryParam === "usa"
-      ? countryParam
-      : "usa",
-  );
-
-  useEffect(() => {
-    if (
-      countryParam === "colombia" ||
-      countryParam === "mexico" ||
-      countryParam === "usa"
-    ) {
-      setSelectedTab(countryParam);
-    }
-  }, [countryParam]);
-
-  const handleMoreInfoClick = (
-    event: React.MouseEvent<HTMLAnchorElement>,
-    courseTitle: string,
-    country: "usa" | "mexico" | "colombia",
-    courseSlug?: string,
-  ) => {
-    event.preventDefault();
-
-    const targetUrl = `/academic-programs/${country}/${courseSlug || ""}`;
-    window.setTimeout(() => {
-      router.push(targetUrl);
-    }, 150);
-  };
+  const [selectedTab, setSelectedTab] = useState<Country>("usa");
 
   const countries = [
     {
@@ -98,6 +79,9 @@ export default function AcademicProgramsClient() {
 
   return (
     <div className="min-h-screen bg-background">
+      <Suspense fallback={null}>
+        <CountryFromUrl onChange={setSelectedTab} />
+      </Suspense>
       {/* Hero Section */}
       <section
         /* className="relative overflow-hidden mb-10"
@@ -146,7 +130,7 @@ export default function AcademicProgramsClient() {
         <Tabs
           value={selectedTab}
           onValueChange={(value) =>
-            setSelectedTab(value as "usa" | "mexico" | "colombia")
+            setSelectedTab(value as Country)
           }
           className="w-full"
         >
@@ -168,7 +152,12 @@ export default function AcademicProgramsClient() {
               slug?: string;
             }>;
             return (
-              <TabsContent key={c.key} value={c.key} className="mt-10">
+              <TabsContent
+                key={c.key}
+                value={c.key}
+                forceMount
+                className="mt-10 data-[state=inactive]:hidden"
+              >
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
                   {list.map((course) => (
                     <Card
@@ -200,24 +189,20 @@ export default function AcademicProgramsClient() {
                           </p>
                         )}
                         <div className="mt-auto">
-                          <Button
-                            className="w-full btn-modern"
-                            onClick={(e) => {
-                              e.preventDefault();
-                              if (typeof window !== "undefined" && window.fbq) {
-                                window.fbq("track", "ViewContent", {
-                                  content_name: course.title,
-                                  content_category: c.key,
-                                });
-                              }
-                              setTimeout(() => {
-                                router.push(
-                                  `/academic-programs/${c.key}/${course.slug || ""}`,
-                                );
-                              }, 500);
-                            }}
-                          >
-                            {t.cta}
+                          <Button asChild className="w-full btn-modern">
+                            <Link
+                              href={`/academic-programs/${c.key}/${course.slug}/`}
+                              onClick={() => {
+                                if (window.fbq) {
+                                  window.fbq("track", "ViewContent", {
+                                    content_name: course.title,
+                                    content_category: c.key,
+                                  });
+                                }
+                              }}
+                            >
+                              {t.cta}
+                            </Link>
                           </Button>
                         </div>
                       </CardContent>
