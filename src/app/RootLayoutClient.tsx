@@ -4,6 +4,7 @@ import Script from "next/script";
 import { useEffect } from "react";
 import { usePathname } from "next/navigation";
 import { AuthProvider } from "@/components/auth-provider";
+import EnglishNotice from "@/components/shared/EnglishNotice";
 import { Footer } from "@/components/shared/Footer";
 import { Navbar } from "@/components/shared/Navbar";
 import WhatsAppFloatButton from "@/components/shared/WhatsAppFloatButton";
@@ -63,6 +64,7 @@ export default function RootLayoutClient({
           <div className={cn("flex min-h-screen flex-col", inter.variable)}>
             <RouteProgress />
             {!hideSiteChrome && <Navbar />}
+            {!hideSiteChrome && !pathname?.startsWith('/login') && <EnglishNotice />}
             <main className="flex-grow">{children}</main>
             {!hideSiteChrome && <Footer />}
             {!hideSiteChrome && <WhatsAppFloatButton />}
