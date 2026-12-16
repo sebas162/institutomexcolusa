@@ -9,11 +9,28 @@ type Props = {
 
 const baseUrl = "https://www.institutomexcolusa.com";
 
+// Solo existen los cursos de generateStaticParams; cualquier otro slug da 404.
+export const dynamicParams = false;
+
+const MAX_DESCRIPTION = 155;
+
+// Recorta en el último espacio para no partir palabras.
+function truncate(text: string) {
+  if (text.length <= MAX_DESCRIPTION) return text;
+  return `${text.slice(0, MAX_DESCRIPTION).replace(/\s+\S*$/, "")}…`;
+}
+
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
+  const courseDetails = (
+    translations.es.academicPrograms.countries.usa.courseDetails as any
+  )?.[slug];
+
   return {
+    title: `${courseDetails.title} (USA) | Instituto Mex-Col-USA`,
+    description: truncate(courseDetails.description || courseDetails.subtitle),
     alternates: {
-      canonical: `${baseUrl}/academic-programs/usa/${slug}`,
+      canonical: `${baseUrl}/academic-programs/usa/${slug}/`,
     },
   };
 }
@@ -66,12 +83,6 @@ export default async function Page({
             {
               "@type": "ListItem",
               position: 3,
-              name: "USA",
-              item: `${baseUrl}/academic-programs/usa/`,
-            },
-            {
-              "@type": "ListItem",
-              position: 4,
               name: courseDetails.title,
               item: `${baseUrl}/academic-programs/usa/${slug}/`,
             },

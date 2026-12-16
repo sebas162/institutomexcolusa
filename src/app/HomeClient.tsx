@@ -67,15 +67,6 @@ export default function HomeClient() {
 
   // Inject dynamic Open Graph tags
   useEffect(() => {
-    // Update canonical
-    let canonical = document.querySelector("link[rel='canonical']");
-    if (!canonical) {
-      canonical = document.createElement("link");
-      (canonical as HTMLLinkElement).rel = "canonical";
-      document.head.appendChild(canonical);
-    }
-    (canonical as HTMLLinkElement).href = "https://www.institutomexcolusa.com/";
-
     // Update OG tags
     const updateOGTag = (property: string, content: string) => {
       let tag = document.querySelector(`meta[property='${property}']`);
