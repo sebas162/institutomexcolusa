@@ -274,7 +274,7 @@ export const academicPrograms = {
       courses: [
         {
           title:
-            'Curso de modelación, perfilación y armonización facial con "toxina botulínica / ácido hialurónico / bioestimuladores / hilos PDO"',
+            'Curso de modelación, perfilación y armonización facial con "toxina botulínica / ácido hialurónico / bioestimuladores"',
           description:
             "Aprende técnicas avanzadas para armonización facial con resultados naturales y precisos.",
           image: "@/assets/img-heros/img-hero-cursos/master-class-mx.webp",
@@ -300,7 +300,7 @@ export const academicPrograms = {
       courseDetails: {
         "facial-harmonization-course": {
           title:
-            "Curso de modelación, perfilación y armonización facial con “toxina botulínica / ácido hialurónico / bioestimuladores / hilos PDO”",
+            "Curso de modelación, perfilación y armonización facial con “toxina botulínica / ácido hialurónico / bioestimuladores”",
           subtitle: "Capacitación Avanzada en Medicina Estética",
           description:
             "Capacitación integral en técnicas de armonización facial con los más altos estándares de seguridad, ética y conocimiento científico.",
@@ -312,6 +312,68 @@ export const academicPrograms = {
           price: "Contactar para precios",
           capacity: "Inscripción limitada",
           certification: "Sí",
+          seoTitle: "Curso de Armonización Facial en CDMX | Instituto Mex-Col-USA",
+          seoDescription:
+            "Aprende toxina botulínica (botox), ácido hialurónico y bioestimuladores con práctica en pacientes reales en CDMX. Curso presencial para médicos.",
+          seoLine:
+            "Aprende toxina botulínica (botox), ácido hialurónico y bioestimuladores de colágeno con práctica en pacientes reales en la Ciudad de México.",
+          techniques: [
+            {
+              id: "toxina-botulinica",
+              name: "Toxina botulínica (botox)",
+              text: "Aprende a aplicar toxina botulínica en las zonas más solicitadas en consulta, con práctica en pacientes reales y producto Botox de Allergan.",
+              zones: ["Frente", "Entrecejo", "Contorno de ojos", "Bunny lines"],
+            },
+            {
+              id: "acido-hialuronico",
+              name: "Ácido hialurónico",
+              text: "Domina la modelación con ácido hialurónico trabajando con Juvederm de Allergan sobre pacientes reales.",
+              zones: ["Rinomodelación", "Pómulos", "Surcos nasogenianos", "Labios"],
+            },
+            {
+              id: "bioestimuladores",
+              name: "Bioestimuladores de colágeno",
+              text: "Conoce los principales bioestimuladores del mercado, Harmonyca o Radiesse, y su aplicación facial y corporal.",
+              zones: ["Rostro", "Cuello", "Brazos", "Abdomen", "Piernas", "Glúteos"],
+            },
+          ],
+          venue: {
+            name: "Instituto Mex-Col-USA, sede Ciudad de México",
+            city: "Ciudad de México, México",
+            address: "Av. Insurgentes Sur 546-piso 7, Roma Sur, Cuauhtémoc, 06760, CDMX",
+            postalAddress: {
+              streetAddress: "Av. Insurgentes Sur 546-piso 7, Roma Sur, Cuauhtémoc",
+              addressLocality: "Ciudad de México",
+              postalCode: "06760",
+              addressCountry: "MX",
+            },
+          },
+          faq: [
+            {
+              question: "¿El curso incluye práctica de botox con pacientes reales?",
+              answer: "Sí. La toxina botulínica, el ácido hialurónico y los bioestimuladores se practican en pacientes reales durante los 2 días prácticos.",
+            },
+            {
+              question: "¿Quién puede tomar el curso?",
+              answer: "Está dirigido a médicos y odontólogos. Las aplicaciones prácticas se asignan según el perfil profesional y el ámbito de competencia de cada participante.",
+            },
+            {
+              question: "¿Los productos están incluidos?",
+              answer: "Sí. Incluye ácido hialurónico Juvederm (Allergan), toxina botulínica Botox (Allergan) y bioestimulador Harmonyca o Radiesse.",
+            },
+            {
+              question: "¿Qué certificado recibo?",
+              answer: "Constancia de Asistencia y Participación del instituto, Constancia con Valor Curricular registrada ante la STPS (válida para nacionales mexicanos) y diploma de la Alianza Americana de Medicina Estética, al aprobar con mínimo 80%.",
+            },
+            {
+              question: "¿Cuánto dura y dónde se imparte?",
+              answer: "4 días presenciales en la Ciudad de México: 2 de teoría y 2 de práctica, de 9:00 a 19:00 aprox.",
+            },
+            {
+              question: "¿Cuándo es la próxima fecha?",
+              answer: "Abrimos grupos con cupo limitado. Escríbenos por WhatsApp para conocer la próxima fecha.",
+            },
+          ],
           targetAudience: {
             title: "Curso Dirigido:",
             highlighted: "Médicos especialistas",
@@ -335,13 +397,6 @@ export const academicPrograms = {
                 "Entrecejo",
                 "Contorno de ojos",
                 "Bunny lines\n",
-                "**Hilos PDO (Liso o Mono)**",
-                "Aplica protocolos de rejuvenecimiento con efecto lifting inmediato en:",
-                "Contorno mandibular",
-                "Papada",
-                "Abdomen",
-                "Glúteos",
-                "Otras zonas corporales\n",
                 "**Bioestimuladores de colágeno**",
                 "Conoce los principales bioestimuladores disponibles en el mercado y su aplicación en:",
                 "Brazos",
@@ -357,7 +412,6 @@ export const academicPrograms = {
           includes: [
             "Ácido Hialurónico Juvederm-Allergan (certificado FDA, INVIMA, COFEPRIS)",
             "Toxina Botulínica Botox-Allergan (certificado FDA, INVIMA, COFEPRIS)",
-            "Hilos PDO Monos o Lisos (certificados internacionales)",
             "Bioestimulador Harmonyca o Radiesse (certificados internacionales)",
             "Material didáctico completo",
             "Certificado internacional al aprobar",

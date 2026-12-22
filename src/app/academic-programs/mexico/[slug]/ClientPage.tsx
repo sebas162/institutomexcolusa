@@ -24,6 +24,7 @@ import {
   MessageCircle,
   Package,
   ClipboardList,
+  ChevronDown,
 } from "lucide-react";
 import { FaWhatsapp } from "react-icons/fa";
 import { useLanguage } from "@/hooks/use-language";
@@ -155,6 +156,27 @@ export default function ClientPage({ slug }: { slug: string }) {
               <h1 className="font-headline text-3xl sm:text-3xl md:text-4xl lg:text-6xl font-bold tracking-tight leading-tight text-balance">
                 {courseDetails.title}
               </h1>
+              {(courseDetails as any).seoLine && (
+                <p className="text-base md:text-lg lg:text-xl text-white leading-relaxed drop-shadow-md">
+                  {(courseDetails as any).seoLine}
+                </p>
+              )}
+              {(courseDetails as any).techniques && (
+                <nav
+                  aria-label={language === "es" ? "Técnicas del curso" : "Course techniques"}
+                  className="flex flex-wrap gap-2 pt-1"
+                >
+                  {(courseDetails as any).techniques.map((technique: any) => (
+                    <a
+                      key={technique.id}
+                      href={`#${technique.id}`}
+                      className="inline-flex items-center rounded-full border border-white/40 bg-white/10 px-4 py-1.5 text-sm font-medium text-white backdrop-blur-sm transition-colors duration-200 hover:bg-white/25 hover:border-white/60"
+                    >
+                      {technique.name}
+                    </a>
+                  ))}
+                </nav>
+              )}
             </div>
           </div>
         </div>
@@ -258,7 +280,8 @@ export default function ClientPage({ slug }: { slug: string }) {
                 )}
 
                 {courseDetails.location &&
-                  slug === "mini-lifting-techniques" && (
+                  (slug === "mini-lifting-techniques" ||
+                    slug === "facial-harmonization-course") && (
                     <div className="flex items-start gap-3">
                       <MapPin className="h-5 w-5 text-primary mt-0.5" />
                       <div>
@@ -366,6 +389,37 @@ export default function ClientPage({ slug }: { slug: string }) {
                 </CardContent>
               </Card>
             )}
+
+            {/* Techniques */}
+            {(courseDetails as any).techniques &&
+              (courseDetails as any).techniques.map((technique: any) => (
+                <Card key={technique.id} id={technique.id} className="scroll-mt-32">
+                  <CardHeader>
+                    <h2 className="text-2xl font-semibold leading-none tracking-tight flex items-center gap-2">
+                      <Target className="h-6 w-6 text-primary" />
+                      {technique.name}
+                    </h2>
+                  </CardHeader>
+                  <CardContent className="space-y-4">
+                    <p className="text-sm text-[#475569] leading-relaxed">
+                      {technique.text}
+                    </p>
+                    {technique.zones && technique.zones.length > 0 && (
+                      <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                        {technique.zones.map((zone: string, idx: number) => (
+                          <li
+                            key={idx}
+                            className="flex items-start gap-2 text-sm text-[#475569]"
+                          >
+                            <CheckCircle2 className="h-4 w-4 text-primary mt-0.5 flex-shrink-0" />
+                            <span>{zone}</span>
+                          </li>
+                        ))}
+                      </ul>
+                    )}
+                  </CardContent>
+                </Card>
+              ))}
 
             {/* Learning Objectives */}
             {courseDetails.objectives && (
@@ -673,6 +727,60 @@ export default function ClientPage({ slug }: { slug: string }) {
                         <ProductsMarquee />
                       </div>
                     )}
+                </CardContent>
+              </Card>
+            )}
+
+            {/* Venue */}
+            {(courseDetails as any).venue && (
+              <Card>
+                <CardHeader>
+                  <h2 className="text-2xl font-semibold leading-none tracking-tight flex items-center gap-2">
+                    <MapPin className="h-6 w-6 text-primary" />
+                    {language === "es" ? "Sede" : "Location"}
+                  </h2>
+                </CardHeader>
+                <CardContent className="space-y-1">
+                  <p className="text-sm font-semibold text-[#1F2937]">
+                    {(courseDetails as any).venue.name}
+                  </p>
+                  {(courseDetails as any).venue.address && (
+                    <p className="text-sm text-[#475569]">
+                      {(courseDetails as any).venue.address}
+                    </p>
+                  )}
+                  {(courseDetails as any).venue.city && (
+                    <p className="text-sm text-[#475569]">
+                      {(courseDetails as any).venue.city}
+                    </p>
+                  )}
+                </CardContent>
+              </Card>
+            )}
+
+            {/* FAQ */}
+            {(courseDetails as any).faq && (
+              <Card>
+                <CardHeader>
+                  <h2 className="text-2xl font-semibold leading-none tracking-tight flex items-center gap-2">
+                    <MessageCircle className="h-6 w-6 text-primary" />
+                    {language === "es"
+                      ? "Preguntas frecuentes"
+                      : "Frequently asked questions"}
+                  </h2>
+                </CardHeader>
+                <CardContent className="divide-y">
+                  {(courseDetails as any).faq.map((item: any, idx: number) => (
+                    <details key={idx} className="group py-3">
+                      <summary className="flex cursor-pointer list-none items-center justify-between gap-4 text-sm font-semibold text-[#1F2937] [&::-webkit-details-marker]:hidden">
+                        <h3>{item.question}</h3>
+                        <ChevronDown className="h-4 w-4 flex-shrink-0 text-primary transition-transform duration-200 group-open:rotate-180" />
+                      </summary>
+                      <p className="pt-2 text-sm text-[#475569] leading-relaxed">
+                        {item.answer}
+                      </p>
+                    </details>
+                  ))}
                 </CardContent>
               </Card>
             )}

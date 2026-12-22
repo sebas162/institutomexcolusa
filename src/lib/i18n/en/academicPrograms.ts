@@ -274,7 +274,7 @@ export const academicPrograms = {
       courses: [
         {
           title:
-            "Facial Modeling, Profiling, and Harmonization with Botulinum Toxin, Hyaluronic Acid, Biostimulators, and PDO Threads",
+            "Facial Modeling, Profiling, and Harmonization with Botulinum Toxin, Hyaluronic Acid, and Biostimulators",
           description:
             "Learn advanced facial harmonization techniques for natural, precise results.",
           image: "@/assets/img-heros/img-hero-cursos/master-class-mx.webp",
@@ -300,7 +300,7 @@ export const academicPrograms = {
       courseDetails: {
         "facial-harmonization-course": {
           title:
-            "Facial Modeling, Profiling, and Harmonization with Botulinum Toxin, Hyaluronic Acid, Biostimulators, and PDO Threads",
+            "Facial Modeling, Profiling, and Harmonization with Botulinum Toxin, Hyaluronic Acid, and Biostimulators",
           subtitle: "Advanced Aesthetic Medicine Training",
           description:
             "Comprehensive training in facial harmonization techniques with the highest standards of safety, ethics, and scientific knowledge.",
@@ -312,6 +312,68 @@ export const academicPrograms = {
           price: "Contact for pricing",
           capacity: "Limited enrollment",
           certification: "Yes",
+          seoTitle: "Facial Harmonization Course in Mexico City | Mex-Col-USA",
+          seoDescription:
+            "Learn botulinum toxin (Botox), hyaluronic acid and biostimulators with hands-on practice on real patients in Mexico City. In-person course for physicians.",
+          seoLine:
+            "Learn botulinum toxin (Botox), hyaluronic acid and collagen biostimulators with hands-on practice on real patients in Mexico City.",
+          techniques: [
+            {
+              id: "toxina-botulinica",
+              name: "Botulinum toxin (Botox)",
+              text: "Learn to apply botulinum toxin in the most requested treatment areas, with hands-on practice on real patients using Allergan Botox.",
+              zones: ["Forehead", "Glabella", "Crow's feet", "Bunny lines"],
+            },
+            {
+              id: "acido-hialuronico",
+              name: "Hyaluronic acid",
+              text: "Master hyaluronic acid contouring using Allergan Juvederm on real patients.",
+              zones: ["Non-surgical rhinoplasty", "Cheeks", "Nasolabial folds", "Lips"],
+            },
+            {
+              id: "bioestimuladores",
+              name: "Collagen biostimulators",
+              text: "Learn the leading biostimulators on the market, Harmonyca or Radiesse, and their facial and body applications.",
+              zones: ["Face", "Neck", "Arms", "Abdomen", "Legs", "Buttocks"],
+            },
+          ],
+          venue: {
+            name: "Instituto Mex-Col-USA, Mexico City campus",
+            city: "Mexico City, Mexico",
+            address: "Av. Insurgentes Sur 546-piso 7, Roma Sur, Cuauhtémoc, 06760, CDMX",
+            postalAddress: {
+              streetAddress: "Av. Insurgentes Sur 546-piso 7, Roma Sur, Cuauhtémoc",
+              addressLocality: "Ciudad de México",
+              postalCode: "06760",
+              addressCountry: "MX",
+            },
+          },
+          faq: [
+            {
+              question: "Does the course include Botox practice on real patients?",
+              answer: "Yes. Botulinum toxin, hyaluronic acid and biostimulators are practiced on real patients during the 2 hands-on days.",
+            },
+            {
+              question: "Who can take the course?",
+              answer: "It is designed for physicians and dentists. Hands-on procedures are assigned according to each participant's professional profile and scope of practice.",
+            },
+            {
+              question: "Are products included?",
+              answer: "Yes. It includes Juvederm hyaluronic acid (Allergan), Botox botulinum toxin (Allergan) and Harmonyca or Radiesse biostimulator.",
+            },
+            {
+              question: "What certificate do I receive?",
+              answer: "A Certificate of Attendance and Participation from the institute, a Certificate with Curricular Value registered with Mexico's STPS (valid for Mexican nationals) and a diploma from the American Alliance of Aesthetic Medicine, upon passing with at least 80%.",
+            },
+            {
+              question: "How long is it and where is it held?",
+              answer: "4 in-person days in Mexico City: 2 theory days and 2 hands-on days, approx. 9:00 am to 7:00 pm.",
+            },
+            {
+              question: "When is the next date?",
+              answer: "We open groups with limited spots. Message us on WhatsApp to learn the next date.",
+            },
+          ],
           targetAudience: {
             title: "Course Designed For:",
             highlighted: "Specialist Physicians",
@@ -336,13 +398,6 @@ export const academicPrograms = {
                 "Glabella",
                 "Crow’s feet",
                 "Bunny lines\n",
-                "**PDO threads (Smooth or Mono)**",
-                "Apply rejuvenation protocols with immediate lifting effect for:",
-                "Jawline contour",
-                "Double chin",
-                "Abdomen",
-                "Buttocks",
-                "Other body areas\n",
                 "**Collagen biostimulators**",
                 "Discover the main biostimulators available on the market and their application for:",
                 "Arms",
@@ -358,7 +413,6 @@ export const academicPrograms = {
           includes: [
             "Juvederm-Allergan Hyaluronic Acid (FDA, INVIMA, COFEPRIS certified)",
             "Botox-Allergan Botulinum Toxin (FDA, INVIMA, COFEPRIS certified)",
-            "PDO Threads (Smooth or Mono) with international certifications",
             "Collagen biostimulators Harmonyca or Radiesse (international certifications)",
             "Complete educational materials",
             "International certificate upon completion",
@@ -382,7 +436,6 @@ export const academicPrograms = {
               "Included products for hands-on training:",
               "Hyaluronic Acid: Juvederm (Allergan)",
               "Botulinum Toxin: Botox (Allergan)",
-              "PDO Threads: Smooth or Mono",
               "Biostimulator: Harmonyca or Radiesse",
             ],
           },
