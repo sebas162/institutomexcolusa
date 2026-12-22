@@ -306,7 +306,7 @@ export const academicPrograms = {
             "Comprehensive training in facial harmonization techniques with the highest standards of safety, ethics, and scientific knowledge.",
           heroImage: "@/assets/img-heros/img-hero-cursos/master-class-MX.png",
           format: "In-person",
-          duration: "2 theoretical days and 2 practical days",
+          duration: "3 days, theoretical-practical",
           schedule: "9:00 am - 7:00 pm Approx",
           location: "Mexico City, Mexico",
           price: "Contact for pricing",
@@ -314,29 +314,29 @@ export const academicPrograms = {
           certification: "Yes",
           seoTitle: "Facial Harmonization Course in Mexico City | Mex-Col-USA",
           seoDescription:
-            "Learn botulinum toxin (Botox), hyaluronic acid and biostimulators with hands-on practice on real patients in Mexico City. In-person course for physicians.",
+            "Learn botulinum toxin, hyaluronic acid and biostimulators with hands-on practice on real patients in Mexico City. In-person course for physicians.",
           seoLine:
-            "Learn botulinum toxin (Botox), hyaluronic acid and collagen biostimulators with hands-on practice on real patients in Mexico City.",
+            "3 in-person days in Mexico City · Hands-on practice with real patients · Products included · STPS curricular-value certificate · Certificate from the American Alliance of Aesthetic Medicine (USA), backed by an American university",
           techniques: [
             {
               id: "toxina-botulinica",
               icon: "vial",
-              name: "Botulinum toxin (Botox)",
-              text: "Learn to apply botulinum toxin in the most requested treatment areas, with hands-on practice on real patients using Allergan Botox.",
+              name: "Botulinum toxin",
+              text: "Learn to apply botulinum toxin in the most requested treatment areas, with hands-on practice on real patients.",
               zones: ["Forehead", "Glabella", "Crow's feet", "Bunny lines"],
             },
             {
               id: "acido-hialuronico",
               icon: "syringe",
               name: "Hyaluronic acid",
-              text: "Master hyaluronic acid contouring using Allergan Juvederm on real patients.",
+              text: "Master hyaluronic acid contouring with hands-on practice on real patients.",
               zones: ["Non-surgical rhinoplasty", "Cheeks", "Nasolabial folds", "Lips"],
             },
             {
               id: "bioestimuladores",
               icon: "test-tube",
               name: "Collagen biostimulators",
-              text: "Learn the leading biostimulators on the market, Harmonyca or Radiesse, and their facial and body applications.",
+              text: "Learn the leading collagen biostimulators on the market and their facial and body applications.",
               zones: ["Face", "Neck", "Arms", "Abdomen", "Legs", "Buttocks"],
             },
           ],
@@ -353,24 +353,24 @@ export const academicPrograms = {
           },
           faq: [
             {
-              question: "Does the course include Botox practice on real patients?",
-              answer: "Yes. Botulinum toxin, hyaluronic acid and biostimulators are practiced on real patients during the 2 hands-on days.",
+              question: "Does the course include botulinum toxin practice on real patients?",
+              answer: "Yes. Botulinum toxin, hyaluronic acid and biostimulators are practiced on real patients during the course.",
             },
             {
               question: "Who can take the course?",
-              answer: "It is designed for physicians and dentists. Hands-on procedures are assigned according to each participant's professional profile and scope of practice.",
+              answer: "It is designed for physicians. Hands-on procedures are assigned according to each participant's professional profile and scope of practice.",
             },
             {
               question: "Are products included?",
-              answer: "Yes. It includes Juvederm hyaluronic acid (Allergan), Botox botulinum toxin (Allergan) and Harmonyca or Radiesse biostimulator.",
+              answer: "Yes. Each participant has the product included to work with their model.",
             },
             {
               question: "What certificate do I receive?",
-              answer: "A Certificate of Attendance and Participation from the institute, a Certificate with Curricular Value registered with Mexico's STPS (valid for Mexican nationals) and a diploma from the American Alliance of Aesthetic Medicine, upon passing with at least 80%.",
+              answer: "A Certificate of Attendance and Participation from the institute, a Certificate with Curricular Value registered with Mexico's STPS (valid for Mexican nationals) and a diploma from the American Alliance of Aesthetic Medicine (USA), backed by an American university, upon passing the exam with at least 80%.",
             },
             {
               question: "How long is it and where is it held?",
-              answer: "4 in-person days in Mexico City: 2 theory days and 2 hands-on days, approx. 9:00 am to 7:00 pm.",
+              answer: "3 in-person days in Mexico City, approx. 9:00 am to 7:00 pm.",
             },
             {
               question: "When is the next date?",
@@ -381,7 +381,7 @@ export const academicPrograms = {
             title: "Course Designed For:",
             highlighted: "Specialist Physicians",
             description:
-              "Worldwide, numerous complications have arisen in aesthetic medicine treatments, many of them caused by procedures performed by **unqualified or improperly trained personnel**.\n\nAt **INSTITUTO MEX-COL-USA**, we take seriously our responsibility to help ensure this kind of negligence doesn't happen anywhere in the world.\n\nFor this reason, we are **committed to training and educating medical professionals and dentists** across their various specialties, ensuring that every treatment is carried out under the **highest standards of safety, ethics, and scientific knowledge**.\n\nOur goal is clear: **to train specialists who are prepared to safeguard the health, safety, and well-being of patients in every aesthetic procedure**.",
+              "Worldwide, numerous complications have arisen in aesthetic medicine treatments, many of them caused by procedures performed by **unqualified or improperly trained personnel**.\n\nAt **INSTITUTO MEX-COL-USA**, we take seriously our responsibility to help ensure this kind of negligence doesn't happen anywhere in the world.\n\nFor this reason, we are **committed to training and educating medical professionals** across their various specialties, ensuring that every treatment is carried out under the **highest standards of safety, ethics, and scientific knowledge**.\n\nOur goal is clear: **to train specialists who are prepared to safeguard the health, safety, and well-being of patients in every aesthetic procedure**.",
           },
 
           curriculum: [
@@ -414,9 +414,9 @@ export const academicPrograms = {
             },
           ],
           includes: [
-            "Juvederm-Allergan Hyaluronic Acid (FDA, INVIMA, COFEPRIS certified)",
-            "Botox-Allergan Botulinum Toxin (FDA, INVIMA, COFEPRIS certified)",
-            "Collagen biostimulators Harmonyca or Radiesse (international certifications)",
+            "Hyaluronic acid (FDA, INVIMA, COFEPRIS certified)",
+            "Botulinum toxin (FDA, INVIMA, COFEPRIS certified)",
+            "Collagen biostimulator (international certifications)",
             "Complete educational materials",
             "International certificate upon completion",
             "Hands-on practice with real patients",
@@ -437,9 +437,9 @@ export const academicPrograms = {
             ],
             includedProducts: [
               "Included products for hands-on training:",
-              "Hyaluronic Acid: Juvederm (Allergan)",
-              "Botulinum Toxin: Botox (Allergan)",
-              "Biostimulator: Harmonyca or Radiesse",
+              "Hyaluronic Acid",
+              "Botulinum Toxin",
+              "Biostimulator",
             ],
           },
           testimonial: {

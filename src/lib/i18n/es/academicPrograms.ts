@@ -306,7 +306,7 @@ export const academicPrograms = {
             "Capacitación integral en técnicas de armonización facial con los más altos estándares de seguridad, ética y conocimiento científico.",
           heroImage: "@/assets/img-heros/img-hero-cursos/master-class-mx.webp",
           format: "Presencial",
-          duration: "2 días teóricos y 2 días prácticos",
+          duration: "3 días Teórico - Práctico",
           schedule: "9:00 am - 7:00 pm Aprox",
           location: "Ciudad de México, México",
           price: "Contactar para precios",
@@ -314,29 +314,29 @@ export const academicPrograms = {
           certification: "Sí",
           seoTitle: "Curso de Armonización Facial en CDMX | Instituto Mex-Col-USA",
           seoDescription:
-            "Aprende toxina botulínica (botox), ácido hialurónico y bioestimuladores con práctica en pacientes reales en CDMX. Curso presencial para médicos.",
+            "Aprende toxina botulínica, ácido hialurónico y bioestimuladores con práctica en pacientes reales en CDMX. Curso presencial para médicos.",
           seoLine:
-            "Aprende toxina botulínica (botox), ácido hialurónico y bioestimuladores de colágeno con práctica en pacientes reales en la Ciudad de México.",
+            "3 días presenciales en la Ciudad de México · Práctica con pacientes reales · Productos incluidos · Constancia con valor curricular STPS · Constancia por la Alianza Americana de Medicina Estética de Estados Unidos, respaldada por una universidad americana",
           techniques: [
             {
               id: "toxina-botulinica",
               icon: "vial",
-              name: "Toxina botulínica (botox)",
-              text: "Aprende a aplicar toxina botulínica en las zonas más solicitadas en consulta, con práctica en pacientes reales y producto Botox de Allergan.",
+              name: "Toxina botulínica",
+              text: "Aprende a aplicar toxina botulínica en las zonas más solicitadas en consulta, con práctica en pacientes reales.",
               zones: ["Frente", "Entrecejo", "Contorno de ojos", "Bunny lines"],
             },
             {
               id: "acido-hialuronico",
               icon: "syringe",
               name: "Ácido hialurónico",
-              text: "Domina la modelación con ácido hialurónico trabajando con Juvederm de Allergan sobre pacientes reales.",
+              text: "Domina la modelación con ácido hialurónico con práctica en pacientes reales.",
               zones: ["Rinomodelación", "Pómulos", "Surcos nasogenianos", "Labios"],
             },
             {
               id: "bioestimuladores",
               icon: "test-tube",
               name: "Bioestimuladores de colágeno",
-              text: "Conoce los principales bioestimuladores del mercado, Harmonyca o Radiesse, y su aplicación facial y corporal.",
+              text: "Conoce los principales bioestimuladores de colágeno del mercado y su aplicación facial y corporal.",
               zones: ["Rostro", "Cuello", "Brazos", "Abdomen", "Piernas", "Glúteos"],
             },
           ],
@@ -353,24 +353,24 @@ export const academicPrograms = {
           },
           faq: [
             {
-              question: "¿El curso incluye práctica de botox con pacientes reales?",
-              answer: "Sí. La toxina botulínica, el ácido hialurónico y los bioestimuladores se practican en pacientes reales durante los 2 días prácticos.",
+              question: "¿El curso incluye práctica de toxina botulínica con pacientes reales?",
+              answer: "Sí. La toxina botulínica, el ácido hialurónico y los bioestimuladores se practican en pacientes reales durante el curso.",
             },
             {
               question: "¿Quién puede tomar el curso?",
-              answer: "Está dirigido a médicos y odontólogos. Las aplicaciones prácticas se asignan según el perfil profesional y el ámbito de competencia de cada participante.",
+              answer: "Está dirigido a médicos. Las aplicaciones prácticas se asignan según el perfil profesional y el ámbito de competencia de cada participante.",
             },
             {
               question: "¿Los productos están incluidos?",
-              answer: "Sí. Incluye ácido hialurónico Juvederm (Allergan), toxina botulínica Botox (Allergan) y bioestimulador Harmonyca o Radiesse.",
+              answer: "Sí. Cada participante tiene incluido el producto para trabajar con su modelo.",
             },
             {
               question: "¿Qué certificado recibo?",
-              answer: "Constancia de Asistencia y Participación del instituto, Constancia con Valor Curricular registrada ante la STPS (válida para nacionales mexicanos) y diploma de la Alianza Americana de Medicina Estética, al aprobar con mínimo 80%.",
+              answer: "Constancia de Asistencia y Participación del instituto, Constancia con Valor Curricular registrada ante la STPS (válida para nacionales mexicanos) y diploma de la Alianza Americana de Medicina Estética de Estados Unidos, misma que está respaldada por una universidad americana, al aprobar con mínimo 80% el examen.",
             },
             {
               question: "¿Cuánto dura y dónde se imparte?",
-              answer: "4 días presenciales en la Ciudad de México: 2 de teoría y 2 de práctica, de 9:00 a 19:00 aprox.",
+              answer: "3 días presenciales en la Ciudad de México, de 9:00 a 19:00 aprox.",
             },
             {
               question: "¿Cuándo es la próxima fecha?",
@@ -381,7 +381,7 @@ export const academicPrograms = {
             title: "Curso Dirigido:",
             highlighted: "Médicos especialistas",
             description:
-              "A nivel mundial, se han presentado numerosas complicaciones en tratamientos de medicina estética, muchas de ellas ocasionadas por ser realizados por **personal no idóneo ni debidamente capacitado**.\n\nEn el **INSTITUTO MEX-COL-USA**, asumimos con responsabilidad el reto de contribuir a que estas negligencias no ocurran en ninguna parte del mundo.\n\nPor ello, estamos **comprometidos con la formación y capacitación de profesionales médicos y odontólogos** en sus diferentes especialidades, garantizando que cada tratamiento sea realizado bajo los **más altos estándares de seguridad, ética y conocimiento científico**.\n\nNuestro objetivo es claro: **formar especialistas preparados que cuiden la salud, la seguridad y el bienestar de los pacientes en cada procedimiento estético**.",
+              "A nivel mundial, se han presentado numerosas complicaciones en tratamientos de medicina estética, muchas de ellas ocasionadas por ser realizados por **personal no idóneo ni debidamente capacitado**.\n\nEn el **INSTITUTO MEX-COL-USA**, asumimos con responsabilidad el reto de contribuir a que estas negligencias no ocurran en ninguna parte del mundo.\n\nPor ello, estamos **comprometidos con la formación y capacitación de profesionales médicos** en sus diferentes especialidades, garantizando que cada tratamiento sea realizado bajo los **más altos estándares de seguridad, ética y conocimiento científico**.\n\nNuestro objetivo es claro: **formar especialistas preparados que cuiden la salud, la seguridad y el bienestar de los pacientes en cada procedimiento estético**.",
           },
           curriculum: [
             {
@@ -413,9 +413,9 @@ export const academicPrograms = {
             },
           ],
           includes: [
-            "Ácido Hialurónico Juvederm-Allergan (certificado FDA, INVIMA, COFEPRIS)",
-            "Toxina Botulínica Botox-Allergan (certificado FDA, INVIMA, COFEPRIS)",
-            "Bioestimulador Harmonyca o Radiesse (certificados internacionales)",
+            "Ácido hialurónico (certificado FDA, INVIMA, COFEPRIS)",
+            "Toxina botulínica (certificado FDA, INVIMA, COFEPRIS)",
+            "Bioestimulador de colágeno (certificados internacionales)",
             "Material didáctico completo",
             "Certificado internacional al aprobar",
             "Acceso a práctica con pacientes reales",
