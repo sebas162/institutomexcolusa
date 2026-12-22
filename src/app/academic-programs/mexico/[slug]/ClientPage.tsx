@@ -25,6 +25,9 @@ import {
   Package,
   ClipboardList,
   ChevronDown,
+  Syringe,
+  TestTube,
+  Navigation,
 } from "lucide-react";
 import { FaWhatsapp } from "react-icons/fa";
 import { useLanguage } from "@/hooks/use-language";
@@ -37,6 +40,38 @@ import { resolveHeroImage } from "@/lib/utils/hero-image-resolver";
 import { useAutoPauseVideos } from "@/hooks/use-auto-pause-videos";
 import { useIsMobile } from "@/hooks/use-mobile";
 import { trackWhatsAppClick } from "@/lib/analytics/track";
+
+// Frasco/vial en el estilo de lucide (lucide-react no incluye uno).
+function VialIcon({ className }: { className?: string }) {
+  return (
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      width="24"
+      height="24"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="2"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      className={className}
+      aria-hidden="true"
+    >
+      <rect x="8" y="2" width="8" height="3" rx="1" />
+      <path d="M10 5v2" />
+      <path d="M14 5v2" />
+      <path d="M9 7h6a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2z" />
+      <path d="M7 12h10" />
+      <path d="M7 17h10" />
+    </svg>
+  );
+}
+
+const TECHNIQUE_ICONS: Record<string, React.ComponentType<{ className?: string }>> = {
+  vial: VialIcon,
+  syringe: Syringe,
+  "test-tube": TestTube,
+};
 
 declare global {
   interface Window {
@@ -396,7 +431,10 @@ export default function ClientPage({ slug }: { slug: string }) {
                 <Card key={technique.id} id={technique.id} className="scroll-mt-32">
                   <CardHeader>
                     <h2 className="text-2xl font-semibold leading-none tracking-tight flex items-center gap-2">
-                      <Target className="h-6 w-6 text-primary" />
+                      {(() => {
+                        const Icon = TECHNIQUE_ICONS[technique.icon] || Target;
+                        return <Icon className="h-6 w-6 text-primary" />;
+                      })()}
                       {technique.name}
                     </h2>
                   </CardHeader>
@@ -731,60 +769,6 @@ export default function ClientPage({ slug }: { slug: string }) {
               </Card>
             )}
 
-            {/* Venue */}
-            {(courseDetails as any).venue && (
-              <Card>
-                <CardHeader>
-                  <h2 className="text-2xl font-semibold leading-none tracking-tight flex items-center gap-2">
-                    <MapPin className="h-6 w-6 text-primary" />
-                    {language === "es" ? "Sede" : "Location"}
-                  </h2>
-                </CardHeader>
-                <CardContent className="space-y-1">
-                  <p className="text-sm font-semibold text-[#1F2937]">
-                    {(courseDetails as any).venue.name}
-                  </p>
-                  {(courseDetails as any).venue.address && (
-                    <p className="text-sm text-[#475569]">
-                      {(courseDetails as any).venue.address}
-                    </p>
-                  )}
-                  {(courseDetails as any).venue.city && (
-                    <p className="text-sm text-[#475569]">
-                      {(courseDetails as any).venue.city}
-                    </p>
-                  )}
-                </CardContent>
-              </Card>
-            )}
-
-            {/* FAQ */}
-            {(courseDetails as any).faq && (
-              <Card>
-                <CardHeader>
-                  <h2 className="text-2xl font-semibold leading-none tracking-tight flex items-center gap-2">
-                    <MessageCircle className="h-6 w-6 text-primary" />
-                    {language === "es"
-                      ? "Preguntas frecuentes"
-                      : "Frequently asked questions"}
-                  </h2>
-                </CardHeader>
-                <CardContent className="divide-y">
-                  {(courseDetails as any).faq.map((item: any, idx: number) => (
-                    <details key={idx} className="group py-3">
-                      <summary className="flex cursor-pointer list-none items-center justify-between gap-4 text-sm font-semibold text-[#1F2937] [&::-webkit-details-marker]:hidden">
-                        <h3>{item.question}</h3>
-                        <ChevronDown className="h-4 w-4 flex-shrink-0 text-primary transition-transform duration-200 group-open:rotate-180" />
-                      </summary>
-                      <p className="pt-2 text-sm text-[#475569] leading-relaxed">
-                        {item.answer}
-                      </p>
-                    </details>
-                  ))}
-                </CardContent>
-              </Card>
-            )}
-
             {/* Testimonial Video */}
             {(courseDetails as any).testimonial && (
               <Card className="border-primary/20 overflow-hidden bg-background">
@@ -872,6 +856,84 @@ export default function ClientPage({ slug }: { slug: string }) {
                     type="local"
                     src="/video-testimonios/testimonios-suero-mx/suero%20mx.MP4"
                   />
+                </CardContent>
+              </Card>
+            )}
+
+            {/* Venue */}
+            {(courseDetails as any).venue && (
+              <Card>
+                <CardHeader>
+                  <h2 className="text-2xl font-semibold leading-none tracking-tight flex items-center gap-2">
+                    <MapPin className="h-6 w-6 text-primary" />
+                    {language === "es" ? "Sede" : "Location"}
+                  </h2>
+                </CardHeader>
+                <CardContent className="space-y-1">
+                  <p className="text-sm font-semibold text-[#1F2937]">
+                    {(courseDetails as any).venue.name}
+                  </p>
+                  {(courseDetails as any).venue.address && (
+                    <p className="text-sm text-[#475569]">
+                      {(courseDetails as any).venue.address}
+                    </p>
+                  )}
+                  {(courseDetails as any).venue.city && (
+                    <p className="text-sm text-[#475569]">
+                      {(courseDetails as any).venue.city}
+                    </p>
+                  )}
+                  {(courseDetails as any).venue.address && (
+                    <>
+                      <iframe
+                        src={`https://www.google.com/maps?q=${encodeURIComponent(
+                          (courseDetails as any).venue.address,
+                        )}&output=embed`}
+                        title={language === "es" ? "Mapa de la sede" : "Location map"}
+                        loading="lazy"
+                        referrerPolicy="no-referrer-when-downgrade"
+                        className="!mt-4 block w-full h-[250px] md:h-[300px] rounded-lg border-0"
+                      />
+                      <a
+                        href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
+                          (courseDetails as any).venue.address,
+                        )}`}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="!mt-3 inline-flex items-center gap-2 text-sm font-semibold text-primary underline-offset-4 hover:underline"
+                      >
+                        <Navigation className="h-4 w-4" />
+                        {language === "es" ? "Cómo llegar" : "Get directions"}
+                      </a>
+                    </>
+                  )}
+                </CardContent>
+              </Card>
+            )}
+
+            {/* FAQ */}
+            {(courseDetails as any).faq && (
+              <Card>
+                <CardHeader>
+                  <h2 className="text-2xl font-semibold leading-none tracking-tight flex items-center gap-2">
+                    <MessageCircle className="h-6 w-6 text-primary" />
+                    {language === "es"
+                      ? "Preguntas frecuentes"
+                      : "Frequently asked questions"}
+                  </h2>
+                </CardHeader>
+                <CardContent className="divide-y">
+                  {(courseDetails as any).faq.map((item: any, idx: number) => (
+                    <details key={idx} className="group py-3">
+                      <summary className="flex cursor-pointer list-none items-center justify-between gap-4 text-sm font-semibold text-[#1F2937] [&::-webkit-details-marker]:hidden">
+                        <h3>{item.question}</h3>
+                        <ChevronDown className="h-4 w-4 flex-shrink-0 text-primary transition-transform duration-200 group-open:rotate-180" />
+                      </summary>
+                      <p className="pt-2 text-sm text-[#475569] leading-relaxed">
+                        {item.answer}
+                      </p>
+                    </details>
+                  ))}
                 </CardContent>
               </Card>
             )}

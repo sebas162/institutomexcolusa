@@ -5,7 +5,6 @@ import Image, { type StaticImageData } from "next/image";
 
 import product1 from "@/assets/logos-cursos/curso-colombia-1.1.webp";
 import product2 from "@/assets/logos-cursos/curso-colombia-1.2.webp";
-import product3 from "@/assets/logos-cursos/curso-colombia-1.3.webp";
 import product4 from "@/assets/logos-cursos/curso-colombia-1.4.webp";
 import product5 from "@/assets/logos-cursos/curso-colombia-1.5.webp";
 import product6 from "@/assets/logos-cursos/curso-colombia-1.6.webp";
@@ -13,7 +12,6 @@ import product6 from "@/assets/logos-cursos/curso-colombia-1.6.webp";
 const products: StaticImageData[] = [
   product1,
   product2,
-  product3,
   product4,
   product5,
   product6,

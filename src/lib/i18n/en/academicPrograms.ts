@@ -320,18 +320,21 @@ export const academicPrograms = {
           techniques: [
             {
               id: "toxina-botulinica",
+              icon: "vial",
               name: "Botulinum toxin (Botox)",
               text: "Learn to apply botulinum toxin in the most requested treatment areas, with hands-on practice on real patients using Allergan Botox.",
               zones: ["Forehead", "Glabella", "Crow's feet", "Bunny lines"],
             },
             {
               id: "acido-hialuronico",
+              icon: "syringe",
               name: "Hyaluronic acid",
               text: "Master hyaluronic acid contouring using Allergan Juvederm on real patients.",
               zones: ["Non-surgical rhinoplasty", "Cheeks", "Nasolabial folds", "Lips"],
             },
             {
               id: "bioestimuladores",
+              icon: "test-tube",
               name: "Collagen biostimulators",
               text: "Learn the leading biostimulators on the market, Harmonyca or Radiesse, and their facial and body applications.",
               zones: ["Face", "Neck", "Arms", "Abdomen", "Legs", "Buttocks"],

@@ -320,18 +320,21 @@ export const academicPrograms = {
           techniques: [
             {
               id: "toxina-botulinica",
+              icon: "vial",
               name: "Toxina botulínica (botox)",
               text: "Aprende a aplicar toxina botulínica en las zonas más solicitadas en consulta, con práctica en pacientes reales y producto Botox de Allergan.",
               zones: ["Frente", "Entrecejo", "Contorno de ojos", "Bunny lines"],
             },
             {
               id: "acido-hialuronico",
+              icon: "syringe",
               name: "Ácido hialurónico",
               text: "Domina la modelación con ácido hialurónico trabajando con Juvederm de Allergan sobre pacientes reales.",
               zones: ["Rinomodelación", "Pómulos", "Surcos nasogenianos", "Labios"],
             },
             {
               id: "bioestimuladores",
+              icon: "test-tube",
               name: "Bioestimuladores de colágeno",
               text: "Conoce los principales bioestimuladores del mercado, Harmonyca o Radiesse, y su aplicación facial y corporal.",
               zones: ["Rostro", "Cuello", "Brazos", "Abdomen", "Piernas", "Glúteos"],
