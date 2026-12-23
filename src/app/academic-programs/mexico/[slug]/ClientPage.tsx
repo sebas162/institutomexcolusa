@@ -458,12 +458,18 @@ export default function ClientPage({ slug }: { slug: string }) {
                 </CardHeader>
                 <CardContent className="space-y-6">
                   <div className="border-l-2 border-primary/30 pl-4 space-y-6">
-                    <p className="font-semibold text-[#475569]">
-                      {(courseDetails as any).structureLabel ||
-                        (language === "es"
-                          ? "Teórico y práctico"
-                          : "Theoretical and practical")}
-                    </p>
+                    {/* La etiqueta solo en cursos con técnicas propias; si las
+                        técnicas son días del temario, cada día trae su título. */}
+                    {!(courseDetails as any).techniques.some(
+                      (technique: any) => technique.heading,
+                    ) && (
+                      <p className="font-semibold text-[#475569]">
+                        {(courseDetails as any).structureLabel ||
+                          (language === "es"
+                            ? "Teórico y práctico"
+                            : "Theoretical and practical")}
+                      </p>
+                    )}
                     {(courseDetails as any).structureIntro && (
                       <p className="text-sm text-[#475569] leading-relaxed">
                         {formatText((courseDetails as any).structureIntro)}
@@ -471,6 +477,36 @@ export default function ClientPage({ slug }: { slug: string }) {
                     )}
                     {(courseDetails as any).techniques.map((technique: any) => {
                       const Icon = TECHNIQUE_ICONS[technique.icon] || Target;
+                      // Técnica que es un día del temario: título y texto tal
+                      // cual del curriculum, un párrafo por cada salto doble.
+                      const module =
+                        technique.heading &&
+                        courseDetails.curriculum?.find(
+                          (item: any) => item.title === technique.heading,
+                        );
+                      if (module) {
+                        return (
+                          <div key={technique.id} className="space-y-3">
+                            <h3
+                              id={technique.id}
+                              className="scroll-mt-32 text-lg font-semibold text-[#1F2937] flex items-center gap-2"
+                            >
+                              <Icon className="h-6 w-6 text-primary" />
+                              {module.title}
+                            </h3>
+                            {module.topics
+                              .flatMap((topic: string) => topic.split(/\n\n/))
+                              .map((paragraph: string, idx: number) => (
+                                <p
+                                  key={idx}
+                                  className="text-sm text-[#475569] leading-relaxed"
+                                >
+                                  {formatText(paragraph.trim())}
+                                </p>
+                              ))}
+                          </div>
+                        );
+                      }
                       return (
                         <div key={technique.id} className="space-y-3">
                           <h3
@@ -895,6 +931,11 @@ export default function ClientPage({ slug }: { slug: string }) {
                   </h2>
                 </CardHeader>
                 <CardContent className="space-y-1">
+                  {(courseDetails as any).venueNote && (
+                    <p className="pb-2 text-sm text-[#475569]">
+                      {(courseDetails as any).venueNote}
+                    </p>
+                  )}
                   <p className="text-sm font-semibold text-[#1F2937]">
                     {(courseDetails as any).venue.name}
                   </p>

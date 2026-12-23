@@ -518,6 +518,66 @@ export const academicPrograms = {
           price: "Contactar para precios",
           capacity: "Inscripción limitada",
           certification: "Sí",
+          seoTitle: "Sueroterapia y Medicina Regenerativa Online | Mex-Col-USA",
+          seoDescription:
+            "Curso online de sueroterapia, quelación y medicina regenerativa para médicos: células madre, exosomas e implantes de placenta. 2 días con constancia STPS.",
+          seoLine:
+            "Curso online de 2 días · Para profesionales médicos · Constancia con valor curricular STPS · Diploma de la Alianza Americana de Medicina Estética de Estados Unidos, respaldada por una universidad americana",
+          // Curso online: JSON-LD con courseMode "Online" y sin location.
+          courseMode: "Online",
+          // Cada técnica apunta a un día del temario por su título exacto.
+          techniques: [
+            {
+              id: "sueroterapia",
+              icon: "droplets",
+              name: "Sueroterapia",
+              heading: "Día 1 Sueroterapia Explicación Teórica",
+            },
+            {
+              id: "medicina-regenerativa",
+              icon: "dna",
+              name: "Medicina regenerativa",
+              heading: "Día 2 Medicina Regenerativa Explicación Teórica",
+            },
+          ],
+          venueNote: "Este curso es 100% online. Estas son las oficinas del instituto.",
+          venue: {
+            name: "Instituto Mex-Col-USA, sede Ciudad de México",
+            city: "Ciudad de México, México",
+            address: "Av. Insurgentes Sur 546-piso 7, Roma Sur, Cuauhtémoc, 06760, CDMX",
+            postalAddress: {
+              streetAddress: "Av. Insurgentes Sur 546-piso 7, Roma Sur, Cuauhtémoc",
+              addressLocality: "Ciudad de México",
+              postalCode: "06760",
+              addressCountry: "MX",
+            },
+          },
+          faq: [
+            {
+              question: "¿El curso es online?",
+              answer: "Sí. Es un curso online de 2 días, de 9:00 am a 6:00 pm aprox.",
+            },
+            {
+              question: "¿Quién puede tomar el curso?",
+              answer: "Está dirigido a profesionales médicos.",
+            },
+            {
+              question: "¿Qué temas se ven?",
+              answer: "El día 1 es de sueroterapia: neuroestimulación, oxigenación celular, sistema inmunológico, metabolismo y eliminación de metales pesados. El día 2 es de medicina regenerativa: células madre mesenquimales, exosomas, implantes de placenta y quelación básica.",
+            },
+            {
+              question: "¿Qué incluye el curso?",
+              answer: "Material de apoyo digital.",
+            },
+            {
+              question: "¿Qué certificado recibo?",
+              answer: "Constancia de Asistencia y Participación del instituto, Constancia con Valor Curricular registrada ante la STPS (válida solo para nativos mexicanos) y diploma de la Alianza Americana de Medicina Estética de Estados Unidos, respaldada por una universidad americana, al aprobar la evaluación con mínimo 80%.",
+            },
+            {
+              question: "¿Cuándo es la próxima fecha?",
+              answer: "Abrimos grupos con cupo limitado. Escríbenos por WhatsApp para conocer la próxima fecha.",
+            },
+          ],
           targetAudience: {
             title: "Curso Dirigido:",
             highlighted: "Profesionales Médicos",

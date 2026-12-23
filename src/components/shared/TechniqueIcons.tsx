@@ -1,5 +1,5 @@
 import type { ComponentType } from "react";
-import { Syringe, TestTube } from "lucide-react";
+import { Dna, Droplets, Syringe, TestTube } from "lucide-react";
 
 // Frasco/vial en el estilo de lucide (lucide-react no incluye uno).
 export function VialIcon({ className }: { className?: string }) {
@@ -35,4 +35,6 @@ export const TECHNIQUE_ICONS: Record<
   vial: VialIcon,
   syringe: Syringe,
   "test-tube": TestTube,
+  droplets: Droplets,
+  dna: Dna,
 };

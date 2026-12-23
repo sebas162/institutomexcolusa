@@ -521,6 +521,66 @@ export const academicPrograms = {
           price: "Contact for pricing",
           capacity: "Limited enrollment",
           certification: "Yes",
+          seoTitle: "Online IV Therapy and Regenerative Medicine | Mex-Col-USA",
+          seoDescription:
+            "Online course in IV therapy, chelation and regenerative medicine for physicians: stem cells, exosomes and placenta implants. 2 days, STPS certificate.",
+          seoLine:
+            "2-day online course · For medical professionals · STPS curricular-value certificate (Mexico) · Diploma from the American Alliance of Aesthetic Medicine of the United States, backed by an American university",
+          // Online course: JSON-LD with courseMode "Online" and no location.
+          courseMode: "Online",
+          // Each technique points to a curriculum day by its exact title.
+          techniques: [
+            {
+              id: "sueroterapia",
+              icon: "droplets",
+              name: "Intravenous therapy",
+              heading: "Day 1 – Intravenous Therapy",
+            },
+            {
+              id: "medicina-regenerativa",
+              icon: "dna",
+              name: "Regenerative medicine",
+              heading: "Day 2 – Regenerative Medicine",
+            },
+          ],
+          venueNote: "This course is 100% online. These are the institute's offices.",
+          venue: {
+            name: "Instituto Mex-Col-USA, Mexico City campus",
+            city: "Mexico City, Mexico",
+            address: "Av. Insurgentes Sur 546-piso 7, Roma Sur, Cuauhtémoc, 06760, CDMX",
+            postalAddress: {
+              streetAddress: "Av. Insurgentes Sur 546-piso 7, Roma Sur, Cuauhtémoc",
+              addressLocality: "Ciudad de México",
+              postalCode: "06760",
+              addressCountry: "MX",
+            },
+          },
+          faq: [
+            {
+              question: "Is the course online?",
+              answer: "Yes. It is a 2-day online course, from 9:00 AM to 6:00 PM approx.",
+            },
+            {
+              question: "Who can take the course?",
+              answer: "It is intended for medical professionals.",
+            },
+            {
+              question: "What topics are covered?",
+              answer: "Day 1 covers intravenous therapy: neurostimulation, cellular oxygenation, immune system, metabolism and heavy metal removal. Day 2 covers regenerative medicine: mesenchymal stem cells, exosomes, placenta implants and basic chelation.",
+            },
+            {
+              question: "What does the course include?",
+              answer: "Digital support material.",
+            },
+            {
+              question: "What certificate do I receive?",
+              answer: "Certificate of Attendance and Participation from the institute, a curricular-value certificate registered with the STPS (Mexico; valid only for Mexican nationals) and a diploma from the American Alliance of Aesthetic Medicine of the United States, backed by an American university, upon passing the evaluation with a minimum of 80%.",
+            },
+            {
+              question: "When is the next date?",
+              answer: "We open groups with limited spots. Message us on WhatsApp to find out the next date.",
+            },
+          ],
           targetAudience: {
             title: "Course Directed For:",
             highlighted: "Medical Professionals",

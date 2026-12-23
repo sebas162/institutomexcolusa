@@ -106,7 +106,10 @@ export default async function Page({
               hasCourseInstance: {
                 "@type": "CourseInstance",
                 courseWorkload: courseDetails.duration,
-                ...(venue
+                // Curso online: sin location aunque tenga oficinas (venue).
+                ...(courseDetails.courseMode === "Online"
+                  ? { courseMode: "Online" }
+                  : venue
                   ? {
                       courseMode: "Onsite",
                       location: {
