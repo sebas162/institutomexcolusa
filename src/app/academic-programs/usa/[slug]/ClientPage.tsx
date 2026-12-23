@@ -418,74 +418,8 @@ export default function ClientPage({ slug }: { slug: string }) {
               </Card>
             )}
 
-            {/* Course structure with techniques (replaces curriculum) */}
-            {(courseDetails as any).techniques && (
-              <Card>
-                <CardHeader>
-                  <h2 className="text-2xl font-semibold leading-none tracking-tight flex items-center gap-2">
-                    <GraduationCap className="h-6 w-6 text-primary" />
-                    {language === "es"
-                      ? "Estructura del curso"
-                      : "Course structure"}
-                  </h2>
-                </CardHeader>
-                <CardContent className="space-y-6">
-                  <div className="border-l-2 border-primary/30 pl-4 space-y-6">
-                    <p className="font-semibold text-[#475569]">
-                      {(courseDetails as any).structureLabel ||
-                        (language === "es"
-                          ? "Teórico y práctico"
-                          : "Theoretical and practical")}
-                    </p>
-                    {(courseDetails as any).structureIntro && (
-                      <p className="text-sm text-[#475569] leading-relaxed">
-                        {formatText((courseDetails as any).structureIntro)}
-                      </p>
-                    )}
-                    {(courseDetails as any).techniques.map((technique: any) => {
-                      const Icon = TECHNIQUE_ICONS[technique.icon] || Target;
-                      return (
-                        <div key={technique.id} className="space-y-3">
-                          <h3
-                            id={technique.id}
-                            className="scroll-mt-32 text-lg font-semibold text-[#1F2937] flex items-center gap-2"
-                          >
-                            <Icon className="h-6 w-6 text-primary" />
-                            {technique.name}
-                          </h3>
-                          {technique.lead && (
-                            <p className="text-sm text-[#475569] leading-relaxed">
-                              {technique.lead}
-                            </p>
-                          )}
-                          {technique.zones && technique.zones.length > 0 && (
-                            <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2">
-                              {technique.zones.map((zone: string, idx: number) => (
-                                <li
-                                  key={idx}
-                                  className="flex items-start gap-2 text-sm text-[#475569]"
-                                >
-                                  <CheckCircle2 className="h-4 w-4 text-primary mt-0.5 flex-shrink-0" />
-                                  <span>{zone}</span>
-                                </li>
-                              ))}
-                            </ul>
-                          )}
-                        </div>
-                      );
-                    })}
-                    {(courseDetails as any).structureNote && (
-                      <p className="text-sm text-[#475569] leading-relaxed">
-                        {formatText((courseDetails as any).structureNote)}
-                      </p>
-                    )}
-                  </div>
-                </CardContent>
-              </Card>
-            )}
-
             {/* Curriculum */}
-            {!(courseDetails as any).techniques && courseDetails.curriculum && (
+            {courseDetails.curriculum && (
               <Card>
                 <CardHeader>
                   <CardTitle className="flex items-center gap-2">
@@ -520,6 +454,31 @@ export default function ClientPage({ slug }: { slug: string }) {
                             const isNewSection =
                               topic.startsWith("**") && topicIdx > 0;
                             const hasSpacing = hasNewLines || isNewSection;
+                            // Encabezado de técnica: mismo texto, como h3 con
+                            // ícono e id para los chips del hero.
+                            const technique = (
+                              courseDetails as any
+                            ).techniques?.find(
+                              (item: any) => item.heading === topic,
+                            );
+                            if (technique) {
+                              const Icon =
+                                TECHNIQUE_ICONS[technique.icon] || Target;
+                              return (
+                                <li
+                                  key={topicIdx}
+                                  className={`text-sm ${hasSpacing ? "!mt-8" : ""}`}
+                                >
+                                  <h3
+                                    id={technique.id}
+                                    className="scroll-mt-32 flex items-center gap-2 text-base font-semibold text-[#1F2937]"
+                                  >
+                                    <Icon className="h-5 w-5 text-primary" />
+                                    <span>{formatText(topic)}</span>
+                                  </h3>
+                                </li>
+                              );
+                            }
                             const isLongText =
                               topic.includes("\n") && topic.length > 200;
                             const isLongParagraph =
