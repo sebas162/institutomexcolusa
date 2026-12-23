@@ -140,13 +140,21 @@ export default function ClientPage({ slug }: { slug: string }) {
     );
   }
 
+  // Hero ajustado en desktop solo para cursos con seoLine; en móvil y en los
+  // demás cursos las clases son exactamente las de antes.
+  const hasSeoHero = Boolean((courseDetails as any).seoLine);
+
   return (
     <div className="min-h-screen bg-background">
       {/* Hero Section */}
       <section
         /* className="relative overflow-hidden"
         style={{ height: "458.14px" }} */
-        className="relative w-full section-modern min-h-[500px] sm:min-h-[600px] md:h-screen -mt-16"
+        className={
+          hasSeoHero
+            ? "relative w-full section-modern min-h-[500px] sm:min-h-[600px] md:min-h-screen md:flex md:flex-col -mt-16"
+            : "relative w-full section-modern min-h-[500px] sm:min-h-[600px] md:h-screen -mt-16"
+        }
       >
         <div className="absolute inset-0">
           <OptimizedImage
@@ -159,7 +167,13 @@ export default function ClientPage({ slug }: { slug: string }) {
           />
           <div className="absolute inset-0 bg-black/30"></div>
         </div>
-        <div className="container mx-auto px-4 relative z-10 h-full flex flex-col">
+        <div
+          className={
+            hasSeoHero
+              ? "container mx-auto px-4 relative z-10 h-full flex flex-col md:flex-1"
+              : "container mx-auto px-4 relative z-10 h-full flex flex-col"
+          }
+        >
           <div className="flex items-center justify-between pt-4 md:pt-8 lg:pt-6 pr-4 md:pr-4 lg:pr-6">
             <Button
               asChild
@@ -182,17 +196,35 @@ export default function ClientPage({ slug }: { slug: string }) {
               />
             </div>
           </div>
-          <div className="mt-60 md:mt-auto flex flex-col text-white gap-3 pb-6 md:pb-12 lg:pb-16 ml-5">
+          <div
+            className={
+              hasSeoHero
+                ? "mt-60 md:mt-auto flex flex-col text-white gap-3 pb-6 md:pb-16 lg:pb-20 ml-5"
+                : "mt-60 md:mt-auto flex flex-col text-white gap-3 pb-6 md:pb-12 lg:pb-16 ml-5"
+            }
+          >
             <Badge className="w-fit bg-primary text-primary-foreground">
               <MapPin className="mr-1 h-3 w-3" />
               México
             </Badge>
-            <div className="flex flex-col gap-3 w-full px-4 sm:px-6 md:px-0 md:max-w-3xl">
-              <h1 className="font-headline text-3xl sm:text-3xl md:text-4xl lg:text-6xl font-bold tracking-tight leading-tight text-balance">
+            <div
+              className={
+                hasSeoHero
+                  ? "flex flex-col gap-3 w-full px-4 sm:px-6 md:px-0 md:max-w-4xl"
+                  : "flex flex-col gap-3 w-full px-4 sm:px-6 md:px-0 md:max-w-3xl"
+              }
+            >
+              <h1
+                className={
+                  hasSeoHero
+                    ? "font-headline text-3xl sm:text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight leading-tight text-balance"
+                    : "font-headline text-3xl sm:text-3xl md:text-4xl lg:text-6xl font-bold tracking-tight leading-tight text-balance"
+                }
+              >
                 {courseDetails.title}
               </h1>
               {(courseDetails as any).seoLine && (
-                <p className="text-base md:text-lg lg:text-xl text-white leading-relaxed drop-shadow-md">
+                <p className="text-base md:text-lg md:max-w-3xl text-white leading-relaxed drop-shadow-md">
                   {(courseDetails as any).seoLine}
                 </p>
               )}
