@@ -275,7 +275,7 @@ export default function ClientPage({ slug }: { slug: string }) {
                 )}
 
                 {courseDetails.location &&
-                  (slug === "phlebotomy-technician" ||
+                  (slug === "phlebotomy-course" ||
                     slug === "mini-lifting-usa" ||
                     slug === "master-class-4-techniques") && (
                     <div className="flex items-start gap-3">

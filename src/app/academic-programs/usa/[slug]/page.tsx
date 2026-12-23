@@ -101,6 +101,8 @@ export default async function Page({
           sameAs: "https://www.institutomexcolusa.com/",
         },
         image: `${baseUrl}${resolveHeroImage(slug).src}`,
+        // Idioma del curso si el curso lo declara (inLanguage).
+        ...(courseDetails.inLanguage ? { inLanguage: courseDetails.inLanguage } : {}),
         ...(separateBreadcrumb ? {} : { breadcrumb: breadcrumbList }),
         ...(courseDetails.duration
           ? {

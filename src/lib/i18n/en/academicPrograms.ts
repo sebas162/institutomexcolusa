@@ -386,11 +386,58 @@ export const academicPrograms = {
           format: "In-person",
           duration: "2 days Theoretical and Practical",
           schedule: "9:00 am – 5:00 pm approx.",
-          location: "Los Angeles, CA",
+          location: "Houston, Texas, USA",
           price: "Contact for pricing",
           capacity: "Limited enrollment",
           certification: "Yes",
           idCard: "Yes",
+          seoTitle: "Spanish Phlebotomy Course in Houston | Mex-Col-USA",
+          seoDescription:
+            "Phlebotomy course in Spanish in Houston for healthcare professionals: 2 days of theory and practice, technician certificate and 2-year national ID Card.",
+          seoLine:
+            "2 in-person days in Houston · Course taught in Spanish · Theory and practice · Phlebotomy Technician Certificate · ID Card valid for 2 years nationwide",
+          // Language the course is taught in (JSON-LD inLanguage).
+          inLanguage: "es",
+          // Single-block curriculum: its paragraphs without repeating the title.
+          structureSingleBlock: true,
+          venue: {
+            name: "Instituto Mex-Col-USA, Houston campus",
+            city: "Houston, Texas, USA",
+            address: "1250 West Sam Houston Parkway South, Suite 240, Houston, TX 77042",
+            postalAddress: {
+              streetAddress: "1250 West Sam Houston Parkway South, Suite 240",
+              addressLocality: "Houston",
+              addressRegion: "TX",
+              postalCode: "77042",
+              addressCountry: "US",
+            },
+          },
+          faq: [
+            {
+              question: "Who is the course for?",
+              answer: "For healthcare professionals and students: nurses, doctors, laboratory technicians, medical assistants, paramedics and health sciences students. No prior phlebotomy experience is required.",
+            },
+            {
+              question: "What language is it taught in?",
+              answer: "In Spanish.",
+            },
+            {
+              question: "What certification do I receive?",
+              answer: "A triple certification: Phlebotomy Technician Certificate, ID Card valid for 2 years nationwide and Certificate of Attendance and Participation from Instituto Mex-Col-USA.",
+            },
+            {
+              question: "What does the course include?",
+              answer: "Physical copy of the presentation, phlebotomy technician certificate, ID Card valid for 2 years nationwide and personalized practice.",
+            },
+            {
+              question: "How long is it and where is it held?",
+              answer: "2 in-person days, theory and practice, from 9:00 am to 5:00 pm approx., in Houston, Texas.",
+            },
+            {
+              question: "When is the next date?",
+              answer: "We open groups with limited spots. Message us on WhatsApp to find out the next date.",
+            },
+          ],
           targetAudience: {
             title: "Course Directed For:",
             highlighted: "Healthcare professionals",

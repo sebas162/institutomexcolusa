@@ -386,11 +386,58 @@ export const academicPrograms = {
           format: "Presencial",
           duration: "2 días Teórico y Práctico",
           schedule: "9:00 am – 5:00 pm aprox.",
-          location: "Los Angeles, CA",
+          location: "Houston, Texas, USA",
           price: "Contactar para precios",
           capacity: "Inscripción limitada",
           certification: "Sí",
           idCard: "Sí",
+          seoTitle: "Curso de Flebotomía en Español en Houston | Mex-Col-USA",
+          seoDescription:
+            "Curso de flebotomía en español en Houston para profesionales de la salud: 2 días teórico-prácticos, certificado de técnico e ID Card nacional por 2 años.",
+          seoLine:
+            "2 días presenciales en Houston · Curso en español · Teórico y práctico · Certificado de técnico en flebotomía · ID Card válida por 2 años a nivel nacional",
+          // Idioma en que se imparte (JSON-LD inLanguage).
+          inLanguage: "es",
+          // Temario de un solo bloque: sus párrafos sin repetir el título.
+          structureSingleBlock: true,
+          venue: {
+            name: "Instituto Mex-Col-USA, sede Houston",
+            city: "Houston, Texas, USA",
+            address: "1250 West Sam Houston Parkway South, Suite 240, Houston, TX 77042",
+            postalAddress: {
+              streetAddress: "1250 West Sam Houston Parkway South, Suite 240",
+              addressLocality: "Houston",
+              addressRegion: "TX",
+              postalCode: "77042",
+              addressCountry: "US",
+            },
+          },
+          faq: [
+            {
+              question: "¿Para quién es el curso?",
+              answer: "Para profesionales y estudiantes del área de la salud: enfermeros, médicos, técnicos de laboratorio, asistentes médicos, paramédicos y estudiantes de ciencias de la salud. No se requiere experiencia previa en flebotomía.",
+            },
+            {
+              question: "¿En qué idioma se imparte?",
+              answer: "En español.",
+            },
+            {
+              question: "¿Qué certificación recibo?",
+              answer: "Una triple certificación: Certificado de Técnico en Flebotomía, ID Card válida por 2 años a nivel nacional y Constancia de Asistencia y Participación del Instituto Mex-Col-USA.",
+            },
+            {
+              question: "¿Qué incluye el curso?",
+              answer: "Copia de la presentación en físico, certificado de técnico en flebotomía, ID Card válida por 2 años a nivel nacional y práctica personalizada.",
+            },
+            {
+              question: "¿Cuánto dura y dónde se imparte?",
+              answer: "2 días presenciales, teórico y prácticos, de 9:00 am a 5:00 pm aprox., en Houston, Texas.",
+            },
+            {
+              question: "¿Cuándo es la próxima fecha?",
+              answer: "Abrimos grupos con cupo limitado. Escríbenos por WhatsApp para conocer la próxima fecha.",
+            },
+          ],
           targetAudience: {
             title: "Curso Dirigido:",
             highlighted: "Profesionales del área de la salud",
