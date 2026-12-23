@@ -437,6 +437,14 @@ export const academicPrograms = {
               answer: "2 días presenciales, teórico y prácticos, de 9:00 am a 5:00 pm aprox., en Houston, Texas.",
             },
             {
+              question: "¿Cómo es la práctica?",
+              answer: "La práctica se realiza primero en modelos sintéticos y después entre los mismos estudiantes, bajo supervisión.",
+            },
+            {
+              question: "¿Hay examen?",
+              answer: "Sí. Al final del curso se presenta un examen evaluativo, que se exige para obtener el certificado.",
+            },
+            {
               question: "¿Cuándo es la próxima fecha?",
               answer: "Abrimos grupos con cupo limitado. Escríbenos por WhatsApp para conocer la próxima fecha.",
             },

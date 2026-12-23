@@ -437,6 +437,14 @@ export const academicPrograms = {
               answer: "2 in-person days, theory and practice, from 9:00 am to 5:00 pm approx., in Houston, Texas.",
             },
             {
+              question: "What is the practice like?",
+              answer: "Practice is done first on synthetic models and then among the students themselves, under supervision.",
+            },
+            {
+              question: "Is there an exam?",
+              answer: "Yes. At the end of the course there is an evaluation exam, which is required to obtain the certificate.",
+            },
+            {
               question: "When is the next date?",
               answer: "We open groups with limited spots. Message us on WhatsApp to find out the next date.",
             },
