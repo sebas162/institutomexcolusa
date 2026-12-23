@@ -600,7 +600,7 @@ export const academicPrograms = {
       courses: [
         {
           title:
-            "Master class 4 técnicas armonización, modelación y perfilación facial “toxina botulínica / ácido hialurónico / bioestimuladores / hilos PDO”.",
+            "Master class 3 técnicas armonización, modelación y perfilación facial “toxina botulínica / ácido hialurónico / bioestimuladores”.",
           description:
             "Aprende técnicas avanzadas de armonización facial para resultados profesionales y naturales.",
           image: "@/assets/img-heros/img-hero-cursos/master-class-col.webp",
@@ -626,18 +626,69 @@ export const academicPrograms = {
       courseDetails: {
         "master-class-facial-modeling": {
           title:
-            "Master class 4 técnicas armonización, modelación y perfilación facial “toxina botulínica / ácido hialurónico / bioestimuladores / hilos PDO”",
+            "Master class 3 técnicas armonización, modelación y perfilación facial “toxina botulínica / ácido hialurónico / bioestimuladores”",
           subtitle: "Formación Integral en Medicina Estética Facial y Corporal",
           description:
             "Curso presencial con 2 días teóricos y 2 días de práctica intensiva. Aprende las técnicas más innovadoras en medicina estética con productos de los mejores laboratorios mundiales certificados por INVIMA, FDA y COFEPRIS.",
           heroImage: "@/assets/img-heros/img-hero-cursos/master-class-col.webp",
           format: "Presencial",
-          duration: "2 días teóricos y 2 días prácticos",
+          duration: "4 días Teórico - Práctico",
           schedule: "9:00 am - 7:00 pm Aprox",
           location: "Bogotá, Colombia",
           price: "Contactar para precios",
           capacity: "Grupos reducidos",
           certification: "Sí",
+          seoTitle: "Master Class de Armonización Facial en Bogotá | Mex-Col-USA",
+          seoDescription:
+            "Aprende toxina botulínica, ácido hialurónico y bioestimuladores con práctica en pacientes reales en Bogotá. Curso presencial de 4 días.",
+          seoLine:
+            "4 días presenciales en Bogotá · Práctica con pacientes reales · Productos incluidos",
+          techniques: [
+            {
+              id: "acido-hialuronico",
+              icon: "syringe",
+              name: "Ácido hialurónico",
+              heading: "Ácido Hialurónico",
+            },
+            {
+              id: "toxina-botulinica",
+              icon: "vial",
+              name: "Toxina botulínica",
+              heading: "Toxina Botulínica",
+            },
+            {
+              id: "bioestimuladores",
+              icon: "test-tube",
+              name: "Bioestimuladores de colágeno",
+              heading: "Bioestimuladores de Colágeno",
+            },
+          ],
+          // Solo para el JSON-LD (ciudad, sin sede fija): no se muestra tarjeta de sede.
+          venue: {
+            name: "Bogotá, Colombia",
+            postalAddress: {
+              addressLocality: "Bogotá",
+              addressCountry: "CO",
+            },
+          },
+          faq: [
+            {
+              question: "¿El curso incluye práctica con pacientes reales?",
+              answer: "Sí. Cada participante practica con pacientes reales bajo supervisión, con el producto incluido.",
+            },
+            {
+              question: "¿Los productos están incluidos?",
+              answer: "Sí. Cada participante tiene incluido el producto para trabajar con su modelo.",
+            },
+            {
+              question: "¿Cuánto dura y dónde se imparte?",
+              answer: "4 días presenciales (2 teóricos y 2 prácticos) en Bogotá, Colombia, de 9:00 am a 7:00 pm aprox.",
+            },
+            {
+              question: "¿Cuándo es la próxima fecha?",
+              answer: "Abrimos grupos con cupo limitado. Escríbenos por WhatsApp para conocer la próxima fecha.",
+            },
+          ],
           overview: [
             "Formación responsable con los más altos estándares de seguridad, ética y conocimiento científico",
             "Práctica intensiva de 2 días con productos de calidad certificados internacionalmente",
@@ -685,17 +736,6 @@ export const academicPrograms = {
               ],
             },
             {
-              title: "Hilos PDO Liso o Mono",
-              topics: [
-                "Aplica protocolos de rejuvenecimiento con efecto **lifting inmediato** en:",
-                "Contorno mandibular",
-                "Papada",
-                "Abdomen",
-                "Glúteos",
-                "Otras zonas corporales",
-              ],
-            },
-            {
               title: "Bioestimuladores de Colágeno",
               topics: [
                 "Conoce los principales bioestimuladores disponibles en el mercado y su aplicación en:",
@@ -719,10 +759,9 @@ export const academicPrograms = {
             "**Avales y Respaldos Institucionales:**\n\nLos cursos y actualizaciones que impartimos al ser educación continua están registrados en la secretaría del trabajo y previsión social (en México). Al finalizar la práctica de su capacitación le será aplicada una evaluación de conocimiento, habilidades y destreza, la cual está sujeta al puntaje mínimo para obtener su certificado el cual se expide después de que **INSTITUTO MEX-COL-USA** haya evaluado y reportado que la evaluación fue aprobada por cada asistente. Misma que deberá ser aprobada con el porcentaje mínimo del **80%**\n\n**Constancia de Asistencia y Participación:** Emitida por **INSTITUTO MEX-COL-USA**, certifica la participación activa y el cumplimiento de los módulos teórico-prácticos del curso, brindando respaldo académico y formativo.\n\n**Diploma:** INSTITUTO MEX-COL-USA, en convenio con la Alianza Americana de Medicina Estética, en su calidad de entidad registrada como educación continua, con el fin de respaldar y formalizar tu proceso de capacitación, será acreedor a una constancia por la Alianza Americana de Medicina Estética de Estados Unidos, misma que está respaldada por una universidad americana, institución que aportará mayor valor, prestigio y credibilidad a tu trayectoria profesional.",
           ],
           includes: [
-            "Ácido Hialurónico Juvederm-Allergan (certificado FDA, INVIMA, COFEPRIS)",
-            "Toxina Botulínica Botox-Allergan (certificado FDA, INVIMA, COFEPRIS)",
-            "Hilos PDO Monos o Lisos (certificados internacionales)",
-            "Bioestimulador Harmonyca o Radiesse (certificados internacionales)",
+            "Ácido Hialurónico (certificado FDA, INVIMA, COFEPRIS)",
+            "Toxina Botulínica (certificado FDA, INVIMA, COFEPRIS)",
+            "Bioestimulador (certificados internacionales)",
             "Material didáctico completo",
             "Certificado internacional al aprobar",
             "Acceso a práctica con pacientes reales",

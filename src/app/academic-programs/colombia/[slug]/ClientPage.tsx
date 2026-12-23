@@ -24,6 +24,7 @@ import {
   MessageCircle,
   Package,
   ClipboardList,
+  ChevronDown,
 } from "lucide-react";
 import { FaWhatsapp } from "react-icons/fa";
 import { useLanguage } from "@/hooks/use-language";
@@ -38,6 +39,7 @@ import comentario2 from "@/assets/img-comentarios/comentario-2.jpeg";
 import comentario3 from "@/assets/img-comentarios/comentario-3.jpeg";
 import { useAutoPauseVideos } from "@/hooks/use-auto-pause-videos";
 import { useIsMobile } from "@/hooks/use-mobile";
+import { TECHNIQUE_ICONS } from "@/components/shared/TechniqueIcons";
 
 // Dynamic imports for below-the-fold components
 const ProductsMarquee = dynamic(
@@ -101,13 +103,21 @@ export default function ClientPage({ slug }: { slug: string }) {
     );
   }
 
+  // Hero ajustado solo para cursos con seoLine; los demás cursos conservan
+  // exactamente las clases de antes.
+  const hasSeoHero = Boolean((courseDetails as any).seoLine);
+
   return (
     <div className="min-h-screen bg-background">
       {/* Hero Section */}
       <section
         /* className="relative overflow-hidden"
         style={{ height: "458.14px" }} */
-        className="relative w-full section-modern min-h-[500px] sm:min-h-[600px] md:h-screen -mt-16"
+        className={
+          hasSeoHero
+            ? "relative w-full section-modern min-h-[500px] sm:min-h-[600px] md:min-h-screen md:flex md:flex-col -mt-16"
+            : "relative w-full section-modern min-h-[500px] sm:min-h-[600px] md:h-screen -mt-16"
+        }
       >
         <div className="absolute inset-0">
           <OptimizedImage
@@ -120,7 +130,13 @@ export default function ClientPage({ slug }: { slug: string }) {
           />
           <div className="absolute inset-0 bg-black/30"></div>
         </div>
-        <div className="container mx-auto px-4 relative z-10 h-full flex flex-col">
+        <div
+          className={
+            hasSeoHero
+              ? "container mx-auto px-4 relative z-10 h-full flex flex-col md:flex-1"
+              : "container mx-auto px-4 relative z-10 h-full flex flex-col"
+          }
+        >
           <div className="flex items-center justify-between pt-4 md:pt-8 lg:pt-6 pr-4 md:pr-4 lg:pr-6">
             <Button
               asChild
@@ -143,15 +159,48 @@ export default function ClientPage({ slug }: { slug: string }) {
               />
             </div>
           </div>
-          <div className="mt-60 md:mt-auto flex flex-col text-white gap-3 pb-6 md:pb-12 lg:pb-16 ml-5">
+          <div
+            className={
+              hasSeoHero
+                ? "mt-32 md:mt-auto flex flex-col text-white gap-3 pb-6 md:pb-16 lg:pb-20 ml-5"
+                : "mt-60 md:mt-auto flex flex-col text-white gap-3 pb-6 md:pb-12 lg:pb-16 ml-5"
+            }
+          >
             <Badge className="w-fit bg-primary text-primary-foreground">
               <MapPin className="mr-1 h-3 w-3" />
               Colombia
             </Badge>
-            <div className="flex flex-col gap-3 w-full px-4 sm:px-6 md:px-0 md:max-w-3xl">
+            <div
+              className={
+                hasSeoHero
+                  ? "flex flex-col gap-3 w-full px-4 sm:px-6 md:px-0 md:max-w-4xl"
+                  : "flex flex-col gap-3 w-full px-4 sm:px-6 md:px-0 md:max-w-3xl"
+              }
+            >
               <h1 className="font-headline text-[26px] md:text-3xl lg:text-4xl font-bold tracking-tight leading-tight text-balance">
                 {courseDetails.title}
               </h1>
+              {(courseDetails as any).seoLine && (
+                <p className="text-[15px] md:text-lg md:max-w-3xl text-white leading-relaxed drop-shadow-md">
+                  {(courseDetails as any).seoLine}
+                </p>
+              )}
+              {(courseDetails as any).techniques && (
+                <nav
+                  aria-label={language === "es" ? "Técnicas del curso" : "Course techniques"}
+                  className="flex flex-wrap gap-2 pt-1"
+                >
+                  {(courseDetails as any).techniques.map((technique: any) => (
+                    <a
+                      key={technique.id}
+                      href={`#${technique.id}`}
+                      className="inline-flex items-center rounded-full border border-white/40 bg-white/10 px-4 py-1.5 text-sm font-medium text-white backdrop-blur-sm transition-colors duration-200 hover:bg-white/25 hover:border-white/60"
+                    >
+                      {technique.name}
+                    </a>
+                  ))}
+                </nav>
+              )}
             </div>
           </div>
         </div>
@@ -254,7 +303,9 @@ export default function ClientPage({ slug }: { slug: string }) {
                   </div>
                 )}
 
-                {courseDetails.location && slug === "mini-lifting-colombia" && (
+                {courseDetails.location &&
+                  (slug === "mini-lifting-colombia" ||
+                    slug === "master-class-facial-modeling") && (
                   <div className="flex items-start gap-3">
                     <MapPin className="h-5 w-5 text-primary mt-0.5" />
                     <div>
@@ -389,8 +440,111 @@ export default function ClientPage({ slug }: { slug: string }) {
               </Card>
             )}
 
+            {/* Course structure with techniques: mismo markup que México;
+                el texto sale tal cual del curriculum original del curso
+                (en ES son bloques por técnica, en EN encabezados en negrita). */}
+            {(courseDetails as any).techniques &&
+              courseDetails.curriculum &&
+              (() => {
+                const techniques = (courseDetails as any).techniques;
+                const findTechnique = (text: string) =>
+                  techniques.find((item: any) => item.heading === text);
+                const items: string[] = [];
+                let label: string | undefined;
+                courseDetails.curriculum.forEach((module: any, idx: number) => {
+                  if (findTechnique(module.title)) items.push(module.title);
+                  else if (idx === 0) label = module.title;
+                  items.push(...module.topics);
+                });
+                const intro: string[] = [];
+                const notes: string[] = [];
+                const groups: { technique: any; lead?: string; zones: string[] }[] = [];
+                items.forEach((raw) => {
+                  const text = raw.trim();
+                  const technique = findTechnique(text);
+                  if (technique) {
+                    groups.push({ technique, zones: [] });
+                  } else if (groups.length === 0) {
+                    intro.push(text);
+                  } else {
+                    const group = groups[groups.length - 1];
+                    if (group.lead === undefined) group.lead = text;
+                    // Frase larga al final (no es una zona): nota final.
+                    else if (text.length > 60) notes.push(text);
+                    else group.zones.push(text);
+                  }
+                });
+                return (
+                  <Card>
+                    <CardHeader>
+                      <h2 className="text-2xl font-semibold leading-none tracking-tight flex items-center gap-2">
+                        <GraduationCap className="h-6 w-6 text-primary" />
+                        {language === "es"
+                          ? "Estructura del curso"
+                          : "Course structure"}
+                      </h2>
+                    </CardHeader>
+                    <CardContent className="space-y-6">
+                      <div className="border-l-2 border-primary/30 pl-4 space-y-6">
+                        {label && (
+                          <p className="font-semibold text-[#475569]">{label}</p>
+                        )}
+                        {intro.map((text, idx) => (
+                          <p
+                            key={idx}
+                            className="text-sm text-[#475569] leading-relaxed"
+                          >
+                            {formatText(text)}
+                          </p>
+                        ))}
+                        {groups.map(({ technique, lead, zones }) => {
+                          const Icon = TECHNIQUE_ICONS[technique.icon] || Target;
+                          return (
+                            <div key={technique.id} className="space-y-3">
+                              <h3
+                                id={technique.id}
+                                className="scroll-mt-32 text-lg font-semibold text-[#1F2937] flex items-center gap-2"
+                              >
+                                <Icon className="h-6 w-6 text-primary" />
+                                {technique.heading.replace(/\*\*/g, "")}
+                              </h3>
+                              {lead && (
+                                <p className="text-sm text-[#475569] leading-relaxed">
+                                  {formatText(lead)}
+                                </p>
+                              )}
+                              {zones.length > 0 && (
+                                <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                                  {zones.map((zone, idx) => (
+                                    <li
+                                      key={idx}
+                                      className="flex items-start gap-2 text-sm text-[#475569]"
+                                    >
+                                      <CheckCircle2 className="h-4 w-4 text-primary mt-0.5 flex-shrink-0" />
+                                      <span>{formatText(zone)}</span>
+                                    </li>
+                                  ))}
+                                </ul>
+                              )}
+                            </div>
+                          );
+                        })}
+                        {notes.map((text, idx) => (
+                          <p
+                            key={idx}
+                            className="text-sm text-[#475569] leading-relaxed"
+                          >
+                            {formatText(text)}
+                          </p>
+                        ))}
+                      </div>
+                    </CardContent>
+                  </Card>
+                );
+              })()}
+
             {/* Curriculum */}
-            {courseDetails.curriculum && (
+            {!(courseDetails as any).techniques && courseDetails.curriculum && (
               <Card>
                 <CardHeader>
                   <CardTitle className="flex items-center gap-2">
@@ -833,6 +987,33 @@ export default function ClientPage({ slug }: { slug: string }) {
                         : "Verified Testimonial"}
                     </span>
                   </div>
+                </CardContent>
+              </Card>
+            )}
+
+            {/* FAQ */}
+            {(courseDetails as any).faq && (
+              <Card>
+                <CardHeader>
+                  <h2 className="text-2xl font-semibold leading-none tracking-tight flex items-center gap-2">
+                    <MessageCircle className="h-6 w-6 text-primary" />
+                    {language === "es"
+                      ? "Preguntas frecuentes"
+                      : "Frequently asked questions"}
+                  </h2>
+                </CardHeader>
+                <CardContent className="divide-y">
+                  {(courseDetails as any).faq.map((item: any, idx: number) => (
+                    <details key={idx} className="group py-3">
+                      <summary className="flex cursor-pointer list-none items-center justify-between gap-4 text-sm font-semibold text-[#1F2937] [&::-webkit-details-marker]:hidden">
+                        <h3>{item.question}</h3>
+                        <ChevronDown className="h-4 w-4 flex-shrink-0 text-primary transition-transform duration-200 group-open:rotate-180" />
+                      </summary>
+                      <p className="pt-2 text-sm text-[#475569] leading-relaxed">
+                        {item.answer}
+                      </p>
+                    </details>
+                  ))}
                 </CardContent>
               </Card>
             )}

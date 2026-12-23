@@ -603,7 +603,7 @@ export const academicPrograms = {
       courses: [
         {
           title:
-            "Master Class: Four Techniques in Facial Harmonization, Facial Contouring, and Profiling Botulinum Toxin, Hyaluronic Acid, Biostimulators, and PDO Threads",
+            "Master Class: 3 Techniques in Facial Harmonization, Facial Contouring, and Profiling Botulinum Toxin, Hyaluronic Acid, and Biostimulators",
           description:
             "Learn advanced facial harmonization techniques for professional, natural results.",
           image: "@/assets/img-heros/img-hero-cursos/master-class-col.webp",
@@ -629,19 +629,70 @@ export const academicPrograms = {
       courseDetails: {
         "master-class-facial-modeling": {
           title:
-            "Master Class: Four Techniques in Facial Harmonization, Facial Contouring, and Profiling Botulinum Toxin, Hyaluronic Acid, Biostimulators, and PDO Threads",
+            "Master Class: 3 Techniques in Facial Harmonization, Facial Contouring, and Profiling Botulinum Toxin, Hyaluronic Acid, and Biostimulators",
           subtitle:
             "Comprehensive Training in Facial and Body Aesthetic Medicine",
           description:
             "In-person course with 2 theoretical days and 2 intensive practice days. Learn the most innovative techniques in aesthetic medicine with products from the world's best laboratories certified by INVIMA, FDA, and COFEPRIS.",
           heroImage: "@/assets/img-heros/img-hero-cursos/master-class-col.webp",
           format: "In-person",
-          duration: "2 theoretical days and 2 practical days",
+          duration: "4 days, Theory - Practice",
           schedule: "9:00 AM – 7:00 PM approx.",
           location: "Bogotá, Colombia",
           price: "Contact for pricing",
           capacity: "Small groups",
           certification: "Yes",
+          seoTitle: "Facial Harmonization Master Class in Bogotá | Mex-Col-USA",
+          seoDescription:
+            "Learn botulinum toxin, hyaluronic acid and biostimulators with hands-on practice on real patients in Bogotá. 4-day in-person course.",
+          seoLine:
+            "4 in-person days in Bogotá · Hands-on practice with real patients · Products included",
+          techniques: [
+            {
+              id: "acido-hialuronico",
+              icon: "syringe",
+              name: "Hyaluronic acid",
+              heading: "**Hyaluronic Acid**",
+            },
+            {
+              id: "toxina-botulinica",
+              icon: "vial",
+              name: "Botulinum toxin",
+              heading: "**Botulinum Toxin**",
+            },
+            {
+              id: "bioestimuladores",
+              icon: "test-tube",
+              name: "Collagen biostimulators",
+              heading: "**Collagen Biostimulators**",
+            },
+          ],
+          // JSON-LD only (city, no fixed venue): no venue card is shown.
+          venue: {
+            name: "Bogotá, Colombia",
+            postalAddress: {
+              addressLocality: "Bogotá",
+              addressCountry: "CO",
+            },
+          },
+          faq: [
+            {
+              question: "Does the course include practice with real patients?",
+              answer: "Yes. Each participant practices on real patients under supervision, with the product included.",
+            },
+            {
+              question: "Are the products included?",
+              answer: "Yes. Each participant has the product included to work with their model.",
+            },
+            {
+              question: "How long is it and where is it held?",
+              answer: "4 in-person days (2 theoretical and 2 practical) in Bogotá, Colombia, from 9:00 AM to 7:00 PM approx.",
+            },
+            {
+              question: "When is the next date?",
+              answer: "We open groups with limited spots. Message us on WhatsApp to find out the next date.",
+            },
+          ],
           overview: [
             "Responsible training with the highest standards of safety, ethics, and scientific knowledge",
             "2-day intensive practice with internationally certified quality products",
@@ -678,13 +729,6 @@ export const academicPrograms = {
                 "Glabella (between the eyebrows)",
                 "Eye contour",
                 "Bunny lines\n",
-                "**PDO Threads (Smooth / Mono)**",
-                "Apply rejuvenation protocols with immediate lifting effects in:",
-                "Jawline",
-                "Double chin",
-                "Abdomen",
-                "Buttocks",
-                "Other body areas\n",
                 "**Collagen Biostimulators**",
                 "Learn about the main biostimulators available on the market and their application in:",
                 "Arms",
@@ -698,10 +742,9 @@ export const academicPrograms = {
             },
           ],
           includes: [
-            "Hyaluronic Acid Juvederm–Allergan (FDA, INVIMA, COFEPRIS certified)",
-            "Botulinum Toxin Botox–Allergan (FDA, INVIMA, COFEPRIS certified)",
-            "PDO Threads, Smooth or Mono (internationally certified)",
-            "Biostimulator Harmonyca or Radiesse (internationally certified)",
+            "Hyaluronic Acid (FDA, INVIMA, COFEPRIS certified)",
+            "Botulinum Toxin (FDA, INVIMA, COFEPRIS certified)",
+            "Biostimulator (internationally certified)",
             "Complete educational materials",
             "International certificate upon successful completion",
             "Access to hands-on practice with real patients",

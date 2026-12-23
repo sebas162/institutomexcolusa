@@ -15,7 +15,7 @@ export const home = {
       {
         country: "USA",
         course:
-          "Master Class: Four Techniques in Facial Harmonization, Facial Contouring, and Profiling Botulinum Toxin, Hyaluronic Acid, Biostimulators, and PDO Threads",
+          "Master Class: 3 Techniques in Facial Harmonization, Facial Contouring, and Profiling Botulinum Toxin, Hyaluronic Acid, and Biostimulators",
         description:
           "Learn advanced facial harmonization techniques with professional results through hands-on training.",
         image: "https://picsum.photos/seed/usa/600/400",
