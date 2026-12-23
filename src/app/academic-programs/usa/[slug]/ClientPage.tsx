@@ -119,7 +119,7 @@ export default function ClientPage({ slug }: { slug: string }) {
               USA
             </Badge>
             <div className="flex flex-col gap-3 w-full px-4 sm:px-6 md:px-0 md:max-w-3xl">
-              <h1 className="font-headline text-3xl sm:text-3xl md:text-4xl lg:text-6xl font-bold tracking-tight leading-tight text-balance">
+              <h1 className="font-headline text-[26px] md:text-3xl lg:text-4xl font-bold tracking-tight leading-tight text-balance">
                 {courseDetails.title}
               </h1>
             </div>

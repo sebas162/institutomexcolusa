@@ -322,24 +322,28 @@ export const academicPrograms = {
               id: "toxina-botulinica",
               icon: "vial",
               name: "Botulinum toxin",
-              text: "Learn to apply botulinum toxin in the most requested treatment areas, with hands-on practice on real patients.",
+              lead: "Learn to relax facial muscles to prevent and treat expression lines in:",
               zones: ["Forehead", "Glabella", "Crow's feet", "Bunny lines"],
             },
             {
               id: "acido-hialuronico",
               icon: "syringe",
               name: "Hyaluronic acid",
-              text: "Master hyaluronic acid contouring with hands-on practice on real patients.",
+              lead: "Master modeling techniques for:",
               zones: ["Non-surgical rhinoplasty", "Cheeks", "Nasolabial folds", "Lips"],
             },
             {
               id: "bioestimuladores",
               icon: "test-tube",
               name: "Collagen biostimulators",
-              text: "Learn the leading collagen biostimulators on the market and their facial and body applications.",
-              zones: ["Face", "Neck", "Arms", "Abdomen", "Legs", "Buttocks"],
+              lead: "Discover the main biostimulators available on the market and their application for:",
+              zones: ["Arms", "Abdomen", "Legs", "Buttocks", "Neck", "Face and more"],
             },
           ],
+          structureIntro:
+            "Gain comprehensive knowledge about **protocols, indications, contraindications, and management of adverse events** in each of the most innovative aesthetic medicine techniques:",
+          structureNote:
+            "Practical applications will be determined based on each participant's **professional profile, training, and scope of practice**.",
           venue: {
             name: "Instituto Mex-Col-USA, Mexico City campus",
             city: "Mexico City, Mexico",

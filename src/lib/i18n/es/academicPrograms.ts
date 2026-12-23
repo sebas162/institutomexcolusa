@@ -322,24 +322,28 @@ export const academicPrograms = {
               id: "toxina-botulinica",
               icon: "vial",
               name: "Toxina botulínica",
-              text: "Aprende a aplicar toxina botulínica en las zonas más solicitadas en consulta, con práctica en pacientes reales.",
+              lead: "Aprende a relajar los músculos faciales para prevenir y tratar líneas de expresión en:",
               zones: ["Frente", "Entrecejo", "Contorno de ojos", "Bunny lines"],
             },
             {
               id: "acido-hialuronico",
               icon: "syringe",
               name: "Ácido hialurónico",
-              text: "Domina la modelación con ácido hialurónico con práctica en pacientes reales.",
+              lead: "Domina técnicas de modelado en:",
               zones: ["Rinomodelación", "Pómulos", "Surcos nasogenianos", "Labios"],
             },
             {
               id: "bioestimuladores",
               icon: "test-tube",
               name: "Bioestimuladores de colágeno",
-              text: "Conoce los principales bioestimuladores de colágeno del mercado y su aplicación facial y corporal.",
-              zones: ["Rostro", "Cuello", "Brazos", "Abdomen", "Piernas", "Glúteos"],
+              lead: "Conoce los principales bioestimuladores disponibles en el mercado y su aplicación en:",
+              zones: ["Brazos", "Abdomen", "Piernas", "Glúteos", "Cuello", "Rostro y más"],
             },
           ],
+          structureIntro:
+            "Adquiere conocimientos completos sobre **protocolos, indicaciones, contraindicaciones y manejo de eventos adversos** en cada una de las técnicas más innovadoras en medicina estética:",
+          structureNote:
+            "Las aplicaciones prácticas se determinarán de acuerdo con el **perfil profesional, formación y ámbito de competencia** de cada participante.",
           venue: {
             name: "Instituto Mex-Col-USA, sede Ciudad de México",
             city: "Ciudad de México, México",
