@@ -1038,7 +1038,7 @@ export const academicPrograms = {
             "Curso online de 2 días sobre técnicas avanzadas de Sueroterapia y principios de Medicina Regenerativa con enfoque práctico y seguro.",
           heroImage: "@/assets/img-heros/img-hero-cursos/suero-col.webp",
           format: "Online",
-          duration: "2 días",
+          duration: "2 días teórico-práctico demostrativo online",
           schedule: "9:00 am - 6:00 pm Aprox",
           location: "Online",
           certification: "Sí",
@@ -1128,7 +1128,7 @@ export const academicPrograms = {
             "Grabaciones del curso",
           ],
           accreditations: [
-            "Al finalizar la práctica de su capacitación le será aplicada una evaluación de conocimiento, habilidades y destreza, la cual está sujeta al puntaje mínimo para obtener su certificado el cual se expide después de que **INSTITUTO MEX-COL-USA** haya evaluado y reportado que la evaluación fue aprobada por cada asistente. Misma que deberá ser aprobada con el porcentaje mínimo del **80%**",
+            "Al finalizar la práctica online de su capacitación le será aplicada una evaluación de conocimiento, habilidades y destreza, la cual está sujeta al puntaje mínimo para obtener su certificado el cual se expide después de que **INSTITUTO MEX-COL-USA** haya evaluado y reportado que la evaluación fue aprobada por cada asistente. Misma que deberá ser aprobada con el porcentaje mínimo del **80%**",
             "• **Constancia de asistencia y participación:** Emitida por el **INSTITUTO MEX-COL-USA**, certifica la participación activa y el cumplimiento de los módulos teórico-prácticos del curso, brindando respaldo académico y formativo.",
             "• **Diploma:** INSTITUTO MEX-COL-USA, en convenio con la Alianza Americana de Medicina Estética, en su calidad de entidad registrada como educación continua, con el fin de respaldar y formalizar tu proceso de capacitación, será acreedor a una constancia por la Alianza Americana de Medicina Estética de Estados Unidos, misma que está respaldada por una universidad americana, institución que aportará mayor valor, prestigio y credibilidad a tu trayectoria profesional.",
           ],

@@ -1033,7 +1033,7 @@ export const academicPrograms = {
             "2-day online course on advanced Serum Therapy techniques and Regenerative Medicine principles with a practical and safe approach.",
           heroImage: "@/assets/img-heros/img-hero-cursos/suero-col.webp",
           format: "Online",
-          duration: "2 days",
+          duration: "2 days, theoretical-practical, demonstrative, online",
           schedule: "9:00 AM – 6:00 PM (approx.)",
           location: "Online",
           certification: "Yes",
@@ -1117,7 +1117,7 @@ export const academicPrograms = {
             "Access to course recordings",
           ],
           accreditations: [
-            "**Accreditations and Institutional Support**\n\nAt the end of the training, participants will undergo an evaluation of knowledge, skills, and competencies, which must be passed with a **minimum score of 80%** to obtain certification.\n\nCertificates are issued once **INSTITUTO MEX-COL-USA** has verified and officially reported satisfactory completion.\n\n**Certificate of Attendance and Participation:**\nIssued by **INSTITUTO MEX-COL-USA**, this document certifies active participation and completion of both theoretical and practical modules, providing academic and professional recognition.\n\n**Diploma:**\nINSTITUTO MEX-COL-USA, in partnership with the American Alliance of Aesthetic Medicine, a registered continuing education provider, and in order to support and formalize your training, will award you a certificate issued by the American Alliance of Aesthetic Medicine of the United States, which is backed by an American university, an institution that adds greater value, prestige and credibility to your professional career.",
+            "**Accreditations and Institutional Support**\n\nAt the end of the online training, participants will undergo an evaluation of knowledge, skills, and competencies, which must be passed with a **minimum score of 80%** to obtain certification.\n\nCertificates are issued once **INSTITUTO MEX-COL-USA** has verified and officially reported satisfactory completion.\n\n**Certificate of Attendance and Participation:**\nIssued by **INSTITUTO MEX-COL-USA**, this document certifies active participation and completion of both theoretical and practical modules, providing academic and professional recognition.\n\n**Diploma:**\nINSTITUTO MEX-COL-USA, in partnership with the American Alliance of Aesthetic Medicine, a registered continuing education provider, and in order to support and formalize your training, will award you a certificate issued by the American Alliance of Aesthetic Medicine of the United States, which is backed by an American university, an institution that adds greater value, prestige and credibility to your professional career.",
           ],
           productQuality: {
             title: "Quality Products and Safety Assurance",
