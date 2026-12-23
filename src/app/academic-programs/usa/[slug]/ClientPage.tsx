@@ -438,8 +438,10 @@ export default function ClientPage({ slug }: { slug: string }) {
                     const hasTechniques = day.topics.some((topic: string) =>
                       findTechnique(topic),
                     );
-                    // Día sin técnicas (Día 2): todos sus puntos con check.
+                    // Día sin técnicas (Día 2): el primer punto como párrafo,
+                    // igual que la frase de entrada del Día 1; el resto con check.
                     if (!hasTechniques) {
+                      const [firstTopic, ...restTopics] = day.topics;
                       return (
                         <div
                           key={dayIdx}
@@ -448,8 +450,13 @@ export default function ClientPage({ slug }: { slug: string }) {
                           <p className="font-semibold text-[#475569]">
                             {day.title}
                           </p>
+                          {firstTopic && (
+                            <p className="text-sm text-[#475569] leading-relaxed">
+                              {formatText(firstTopic.trim())}
+                            </p>
+                          )}
                           <ul className="grid grid-cols-1 gap-2">
-                            {day.topics.map((topic: string, idx: number) => (
+                            {restTopics.map((topic: string, idx: number) => (
                               <li
                                 key={idx}
                                 className="flex items-start gap-2 text-sm text-[#475569]"
