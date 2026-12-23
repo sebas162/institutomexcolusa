@@ -879,7 +879,7 @@ export const academicPrograms = {
           seoDescription:
             "Learn botulinum toxin, hyaluronic acid and biostimulators with hands-on practice on real patients in Bogotá. 4-day in-person course.",
           seoLine:
-            "4 in-person days in Bogotá · Hands-on practice with real patients · Products included",
+            "4 in-person days in Bogotá · Hands-on practice with real patients · Products included · STPS curricular-value certificate · Certificate from the American Alliance of Aesthetic Medicine (USA), backed by an American university",
           techniques: [
             {
               id: "acido-hialuronico",
@@ -914,8 +914,16 @@ export const academicPrograms = {
               answer: "Yes. Each participant practices on real patients under supervision, with the product included.",
             },
             {
+              question: "Who can take the course?",
+              answer: "It is designed for physicians. Hands-on procedures are assigned according to each participant's professional profile and scope of practice.",
+            },
+            {
               question: "Are the products included?",
               answer: "Yes. Each participant has the product included to work with their model.",
+            },
+            {
+              question: "What certificate do I receive?",
+              answer: "A Certificate of Attendance and Participation from the institute, a Certificate with Curricular Value registered with Mexico's STPS (valid for Mexican nationals) and a diploma from the American Alliance of Aesthetic Medicine (USA), backed by an American university, upon passing the exam with at least 80%.",
             },
             {
               question: "How long is it and where is it held?",
@@ -941,7 +949,7 @@ export const academicPrograms = {
             description: [
               "Worldwide, numerous complications have arisen in aesthetic medicine treatments, many of them caused by procedures performed by **unqualified or improperly trained personnel**.",
               "At **INSTITUTO MEX-COL-USA**, we take seriously our responsibility to help ensure this kind of negligence doesn't happen anywhere in the world.",
-              "For this reason, we are **committed to training and educating medical professionals and dentists** across their various specialties, ensuring that every treatment is carried out under the **highest standards of safety, ethics, and scientific knowledge**.",
+              "For this reason, we are **committed to training and educating medical professionals** across their various specialties, ensuring that every treatment is carried out under the **highest standards of safety, ethics, and scientific knowledge**.",
               "Our goal is clear: **to train specialists who are prepared to safeguard the health, safety, and well-being of patients in every aesthetic procedure**.",
             ],
           },
@@ -989,7 +997,7 @@ export const academicPrograms = {
             "No prior experience in aesthetic medicine required",
           ],
           accreditations: [
-            "**Accreditations and Institutional Support:**\n\nOur courses and continuing education programs, as part of continuing education, are registered with the Secretariat of Labor and Social Welfare (Mexico). At the end of the practical training, participants will undergo an evaluation of knowledge, skills, and competencies, which must meet a minimum score to qualify for certification. Certificates are issued once **INSTITUTO MEX-COL-USA** verifies successful completion with a minimum passing score of **80%**.\n\n**Certificate of Attendance and Participation:** Issued by **INSTITUTO MEX-COL-USA**, confirming active participation and completion of theoretical-practical modules, providing academic and formative support.\n\n**Diploma:** INSTITUTO MEX-COL-USA, in partnership with the American Alliance of Aesthetic Medicine, a registered continuing education provider, and in order to support and formalize your training, will award you a certificate issued by the American Alliance of Aesthetic Medicine of the United States, which is backed by an American university, an institution that adds greater value, prestige and credibility to your professional career.",
+            "**Accreditations and Institutional Support:**\n\nAll continuing education programs are **registered with the Secretariat of Labor and Social Welfare (STPS) in Mexico**. At the end of your training, you will take a knowledge and skills assessment. A minimum score of **80%** is required to obtain certification.\n\n• **Certificate of Attendance and Participation:**\nIssued by **INSTITUTO MEX-COL-USA**, certifying active participation and completion of the theoretical and practical modules.\n\n• **Certificate with Curricular Value (STPS):**\n Registered with the **Secretariat of Labor and Social Welfare (STPS)**\n *Valid only for Mexican nationals*.\n\n• **Diploma:**\nINSTITUTO MEX-COL-USA, in partnership with the American Alliance of Aesthetic Medicine, a registered continuing education provider, and in order to support and formalize your training, will award you a certificate issued by the American Alliance of Aesthetic Medicine of the United States, which is backed by an American university, an institution that adds greater value, prestige and credibility to your professional career.",
           ],
           productQuality: {
             title: "Quality Products and Guaranteed Safety",

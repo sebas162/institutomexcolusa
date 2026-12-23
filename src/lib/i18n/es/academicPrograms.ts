@@ -875,7 +875,7 @@ export const academicPrograms = {
           seoDescription:
             "Aprende toxina botulínica, ácido hialurónico y bioestimuladores con práctica en pacientes reales en Bogotá. Curso presencial de 4 días.",
           seoLine:
-            "4 días presenciales en Bogotá · Práctica con pacientes reales · Productos incluidos",
+            "4 días presenciales en Bogotá · Práctica con pacientes reales · Productos incluidos · Constancia con valor curricular STPS · Constancia por la Alianza Americana de Medicina Estética de Estados Unidos, respaldada por una universidad americana",
           techniques: [
             {
               id: "acido-hialuronico",
@@ -910,8 +910,16 @@ export const academicPrograms = {
               answer: "Sí. Cada participante practica con pacientes reales bajo supervisión, con el producto incluido.",
             },
             {
+              question: "¿Quién puede tomar el curso?",
+              answer: "Está dirigido a médicos. Las aplicaciones prácticas se asignan según el perfil profesional y el ámbito de competencia de cada participante.",
+            },
+            {
               question: "¿Los productos están incluidos?",
               answer: "Sí. Cada participante tiene incluido el producto para trabajar con su modelo.",
+            },
+            {
+              question: "¿Qué certificado recibo?",
+              answer: "Constancia de Asistencia y Participación del instituto, Constancia con Valor Curricular registrada ante la STPS (válida para nacionales mexicanos) y diploma de la Alianza Americana de Medicina Estética de Estados Unidos, misma que está respaldada por una universidad americana, al aprobar con mínimo 80% el examen.",
             },
             {
               question: "¿Cuánto dura y dónde se imparte?",
@@ -937,7 +945,7 @@ export const academicPrograms = {
             description: [
               "A nivel mundial, se han presentado numerosas complicaciones en tratamientos de medicina estética, muchas de ellas ocasionadas por ser realizados por **personal no idóneo ni debidamente capacitado**.",
               "En el **INSTITUTO MEX-COL-USA**, asumimos con responsabilidad el reto de contribuir a que estas negligencias no ocurran en ninguna parte del mundo.",
-              "Por ello, estamos **comprometidos con la formación y capacitación de profesionales médicos y odontólogos** en sus diferentes especialidades, garantizando que cada tratamiento sea realizado bajo los **más altos estándares de seguridad, ética y conocimiento científico**.",
+              "Por ello, estamos **comprometidos con la formación y capacitación de profesionales médicos** en sus diferentes especialidades, garantizando que cada tratamiento sea realizado bajo los **más altos estándares de seguridad, ética y conocimiento científico**.",
               "Nuestro objetivo es claro: **formar especialistas preparados que cuiden la salud, la seguridad y el bienestar de los pacientes en cada procedimiento estético**.",
             ],
           },
@@ -989,7 +997,7 @@ export const academicPrograms = {
             "No se requiere experiencia previa en medicina estética",
           ],
           accreditations: [
-            "**Avales y Respaldos Institucionales:**\n\nLos cursos y actualizaciones que impartimos al ser educación continua están registrados en la secretaría del trabajo y previsión social (en México). Al finalizar la práctica de su capacitación le será aplicada una evaluación de conocimiento, habilidades y destreza, la cual está sujeta al puntaje mínimo para obtener su certificado el cual se expide después de que **INSTITUTO MEX-COL-USA** haya evaluado y reportado que la evaluación fue aprobada por cada asistente. Misma que deberá ser aprobada con el porcentaje mínimo del **80%**\n\n**Constancia de Asistencia y Participación:** Emitida por **INSTITUTO MEX-COL-USA**, certifica la participación activa y el cumplimiento de los módulos teórico-prácticos del curso, brindando respaldo académico y formativo.\n\n**Diploma:** INSTITUTO MEX-COL-USA, en convenio con la Alianza Americana de Medicina Estética, en su calidad de entidad registrada como educación continua, con el fin de respaldar y formalizar tu proceso de capacitación, será acreedor a una constancia por la Alianza Americana de Medicina Estética de Estados Unidos, misma que está respaldada por una universidad americana, institución que aportará mayor valor, prestigio y credibilidad a tu trayectoria profesional.",
+            "**Avales y Respaldos Institucionales:**\n\nLos cursos y actualizaciones que impartimos al ser educación continua están registrados en la secretaría del trabajo y previsión social (en México). Al finalizar la práctica de su capacitación, le será aplicada una evaluación de conocimiento, habilidades y destreza, la cual está sujeta al puntaje mínimo para obtener su certificado. Dicho certificado se expide una vez que **INSTITUTO MEX-COL-USA** haya evaluado y reportado que la evaluación fue aprobada por cada asistente, con un porcentaje mínimo del **80%**\n\n• **Constancia de Asistencia y Participación:**\nEmitida por **INSTITUTO MEX-COL-USA**,  certifica la participación activa y el cumplimiento de los módulos teórico-prácticos del curso, brindando respaldo académico y formativo.\n\n• **Constancia con Valor Curricular:**\n Emitida y registrada ante la **Secretaría del Trabajo y Previsión Social (STPS)**, avalando la formación del participante como educación formal y reconocida en México. (válido solo para nativos mexicanos).\n\n• **Diploma:**\nINSTITUTO MEX-COL-USA, en convenio con la Alianza Americana de Medicina Estética, en su calidad de entidad registrada como educación continua, con el fin de respaldar y formalizar tu proceso de capacitación, será acreedor a una constancia por la Alianza Americana de Medicina Estética de Estados Unidos, misma que está respaldada por una universidad americana, institución que aportará mayor valor, prestigio y credibilidad a tu trayectoria profesional.",
           ],
           includes: [
             "Ácido Hialurónico (certificado FDA, INVIMA, COFEPRIS)",
