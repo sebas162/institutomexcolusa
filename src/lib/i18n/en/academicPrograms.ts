@@ -913,6 +913,55 @@ export const academicPrograms = {
           schedule: "9:00 AM – 6:00 PM (approx.)",
           location: "Online",
           certification: "Yes",
+          seoTitle: "Online IV Therapy Course in Colombia | Mex-Col-USA",
+          seoDescription:
+            "Live online course in IV therapy, chelation and regenerative medicine for physicians in Colombia: stem cells, exosomes and placenta. 2 days.",
+          seoLine:
+            "2-day live online course · For medical professionals · Course recordings included · Diploma from the American Alliance of Aesthetic Medicine of the United States, backed by an American university",
+          // Online course: JSON-LD with courseMode "Online" and no location.
+          courseMode: "Online",
+          // Structure by days: each technique is a full curriculum day.
+          structureByDays: true,
+          techniques: [
+            {
+              id: "sueroterapia",
+              icon: "droplets",
+              name: "Intravenous therapy",
+              heading: "**Day 1 – Intravenous Therapy Theoretical Foundations**",
+            },
+            {
+              id: "medicina-regenerativa",
+              icon: "dna",
+              name: "Regenerative medicine",
+              heading: "**Day 2 – Regenerative Medicine Theoretical Foundations**",
+            },
+          ],
+          faq: [
+            {
+              question: "Is the course online?",
+              answer: "Yes. It is a 2-day live online course, from 9:00 AM to 6:00 PM approx.",
+            },
+            {
+              question: "Who can take the course?",
+              answer: "It is intended for medical professionals.",
+            },
+            {
+              question: "What topics are covered?",
+              answer: "Day 1 covers intravenous therapy: neurostimulation, cellular oxygenation, immune system, metabolism and heavy metal removal. Day 2 covers regenerative medicine: mesenchymal stem cells, exosomes, placenta implants and basic chelation.",
+            },
+            {
+              question: "What does the course include?",
+              answer: "Reference and study material, live demonstrative practice and course recordings.",
+            },
+            {
+              question: "What certificate do I receive?",
+              answer: "Certificate of Attendance and Participation from the institute and a diploma from the American Alliance of Aesthetic Medicine of the United States, backed by an American university, upon passing the evaluation with a minimum of 80%.",
+            },
+            {
+              question: "When is the next date?",
+              answer: "We open groups with limited spots. Message us on WhatsApp to find out the next date.",
+            },
+          ],
           targetAudience: {
             title: "Course Intended For:",
             highlighted: "Medical Professionals",

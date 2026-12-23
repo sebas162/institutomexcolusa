@@ -447,6 +447,55 @@ export default function ClientPage({ slug }: { slug: string }) {
               courseDetails.curriculum &&
               (() => {
                 const techniques = (courseDetails as any).techniques;
+                // Estructura por días (como Sueroterapia México/USA): cada
+                // día con su título sin asteriscos y sus renglones como
+                // párrafos, sin los saltos de línea del inicio.
+                if ((courseDetails as any).structureByDays) {
+                  return (
+                    <Card>
+                      <CardHeader>
+                        <h2 className="text-2xl font-semibold leading-none tracking-tight flex items-center gap-2">
+                          <GraduationCap className="h-6 w-6 text-primary" />
+                          {language === "es"
+                            ? "Estructura del curso"
+                            : "Course structure"}
+                        </h2>
+                      </CardHeader>
+                      <CardContent className="space-y-6">
+                        <div className="border-l-2 border-primary/30 pl-4 space-y-6">
+                          {techniques.map((technique: any) => {
+                            const module = courseDetails.curriculum.find(
+                              (item: any) => item.title === technique.heading,
+                            );
+                            if (!module) return null;
+                            const Icon = TECHNIQUE_ICONS[technique.icon] || Target;
+                            return (
+                              <div key={technique.id} className="space-y-3">
+                                <h3
+                                  id={technique.id}
+                                  className="scroll-mt-32 text-lg font-semibold text-[#1F2937] flex items-center gap-2"
+                                >
+                                  <Icon className="h-6 w-6 text-primary" />
+                                  {module.title.replace(/\*\*/g, "")}
+                                </h3>
+                                {module.topics
+                                  .flatMap((topic: string) => topic.split(/\n\n/))
+                                  .map((paragraph: string, idx: number) => (
+                                    <p
+                                      key={idx}
+                                      className="text-sm text-[#475569] leading-relaxed"
+                                    >
+                                      {formatText(paragraph.trim())}
+                                    </p>
+                                  ))}
+                              </div>
+                            );
+                          })}
+                        </div>
+                      </CardContent>
+                    </Card>
+                  );
+                }
                 const findTechnique = (text: string) =>
                   techniques.find((item: any) => item.heading === text);
                 const items: string[] = [];

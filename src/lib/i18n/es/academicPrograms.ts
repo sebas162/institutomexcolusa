@@ -918,6 +918,55 @@ export const academicPrograms = {
           schedule: "9:00 am - 6:00 pm Aprox",
           location: "Online",
           certification: "Sí",
+          seoTitle: "Sueroterapia Online para Médicos en Colombia | Mex-Col-USA",
+          seoDescription:
+            "Curso online en vivo de sueroterapia, quelación y medicina regenerativa para médicos en Colombia: células madre, exosomas y placenta. 2 días.",
+          seoLine:
+            "Curso online en vivo de 2 días · Para profesionales médicos · Grabaciones del curso incluidas · Diploma de la Alianza Americana de Medicina Estética de Estados Unidos, respaldada por una universidad americana",
+          // Curso online: JSON-LD con courseMode "Online" y sin location.
+          courseMode: "Online",
+          // Estructura por días: cada técnica es un día completo del temario.
+          structureByDays: true,
+          techniques: [
+            {
+              id: "sueroterapia",
+              icon: "droplets",
+              name: "Sueroterapia",
+              heading: "Día 1 - Sueroterapia Explicación Teórica",
+            },
+            {
+              id: "medicina-regenerativa",
+              icon: "dna",
+              name: "Medicina regenerativa",
+              heading: "Día 2 - Medicina Regenerativa Explicación Teórica",
+            },
+          ],
+          faq: [
+            {
+              question: "¿El curso es online?",
+              answer: "Sí. Es un curso online en vivo de 2 días, de 9:00 am a 6:00 pm aprox.",
+            },
+            {
+              question: "¿Quién puede tomar el curso?",
+              answer: "Está dirigido a profesionales médicos.",
+            },
+            {
+              question: "¿Qué temas se ven?",
+              answer: "El día 1 es de sueroterapia: neuroestimulación, oxigenación celular, sistema inmunológico, metabolismo y eliminación de metales pesados. El día 2 es de medicina regenerativa: células madre mesenquimales, exosomas, implantes de placenta y quelación básica.",
+            },
+            {
+              question: "¿Qué incluye el curso?",
+              answer: "Material de referencia y de estudio, práctica demostrativa en vivo y grabaciones del curso.",
+            },
+            {
+              question: "¿Qué certificado recibo?",
+              answer: "Constancia de Asistencia y Participación del instituto y diploma de la Alianza Americana de Medicina Estética de Estados Unidos, respaldada por una universidad americana, al aprobar la evaluación con mínimo 80%.",
+            },
+            {
+              question: "¿Cuándo es la próxima fecha?",
+              answer: "Abrimos grupos con cupo limitado. Escríbenos por WhatsApp para conocer la próxima fecha.",
+            },
+          ],
           targetAudience: {
             title: "Curso Dirigido:",
             highlighted: "Profesionales Médicos",
