@@ -49,7 +49,7 @@ export const academicPrograms = {
             "Master Class: 3 Techniques in Facial Harmonization, Facial Contouring, and Profiling Botulinum Toxin, Hyaluronic Acid, and Biostimulators",
           subtitle: "Advanced Facial Harmonization Training",
           description:
-            "Comprehensive hands-on training in the four essential techniques of modern aesthetic medicine.",
+            "Comprehensive 2-day training in facial harmonization techniques with the highest standards of safety, ethics, and scientific knowledge.",
           heroImage: "@/assets/img-heros/img-hero-cursos/master-class-usa.webp",
           format: "In-person",
           duration: "2-day Theoretical and Practical Demonstrative Course",
@@ -98,11 +98,11 @@ export const academicPrograms = {
           faq: [
             {
               question: "Does the course include practice on real patients?",
-              answer: "No. In the United States the practice is demonstrative: the instructor performs each technique live and participants observe, due to regulations and licensing.",
+              answer: "No. In the United States the practice is demonstrative: the medical director performs each technique live and participants observe, due to regulations and licensing.",
             },
             {
               question: "Who can take the course?",
-              answer: "It is designed for physicians, dentists, nurses, medical assistants, phlebotomists, cosmetologists and/or estheticians under medical supervision, and we also welcome associate medical observers, international injectors and medical spa owners as observers.",
+              answer: "It is designed for physicians. Professionals who have a supervising physician may also attend.",
             },
             {
               question: "What does the course include?",
@@ -123,11 +123,15 @@ export const academicPrograms = {
           ],
           targetAudience: {
             title: "Course Directed For:",
-            highlighted:
-              "Physicians, dentists, nurses, medical assistants, phlebotomists, cosmetologists and/or aestheticians",
+            highlighted: "Physicians",
             description:
-              "We train the professionals who care for the beauty and health of the world\n\nPhysicians, dentists, nurses, medical assistants, phlebotomists, cosmetologists, and/or estheticians under medical supervision are welcome to train with us.\n\nWe also welcome associate medical observers, international injectors, and medical spa owners seeking the knowledge necessary to supervise and guide their teams responsibly.\n\nWorldwide, numerous complications have arisen in aesthetic medicine treatments, often due to unqualified personnel or insufficient training.\n\nAt **INSTITUTO MEX-COL-USA**, we are committed to changing this reality.\nWe train professionals with solid ethical and scientific values so that every aesthetic procedure is performed under the highest standards of safety, knowledge, and responsibility.\n\nOur goal is clear: every specialist trained with us becomes a guardian of their patients' health, safety, and well-being.",
+              "**We train the professionals who care for the beauty and health of the world.** Professionals who have a supervising physician may also attend.\n\nInternational physicians, dentists, nurses, medical assistants, phlebotomists, cosmetologists and/or estheticians under medical supervision are welcome to train with us. We also open our doors to associate medical observers, international injectors and medical spa owners seeking the knowledge necessary to supervise and guide their teams responsibly.\n\nWorldwide, numerous complications have arisen in aesthetic medicine treatments, many of them caused by unqualified personnel or personnel without adequate training.\n\nAt **INSTITUTO MEX-COL-USA** we are committed to changing this reality. We train prepared professionals, with solid ethical and scientific values, so that every aesthetic procedure is performed under the highest standards of safety, knowledge and responsibility.\n\nOur goal is clear: that every specialist trained with us becomes a guardian of the health, safety and well-being of their patients.",
           },
+          // Regulatory notice in a box, below Course Directed For.
+          regulatoryNotice: [
+              "These procedures may only be performed by physicians. It is therefore the professional's responsibility to consult the relevant authorities, before and after taking the course, about the regulations that apply to their profession and to their practice in a medical office or facility. These authorities will determine the necessary requirements, such as holding a completed degree or having a supervising physician, as applicable.",
+              "These requirements will not be requested by the institution for participation in the course; compliance with them is the sole responsibility of the participating professional.",
+          ],
           curriculum: [
             {
               title: "Day 1 – Theoretical Explanation",
@@ -158,7 +162,7 @@ export const academicPrograms = {
             {
               title: "Day 2 – Demonstrative Practice",
               topics: [
-                "Demonstrative practice. **(Due to student regulations and licensing requirements, direct patient practice will not be possible. The activity will be conducted solely as a demonstration by the instructor).**",
+                "Demonstrative practice. **(Due to student regulations and licensing requirements, direct patient practice will not be possible. The activity will be conducted solely as a demonstration by the medical director).**",
                 "Delivery of Certificates of Participation issued by **Instituto Mex-Col-USA**.",
                 "Photographic record as course documentation.",
                 "Final exam (a minimum score of **80%** is required to pass).",
@@ -179,7 +183,7 @@ export const academicPrograms = {
             "✨ *All materials will be sent to students upon course completion*",
           ],
           accreditations: [
-            "**Accreditations and Institutional Support:**\n\nUpon completion of the practical training, participants will undergo an assessment of knowledge, skills, and competencies. A minimum score is required to receive the certificate, which will be issued after **INSTITUTO MEX-COL-USA** evaluates and confirms that each participant passed with at least **80%**.\n\n**Certificate of Attendance and Participation:** Issued by **INSTITUTO MEX-COL-USA**, certifying active participation and completion of the theoretical-practical course modules, providing academic and professional endorsement.\n\n**Diploma:** INSTITUTO MEX-COL-USA, in partnership with the American Alliance of Aesthetic Medicine, a registered continuing education provider, and in order to support and formalize your training, will award you a certificate issued by the American Alliance of Aesthetic Medicine of the United States, which is backed by an American university, an institution that adds greater value, prestige and credibility to your professional career.",
+            "**Accreditations and Institutional Support:**\n\nAt the end of your training, you will take a knowledge and skills assessment. A minimum score of **80%** is required to obtain certification.\n\n• **Certificate of Attendance and Participation:**\nIssued by **INSTITUTO MEX-COL-USA**, certifying active participation and completion of the theoretical and demonstrative modules.\n\n• **Diploma:**\nINSTITUTO MEX-COL-USA, in partnership with the American Alliance of Aesthetic Medicine, a registered continuing education provider, and in order to support and formalize your training, will award you a certificate issued by the American Alliance of Aesthetic Medicine of the United States, which is backed by an American university, an institution that adds greater value, prestige and credibility to your professional career.",
           ],
           productQuality: {
             title: "Quality Products and Guaranteed Safety Standards",

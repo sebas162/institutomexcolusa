@@ -49,7 +49,7 @@ export const academicPrograms = {
             'Master class 3 técnicas armonización, modelación y perfilación facial "toxina botulínica / ácido hialurónico / bioestimuladores"',
           subtitle: "Capacitación Avanzada en Armonización Facial",
           description:
-            "Capacitación práctica integral en las cuatro técnicas esenciales de la medicina estética moderna.",
+            "Capacitación integral de 2 días en técnicas de armonización facial con los más altos estándares de seguridad, ética y conocimiento científico.",
           heroImage: "@/assets/img-heros/img-hero-cursos/master-class-usa.webp",
           format: "Presencial",
           duration: "2 días Teórico y Práctico Demostrativo",
@@ -98,11 +98,11 @@ export const academicPrograms = {
           faq: [
             {
               question: "¿El curso incluye práctica con pacientes reales?",
-              answer: "No. En Estados Unidos la práctica es demostrativa: el instructor realiza cada técnica en vivo y los participantes observan, por regulación y licencias.",
+              answer: "No. En Estados Unidos la práctica es demostrativa: el director médico realiza cada técnica en vivo y los participantes observan, por regulación y licencias.",
             },
             {
               question: "¿Quién puede tomar el curso?",
-              answer: "Está dirigido a médicos, odontólogos, enfermeras, medical assistants, flebotomistas, cosmetólogas y/o esteticistas con médico responsable, y también recibimos como oyentes a asociados médicos, inyectores internacionales y propietarios de spas médicos.",
+              answer: "Está dirigido a médicos. También podrán asistir profesionales que cuenten con un responsable médico.",
             },
             {
               question: "¿Qué incluye el curso?",
@@ -123,11 +123,15 @@ export const academicPrograms = {
           ],
           targetAudience: {
             title: "Curso Dirigido:",
-            highlighted:
-              "Médicos, odontólogos, enfermeras, medical assistants, flebotomistas, cosmetólogas y/o esteticistas",
+            highlighted: "Médicos",
             description:
-              "**Formamos a los profesionales que cuidan la belleza y la salud del mundo**\n\nMédicos, odontólogos, enfermeras, medical assistants, flebotomistas, cosmetólogas y/o esteticistas con médico responsable son bienvenidos a capacitarse con nosotros.\nTambién abrimos nuestras puertas a oyentes asociados médicos, inyectores internacionales y propietarios de spas médicos que buscan adquirir el conocimiento necesario para supervisar y guiar a su equipo con responsabilidad.\n\nA nivel mundial, se han presentado numerosas complicaciones en tratamientos de medicina estética, muchas de ellas ocasionadas por personal no idóneo o sin la capacitación adecuada.\n\nEn el **INSTITUTO MEX-COL-USA** asumimos el compromiso de cambiar esta realidad.\nFormamos profesionales preparados, con sólidos valores éticos y científicos, para que cada procedimiento estético se realice bajo los más altos estándares de seguridad, conocimiento y responsabilidad.\n\nNuestro objetivo es claro: que cada especialista formado con nosotros se convierta en un guardián de la salud, la seguridad y el bienestar de sus pacientes.",
+              "**Formamos a los profesionales que cuidan la belleza y la salud del mundo.** También podrán asistir profesionales que cuenten con un responsable médico.\n\nMédicos internacionales, odontólogos, enfermeras, medical assistants, flebotomistas, cosmetólogas y/o esteticistas con médico responsable son bienvenidos a capacitarse con nosotros. También abrimos nuestras puertas a oyentes asociados médicos, inyectores internacionales y propietarios de spas médicos que buscan adquirir el conocimiento necesario para supervisar y guiar a su equipo con responsabilidad.\n\nA nivel mundial, se han presentado numerosas complicaciones en tratamientos de medicina estética, muchas de ellas ocasionadas por personal no idóneo o sin la capacitación adecuada.\n\nEn el **INSTITUTO MEX-COL-USA** asumimos el compromiso de cambiar esta realidad. Formamos profesionales preparados, con sólidos valores éticos y científicos, para que cada procedimiento estético se realice bajo los más altos estándares de seguridad, conocimiento y responsabilidad.\n\nNuestro objetivo es claro: que cada especialista formado con nosotros se convierta en un guardián de la salud, la seguridad y el bienestar de sus pacientes.",
           },
+          // Aviso regulatorio en recuadro, debajo de Curso dirigido.
+          regulatoryNotice: [
+              "Estos procedimientos únicamente pueden ser realizados por médicos, por lo cual es responsabilidad del profesional informarse, antes y después de tomar el curso, ante las autoridades correspondientes sobre las regulaciones aplicables a su profesión y al ejercicio de su práctica en consultorio o establecimiento. Dichas entidades determinarán los requisitos necesarios, como contar con licenciatura concluida o responsable médico, según corresponda.",
+              "Para la participación en el curso, estos requisitos no serán solicitados por la institución, siendo su cumplimiento responsabilidad exclusiva del profesional participante.",
+          ],
           curriculum: [
             {
               title: "Día 1 – Explicación teórica",
@@ -158,7 +162,7 @@ export const academicPrograms = {
             {
               title: "Día 2 – Práctica demostrativa",
               topics: [
-                "Práctica demostrativa. **(Debido a regulaciones y licencias de los alumnos, no será posible realizar prácticas directas con pacientes. La actividad se llevará a cabo únicamente de manera demostrativa por parte del instructor).**",
+                "Práctica demostrativa. **(Debido a regulaciones y licencias de los alumnos, no será posible realizar prácticas directas con pacientes. La actividad se llevará a cabo únicamente de manera demostrativa por parte del director médico).**",
                 "Entrega de constancias de participación emitidas por el **Instituto Mex-Col-USA**.",
                 "Registro fotográfico como evidencia del curso.",
                 "Examen final (se requiere una calificación mínima del **80%** para aprobar).",
@@ -179,7 +183,7 @@ export const academicPrograms = {
             "✨ *Todo el material será enviado a los estudiantes al finalizar el curso*",
           ],
           accreditations: [
-            "**Avales y Respaldo Institucional :**\n\nAl completar la capacitación práctica, los participantes serán evaluados en conocimientos, habilidades y destreza. Se requiere un puntaje mínimo para recibir el certificado, el cual será emitido después de que **INSTITUTO MEX-COL-USA** evalúe y confirme que cada participante aprobó con al menos **80%**.\n\n**Constancia de Asistencia y Participación:** Emitida por **INSTITUTO MEX-COL-USA**, certificando la participación activa y el cumplimiento de los módulos teórico-prácticos del curso, brindando respaldo académico y formativo.\n\n**Diploma:** INSTITUTO MEX-COL-USA, en convenio con la Alianza Americana de Medicina Estética, en su calidad de entidad registrada como educación continua, con el fin de respaldar y formalizar tu proceso de capacitación, será acreedor a una constancia por la Alianza Americana de Medicina Estética de Estados Unidos, misma que está respaldada por una universidad americana, institución que aportará mayor valor, prestigio y credibilidad a tu trayectoria profesional.",
+            "**Avales y Respaldos Institucionales:**\n\nAl finalizar la práctica de su capacitación, le será aplicada una evaluación de conocimiento, habilidades y destreza, la cual está sujeta al puntaje mínimo para obtener su certificado. Dicho certificado se expide una vez que **INSTITUTO MEX-COL-USA** haya evaluado y reportado que la evaluación fue aprobada por cada asistente, con un porcentaje mínimo del **80%**\n\n• **Constancia de Asistencia y Participación:**\nEmitida por **INSTITUTO MEX-COL-USA**,  certifica la participación activa y el cumplimiento de los módulos teórico-demostrativos del curso, brindando respaldo académico y formativo.\n\n• **Diploma:**\nINSTITUTO MEX-COL-USA, en convenio con la Alianza Americana de Medicina Estética, en su calidad de entidad registrada como educación continua, con el fin de respaldar y formalizar tu proceso de capacitación, será acreedor a una constancia por la Alianza Americana de Medicina Estética de Estados Unidos, misma que está respaldada por una universidad americana, institución que aportará mayor valor, prestigio y credibilidad a tu trayectoria profesional.",
           ],
           productQuality: {
             title: "Productos de Calidad y Seguridad Garantizada",
