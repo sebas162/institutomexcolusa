@@ -315,6 +315,41 @@ export const academicPrograms = {
           price: "Contactar para precios",
           capacity: "Inscripción limitada",
           certification: "Sí",
+          seoTitle: "Curso Online Mini Lifting 3 Puntos en USA | Mex-Col-USA",
+          seoDescription:
+            "Curso online en vivo de 2 días para médicos en Estados Unidos: técnica de rejuvenecimiento facial mínimamente invasiva Mini Lifting 3 Puntos.",
+          seoLine:
+            "Curso online en vivo de 2 días · Demostración de la técnica en video · Para médicos con especialidad · Diploma de la Alianza Americana de Medicina Estética de Estados Unidos, respaldada por una universidad americana",
+          // Curso online: JSON-LD con courseMode "Online" y sin location.
+          courseMode: "Online",
+          // Temario de un solo bloque: sus párrafos sin repetir el título.
+          structureSingleBlock: true,
+          faq: [
+            {
+              question: "¿El curso es online?",
+              answer: "Sí. Es un curso online en vivo de 2 días, de 9:00 am a 7:00 pm aprox. La demostración de la técnica se hace en video.",
+            },
+            {
+              question: "¿Quién puede tomar el curso?",
+              answer: "Está dirigido a médicos con especialidad. Para realizar el tratamiento, el participante debe contar en su clínica con un médico cirujano plástico.",
+            },
+            {
+              question: "¿Qué temas se ven?",
+              answer: "Historia de las técnicas de rejuvenecimiento facial, anatomía facial, técnicas actuales de ritidoplastia y sus desventajas, valoración y elección del paciente, técnica quirúrgica aplicada y casos clínicos.",
+            },
+            {
+              question: "¿Qué incluye el curso?",
+              answer: "Material de referencia y de estudio, y video de práctica.",
+            },
+            {
+              question: "¿Qué certificado recibo?",
+              answer: "Constancia de Asistencia y Participación del instituto y diploma de la Alianza Americana de Medicina Estética de Estados Unidos, respaldada por una universidad americana, al aprobar la evaluación con mínimo 80%.",
+            },
+            {
+              question: "¿Cuándo es la próxima fecha?",
+              answer: "Abrimos grupos con cupo limitado. Escríbenos por WhatsApp para conocer la próxima fecha.",
+            },
+          ],
           targetAudience: {
             title: "Curso Dirigido:",
             highlighted: "Médico cirujano plástico",
@@ -688,6 +723,41 @@ export const academicPrograms = {
           price: "Contactar para precios",
           capacity: "Inscripción limitada",
           certification: "Sí",
+          seoTitle: "Curso Online Mini Lifting 3 Puntos en México | Mex-Col-USA",
+          seoDescription:
+            "Curso online en vivo de 2 días para médicos en México: técnica de rejuvenecimiento facial mínimamente invasiva Mini Lifting 3 Puntos.",
+          seoLine:
+            "Curso online en vivo de 2 días · Demostración de la técnica en video · Para médicos con especialidad · Diploma de la Alianza Americana de Medicina Estética de Estados Unidos, respaldada por una universidad americana",
+          // Curso online: JSON-LD con courseMode "Online" y sin location.
+          courseMode: "Online",
+          // Temario de un solo bloque: sus párrafos sin repetir el título.
+          structureSingleBlock: true,
+          faq: [
+            {
+              question: "¿El curso es online?",
+              answer: "Sí. Es un curso online en vivo de 2 días, de 9:00 am a 7:00 pm aprox. La demostración de la técnica se hace en video.",
+            },
+            {
+              question: "¿Quién puede tomar el curso?",
+              answer: "Está dirigido a médicos con especialidad. Para realizar el tratamiento, el participante debe contar en su clínica con un médico cirujano plástico.",
+            },
+            {
+              question: "¿Qué temas se ven?",
+              answer: "Historia de las técnicas de rejuvenecimiento facial, anatomía facial, técnicas actuales de ritidoplastia y sus desventajas, valoración y elección del paciente, técnica quirúrgica aplicada y casos clínicos.",
+            },
+            {
+              question: "¿Qué incluye el curso?",
+              answer: "Material de referencia y de estudio, y video de práctica.",
+            },
+            {
+              question: "¿Qué certificado recibo?",
+              answer: "Constancia de Asistencia y Participación del instituto y diploma de la Alianza Americana de Medicina Estética de Estados Unidos, respaldada por una universidad americana, al aprobar la evaluación con mínimo 80%.",
+            },
+            {
+              question: "¿Cuándo es la próxima fecha?",
+              answer: "Abrimos grupos con cupo limitado. Escríbenos por WhatsApp para conocer la próxima fecha.",
+            },
+          ],
           targetAudience: {
             title: "Curso Dirigido:",
             highlighted: "Médico cirujano plástico",
@@ -1028,6 +1098,41 @@ export const academicPrograms = {
           schedule: "9:00 am - 7:00 pm Aprox",
           location: "Colombia - Remoto",
           certification: "Sí",
+          seoTitle: "Curso Online Mini Lifting 3 Puntos en Colombia | Mex-Col-USA",
+          seoDescription:
+            "Curso online en vivo de 2 días para médicos en Colombia: técnica de rejuvenecimiento facial mínimamente invasiva Mini Lifting 3 Puntos.",
+          seoLine:
+            "Curso online en vivo de 2 días · Demostración de la técnica en video · Para médicos con especialidad · Diploma de la Alianza Americana de Medicina Estética de Estados Unidos, respaldada por una universidad americana",
+          // Curso online: JSON-LD con courseMode "Online" y sin location.
+          courseMode: "Online",
+          // Temario de un solo bloque: sus párrafos sin repetir el título.
+          structureSingleBlock: true,
+          faq: [
+            {
+              question: "¿El curso es online?",
+              answer: "Sí. Es un curso online en vivo de 2 días, de 9:00 am a 7:00 pm aprox. La demostración de la técnica se hace en video.",
+            },
+            {
+              question: "¿Quién puede tomar el curso?",
+              answer: "Está dirigido a médicos con especialidad. Para realizar el tratamiento, el participante debe contar en su clínica con un médico cirujano plástico.",
+            },
+            {
+              question: "¿Qué temas se ven?",
+              answer: "Historia de las técnicas de rejuvenecimiento facial, anatomía facial, técnicas actuales de ritidoplastia y sus desventajas, valoración y elección del paciente, técnica quirúrgica aplicada y casos clínicos.",
+            },
+            {
+              question: "¿Qué incluye el curso?",
+              answer: "Material de referencia y de estudio, y video de práctica.",
+            },
+            {
+              question: "¿Qué certificado recibo?",
+              answer: "Constancia de Asistencia y Participación del instituto y diploma de la Alianza Americana de Medicina Estética de Estados Unidos, respaldada por una universidad americana, al aprobar la evaluación con mínimo 80%.",
+            },
+            {
+              question: "¿Cuándo es la próxima fecha?",
+              answer: "Abrimos grupos con cupo limitado. Escríbenos por WhatsApp para conocer la próxima fecha.",
+            },
+          ],
           targetAudience: {
             title: "Curso Dirigido:",
             highlighted: "Médico cirujano plástico",

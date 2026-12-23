@@ -578,8 +578,43 @@ export default function ClientPage({ slug }: { slug: string }) {
               </Card>
             )}
 
+            {/* Temario de un solo bloque: mismo diseño que México, sin repetir
+                el título del bloque; sus párrafos tal cual. */}
+            {(courseDetails as any).structureSingleBlock &&
+              courseDetails.curriculum && (
+                <Card>
+                  <CardHeader>
+                    <h2 className="text-2xl font-semibold leading-none tracking-tight flex items-center gap-2">
+                      <GraduationCap className="h-6 w-6 text-primary" />
+                      {language === "es"
+                        ? "Estructura del curso"
+                        : "Course structure"}
+                    </h2>
+                  </CardHeader>
+                  <CardContent className="space-y-6">
+                    <div className="border-l-2 border-primary/30 pl-4 space-y-6">
+                      <div className="space-y-3">
+                        {courseDetails.curriculum
+                          .flatMap((module: any) => module.topics)
+                          .flatMap((topic: string) => topic.split(/\n\n/))
+                          .map((paragraph: string, idx: number) => (
+                            <p
+                              key={idx}
+                              className="text-sm text-[#475569] leading-relaxed"
+                            >
+                              {formatText(paragraph.trim())}
+                            </p>
+                          ))}
+                      </div>
+                    </div>
+                  </CardContent>
+                </Card>
+              )}
+
             {/* Curriculum */}
-            {!(courseDetails as any).techniques && courseDetails.curriculum && (
+            {!(courseDetails as any).techniques &&
+              !(courseDetails as any).structureSingleBlock &&
+              courseDetails.curriculum && (
               <Card>
                 <CardHeader>
                   <CardTitle className="flex items-center gap-2">

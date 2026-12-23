@@ -315,6 +315,41 @@ export const academicPrograms = {
           price: "Contact for pricing",
           capacity: "Limited enrollment",
           certification: "Yes",
+          seoTitle: "Online 3-Point Mini Lifting Course in the US | Mex-Col-USA",
+          seoDescription:
+            "2-day live online course for physicians in the United States: minimally invasive 3-Point Mini Lifting facial rejuvenation technique.",
+          seoLine:
+            "2-day live online course · Video demonstration of the technique · For specialist physicians · Diploma from the American Alliance of Aesthetic Medicine of the United States, backed by an American university",
+          // Online course: JSON-LD with courseMode "Online" and no location.
+          courseMode: "Online",
+          // Single-block curriculum: its paragraphs without repeating the title.
+          structureSingleBlock: true,
+          faq: [
+            {
+              question: "Is the course online?",
+              answer: "Yes. It is a 2-day live online course, from 9:00 AM to 7:00 PM approx. The technique is demonstrated on video.",
+            },
+            {
+              question: "Who can take the course?",
+              answer: "It is intended for specialist physicians. To perform the treatment, the participant must have a plastic surgeon at their clinic.",
+            },
+            {
+              question: "What topics are covered?",
+              answer: "History of facial rejuvenation techniques, facial anatomy, current rhytidoplasty techniques and their drawbacks, patient assessment and selection, applied surgical technique and clinical cases.",
+            },
+            {
+              question: "What does the course include?",
+              answer: "Reference and study material, and a practice video.",
+            },
+            {
+              question: "What certificate do I receive?",
+              answer: "Certificate of Attendance and Participation from the institute and a diploma from the American Alliance of Aesthetic Medicine of the United States, backed by an American university, upon passing the evaluation with a minimum of 80%.",
+            },
+            {
+              question: "When is the next date?",
+              answer: "We open groups with limited spots. Message us on WhatsApp to find out the next date.",
+            },
+          ],
           targetAudience: {
             title: "Course Directed For:",
             highlighted: "Plastic Surgeon",
@@ -691,6 +726,41 @@ export const academicPrograms = {
           price: "Contact for pricing",
           capacity: "Limited enrollment",
           certification: "Yes",
+          seoTitle: "Online 3-Point Mini Lifting Course in Mexico | Mex-Col-USA",
+          seoDescription:
+            "2-day live online course for physicians in Mexico: minimally invasive 3-Point Mini Lifting facial rejuvenation technique.",
+          seoLine:
+            "2-day live online course · Video demonstration of the technique · For specialist physicians · Diploma from the American Alliance of Aesthetic Medicine of the United States, backed by an American university",
+          // Online course: JSON-LD with courseMode "Online" and no location.
+          courseMode: "Online",
+          // Single-block curriculum: its paragraphs without repeating the title.
+          structureSingleBlock: true,
+          faq: [
+            {
+              question: "Is the course online?",
+              answer: "Yes. It is a 2-day live online course, from 9:00 AM to 7:00 PM approx. The technique is demonstrated on video.",
+            },
+            {
+              question: "Who can take the course?",
+              answer: "It is intended for specialist physicians. To perform the treatment, the participant must have a plastic surgeon at their clinic.",
+            },
+            {
+              question: "What topics are covered?",
+              answer: "History of facial rejuvenation techniques, facial anatomy, current rhytidoplasty techniques and their drawbacks, patient assessment and selection, applied surgical technique and clinical cases.",
+            },
+            {
+              question: "What does the course include?",
+              answer: "Reference and study material, and a practice video.",
+            },
+            {
+              question: "What certificate do I receive?",
+              answer: "Certificate of Attendance and Participation from the institute and a diploma from the American Alliance of Aesthetic Medicine of the United States, backed by an American university, upon passing the evaluation with a minimum of 80%.",
+            },
+            {
+              question: "When is the next date?",
+              answer: "We open groups with limited spots. Message us on WhatsApp to find out the next date.",
+            },
+          ],
           targetAudience: {
             title: "Course Directed For:",
             highlighted: "Plastic Surgeon",
@@ -1017,6 +1087,41 @@ export const academicPrograms = {
           price: "Contact for pricing",
           capacity: "Limited enrollment",
           certification: "Yes",
+          seoTitle: "Online 3-Point Mini Lifting Course in Colombia | Mex-Col-USA",
+          seoDescription:
+            "2-day live online course for physicians in Colombia: minimally invasive 3-Point Mini Lifting facial rejuvenation technique.",
+          seoLine:
+            "2-day live online course · Video demonstration of the technique · For specialist physicians · Diploma from the American Alliance of Aesthetic Medicine of the United States, backed by an American university",
+          // Online course: JSON-LD with courseMode "Online" and no location.
+          courseMode: "Online",
+          // Single-block curriculum: its paragraphs without repeating the title.
+          structureSingleBlock: true,
+          faq: [
+            {
+              question: "Is the course online?",
+              answer: "Yes. It is a 2-day live online course, from 9:00 AM to 7:00 PM approx. The technique is demonstrated on video.",
+            },
+            {
+              question: "Who can take the course?",
+              answer: "It is intended for specialist physicians. To perform the treatment, the participant must have a plastic surgeon at their clinic.",
+            },
+            {
+              question: "What topics are covered?",
+              answer: "History of facial rejuvenation techniques, facial anatomy, current rhytidoplasty techniques and their drawbacks, patient assessment and selection, applied surgical technique and clinical cases.",
+            },
+            {
+              question: "What does the course include?",
+              answer: "Reference and study material, and a practice video.",
+            },
+            {
+              question: "What certificate do I receive?",
+              answer: "Certificate of Attendance and Participation from the institute and a diploma from the American Alliance of Aesthetic Medicine of the United States, backed by an American university, upon passing the evaluation with a minimum of 80%.",
+            },
+            {
+              question: "When is the next date?",
+              answer: "We open groups with limited spots. Message us on WhatsApp to find out the next date.",
+            },
+          ],
           targetAudience: {
             title: "Course Directed For:",
             highlighted: "Plastic Surgeon",
