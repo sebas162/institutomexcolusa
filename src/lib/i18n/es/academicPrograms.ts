@@ -205,7 +205,7 @@ export const academicPrograms = {
             "Capacitación integral en técnicas de terapia intravenosa y quelación.",
           heroImage: "@/assets/img-heros/img-hero-cursos/suero-usa.webp",
           format: "Online",
-          duration: "2 días",
+          duration: "2 días teórico-práctico",
           schedule: "9:00 am - 6:00 pm Aprox",
           location: "Los Angeles, CA",
           price: "Contactar para precios",
@@ -249,7 +249,7 @@ export const academicPrograms = {
           faq: [
             {
               question: "¿El curso es online?",
-              answer: "Sí. Es un curso online en vivo de 2 días, de 9:00 am a 6:00 pm aprox. (hora de Houston).",
+              answer: "Sí. Es un curso online en vivo de 2 días, de 9:00 am a 6:00 pm aprox.",
             },
             {
               question: "¿Quién puede tomar el curso?",

@@ -205,7 +205,7 @@ export const academicPrograms = {
             "Comprehensive training in intravenous therapy and chelation therapy techniques.",
           heroImage: "@/assets/img-heros/img-hero-cursos/suero-usa.webp",
           format: "Online",
-          duration: "2 days",
+          duration: "2 days, theoretical-practical",
           schedule: "9:00 AM – 6:00 PM (approx.)",
           location: "Los Angeles, CA",
           price: "Contact for pricing",
@@ -249,7 +249,7 @@ export const academicPrograms = {
           faq: [
             {
               question: "Is the course online?",
-              answer: "Yes. It is a 2-day live online course, from 9:00 AM to 6:00 PM approx. (Houston time).",
+              answer: "Yes. It is a 2-day live online course, from 9:00 AM to 6:00 PM approx.",
             },
             {
               question: "Who can take the course?",
@@ -294,7 +294,7 @@ export const academicPrograms = {
           ],
           includes: [
             "Reference and study material",
-            "Live demonstrative practice",
+            "Demonstrative practice on video",
           ],
           accreditations: [
             "**Accreditations and Institutional Support:**\n\nUpon completion of the practical training, participants will undergo an evaluation of knowledge, skills, and competencies. Passing requires a minimum score of **80%**, after which **INSTITUTO MEX-COL-USA** will issue the certificate confirming that each participant has successfully completed and passed the evaluation. \n\n**Certificate of Attendance and Participation:** Issued by **INSTITUTO MEX-COL-USA**, certifying active participation and completion of the course’s theoretical and practical modules, providing academic and formative support.\n\n**Diploma:** INSTITUTO MEX-COL-USA, in partnership with the American Alliance of Aesthetic Medicine, a registered continuing education provider, and in order to support and formalize your training, will award you a certificate issued by the American Alliance of Aesthetic Medicine of the United States, which is backed by an American university, an institution that adds greater value, prestige and credibility to your professional career.",
