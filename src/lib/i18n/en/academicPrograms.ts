@@ -335,7 +335,7 @@ export const academicPrograms = {
             },
             {
               question: "Who can take the course?",
-              answer: "It is intended for specialist physicians. To perform the treatment, the participant must have a plastic surgeon at their clinic.",
+              answer: "It is intended for plastic surgeons. It is also suitable for specialist physicians who have a plastic surgeon at their clinic.",
             },
             {
               question: "What topics are covered?",
@@ -375,10 +375,9 @@ export const academicPrograms = {
           includes: [
             "Reference and study materials",
             "Practice video",
-            "Practice supplies and materials",
           ],
           accreditations: [
-            "Upon completing the training, participants will undergo an assessment of their knowledge, skills, and competency, which must meet a minimum passing score to receive certification. Certificates are issued once **INSTITUTO MEX-COL-USA** has evaluated and confirmed that each participant passed the assessment, with a minimum required score of **80%**.\n\n**Certificate of Attendance and Participation:** Issued by **INSTITUTO MEX-COL-USA**, certifying active participation and completion of the course's theoretical and practical modules, providing academic and professional recognition.\n\n**Diploma:** INSTITUTO MEX-COL-USA, in partnership with the American Alliance of Aesthetic Medicine, a registered continuing education provider, and in order to support and formalize your training, will award you a certificate issued by the American Alliance of Aesthetic Medicine of the United States, which is backed by an American university, an institution that adds greater value, prestige and credibility to your professional career.",
+            "Upon completing the online demonstrative training, participants will undergo an assessment of their knowledge, skills, and competency, which must meet a minimum passing score to receive certification. Certificates are issued once **INSTITUTO MEX-COL-USA** has evaluated and confirmed that each participant passed the assessment, with a minimum required score of **80%**.\n\n**Certificate of Attendance and Participation:** Issued by **INSTITUTO MEX-COL-USA**, certifying active participation and completion of the course's theoretical and practical modules, providing academic and professional recognition.\n\n**Diploma:** INSTITUTO MEX-COL-USA, in partnership with the American Alliance of Aesthetic Medicine, a registered continuing education provider, and in order to support and formalize your training, will award you a certificate issued by the American Alliance of Aesthetic Medicine of the United States, which is backed by an American university, an institution that adds greater value, prestige and credibility to your professional career.",
           ],
         },
         "phlebotomy-course": {
@@ -788,7 +787,7 @@ export const academicPrograms = {
             },
             {
               question: "Who can take the course?",
-              answer: "It is intended for specialist physicians. To perform the treatment, the participant must have a plastic surgeon at their clinic.",
+              answer: "It is intended for plastic surgeons. It is also suitable for specialist physicians who have a plastic surgeon at their clinic.",
             },
             {
               question: "What topics are covered?",
@@ -828,10 +827,9 @@ export const academicPrograms = {
           includes: [
             "Reference and study materials",
             "Practice video",
-            "Practice supplies and materials",
           ],
           accreditations: [
-            "Upon completing the training, participants will undergo an assessment of their knowledge, skills, and competency, which must meet a minimum passing score to receive certification. Certificates are issued once **INSTITUTO MEX-COL-USA** has evaluated and confirmed that each participant passed the assessment, with a minimum required score of **80%**.\n\n**Certificate of Attendance and Participation:** Issued by **INSTITUTO MEX-COL-USA**, certifying active participation and completion of the course's theoretical and practical modules, providing academic and professional recognition.\n\n**Diploma:** INSTITUTO MEX-COL-USA, in partnership with the American Alliance of Aesthetic Medicine, a registered continuing education provider, and in order to support and formalize your training, will award you a certificate issued by the American Alliance of Aesthetic Medicine of the United States, which is backed by an American university, an institution that adds greater value, prestige and credibility to your professional career.",
+            "Upon completing the online demonstrative training, participants will undergo an assessment of their knowledge, skills, and competency, which must meet a minimum passing score to receive certification. Certificates are issued once **INSTITUTO MEX-COL-USA** has evaluated and confirmed that each participant passed the assessment, with a minimum required score of **80%**.\n\n**Certificate of Attendance and Participation:** Issued by **INSTITUTO MEX-COL-USA**, certifying active participation and completion of the course's theoretical and practical modules, providing academic and professional recognition.\n\n**Diploma:** INSTITUTO MEX-COL-USA, in partnership with the American Alliance of Aesthetic Medicine, a registered continuing education provider, and in order to support and formalize your training, will award you a certificate issued by the American Alliance of Aesthetic Medicine of the United States, which is backed by an American university, an institution that adds greater value, prestige and credibility to your professional career.",
           ],
         },
       },
@@ -1157,7 +1155,7 @@ export const academicPrograms = {
             },
             {
               question: "Who can take the course?",
-              answer: "It is intended for specialist physicians. To perform the treatment, the participant must have a plastic surgeon at their clinic.",
+              answer: "It is intended for plastic surgeons. It is also suitable for specialist physicians who have a plastic surgeon at their clinic.",
             },
             {
               question: "What topics are covered?",
@@ -1197,10 +1195,9 @@ export const academicPrograms = {
           includes: [
             "Reference and study materials",
             "Practice video",
-            "Practice supplies and materials",
           ],
           accreditations: [
-            "Upon completing the training, participants will undergo an assessment of their knowledge, skills, and competency, which must meet a minimum passing score to receive certification. Certificates are issued once **INSTITUTO MEX-COL-USA** has evaluated and confirmed that each participant passed the assessment, with a minimum required score of **80%**.\n\n**Certificate of Attendance and Participation:** Issued by **INSTITUTO MEX-COL-USA**, certifying active participation and completion of the course's theoretical and practical modules, providing academic and professional recognition.\n\n**Diploma:** INSTITUTO MEX-COL-USA, in partnership with the American Alliance of Aesthetic Medicine, a registered continuing education provider, and in order to support and formalize your training, will award you a certificate issued by the American Alliance of Aesthetic Medicine of the United States, which is backed by an American university, an institution that adds greater value, prestige and credibility to your professional career.",
+            "Upon completing the online demonstrative training, participants will undergo an assessment of their knowledge, skills, and competency, which must meet a minimum passing score to receive certification. Certificates are issued once **INSTITUTO MEX-COL-USA** has evaluated and confirmed that each participant passed the assessment, with a minimum required score of **80%**.\n\n**Certificate of Attendance and Participation:** Issued by **INSTITUTO MEX-COL-USA**, certifying active participation and completion of the course's theoretical and practical modules, providing academic and professional recognition.\n\n**Diploma:** INSTITUTO MEX-COL-USA, in partnership with the American Alliance of Aesthetic Medicine, a registered continuing education provider, and in order to support and formalize your training, will award you a certificate issued by the American Alliance of Aesthetic Medicine of the United States, which is backed by an American university, an institution that adds greater value, prestige and credibility to your professional career.",
           ],
         },
       },
