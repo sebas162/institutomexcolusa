@@ -199,7 +199,7 @@ export default function ClientPage({ slug }: { slug: string }) {
           <div
             className={
               hasSeoHero
-                ? "mt-60 md:mt-auto flex flex-col text-white gap-3 pb-6 md:pb-16 lg:pb-20 ml-5"
+                ? "mt-32 md:mt-auto flex flex-col text-white gap-3 pb-6 md:pb-16 lg:pb-20 ml-5"
                 : "mt-60 md:mt-auto flex flex-col text-white gap-3 pb-6 md:pb-12 lg:pb-16 ml-5"
             }
           >
@@ -217,14 +217,14 @@ export default function ClientPage({ slug }: { slug: string }) {
               <h1
                 className={
                   hasSeoHero
-                    ? "font-headline text-3xl sm:text-3xl md:text-3xl lg:text-4xl font-bold tracking-tight leading-tight text-balance"
+                    ? "font-headline text-[26px] md:text-3xl lg:text-4xl font-bold tracking-tight leading-tight text-balance"
                     : "font-headline text-3xl sm:text-3xl md:text-4xl lg:text-6xl font-bold tracking-tight leading-tight text-balance"
                 }
               >
                 {courseDetails.title}
               </h1>
               {(courseDetails as any).seoLine && (
-                <p className="text-base md:text-lg md:max-w-3xl text-white leading-relaxed drop-shadow-md">
+                <p className="text-[15px] md:text-lg md:max-w-3xl text-white leading-relaxed drop-shadow-md">
                   {(courseDetails as any).seoLine}
                 </p>
               )}
