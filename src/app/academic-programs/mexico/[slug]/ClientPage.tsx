@@ -25,8 +25,6 @@ import {
   Package,
   ClipboardList,
   ChevronDown,
-  Syringe,
-  TestTube,
   Navigation,
 } from "lucide-react";
 import { FaWhatsapp } from "react-icons/fa";
@@ -40,38 +38,7 @@ import { resolveHeroImage } from "@/lib/utils/hero-image-resolver";
 import { useAutoPauseVideos } from "@/hooks/use-auto-pause-videos";
 import { useIsMobile } from "@/hooks/use-mobile";
 import { trackWhatsAppClick } from "@/lib/analytics/track";
-
-// Frasco/vial en el estilo de lucide (lucide-react no incluye uno).
-function VialIcon({ className }: { className?: string }) {
-  return (
-    <svg
-      xmlns="http://www.w3.org/2000/svg"
-      width="24"
-      height="24"
-      viewBox="0 0 24 24"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth="2"
-      strokeLinecap="round"
-      strokeLinejoin="round"
-      className={className}
-      aria-hidden="true"
-    >
-      <rect x="8" y="2" width="8" height="3" rx="1" />
-      <path d="M10 5v2" />
-      <path d="M14 5v2" />
-      <path d="M9 7h6a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2z" />
-      <path d="M7 12h10" />
-      <path d="M7 17h10" />
-    </svg>
-  );
-}
-
-const TECHNIQUE_ICONS: Record<string, React.ComponentType<{ className?: string }>> = {
-  vial: VialIcon,
-  syringe: Syringe,
-  "test-tube": TestTube,
-};
+import { TECHNIQUE_ICONS } from "@/components/shared/TechniqueIcons";
 
 declare global {
   interface Window {
@@ -492,9 +459,10 @@ export default function ClientPage({ slug }: { slug: string }) {
                 <CardContent className="space-y-6">
                   <div className="border-l-2 border-primary/30 pl-4 space-y-6">
                     <p className="font-semibold text-[#475569]">
-                      {language === "es"
-                        ? "Teórico y práctico"
-                        : "Theoretical and practical"}
+                      {(courseDetails as any).structureLabel ||
+                        (language === "es"
+                          ? "Teórico y práctico"
+                          : "Theoretical and practical")}
                     </p>
                     {(courseDetails as any).structureIntro && (
                       <p className="text-sm text-[#475569] leading-relaxed">

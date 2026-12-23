@@ -27,8 +27,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   )?.[slug];
 
   return {
-    title: `${courseDetails.title} (USA) | Instituto Mex-Col-USA`,
-    description: truncate(courseDetails.description || courseDetails.subtitle),
+    title:
+      courseDetails.seoTitle ||
+      `${courseDetails.title} (USA) | Instituto Mex-Col-USA`,
+    description:
+      courseDetails.seoDescription ||
+      truncate(courseDetails.description || courseDetails.subtitle),
     alternates: {
       canonical: `${baseUrl}/academic-programs/usa/${slug}/`,
     },
@@ -53,7 +57,39 @@ export default async function Page({
     translations.es.academicPrograms.countries.usa.courseDetails as any
   )?.[slug];
 
-  const jsonLd = courseDetails
+  // Cursos con contenido SEO propio (seoTitle): BreadcrumbList como objeto
+  // aparte. Los demás conservan exactamente la estructura anterior.
+  const separateBreadcrumb = Boolean(courseDetails?.seoTitle);
+  const venue = courseDetails?.venue;
+  const faq = courseDetails?.faq;
+
+  const breadcrumbList = courseDetails
+    ? {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          {
+            "@type": "ListItem",
+            position: 1,
+            name: "Inicio",
+            item: `${baseUrl}/`,
+          },
+          {
+            "@type": "ListItem",
+            position: 2,
+            name: "Programas Académicos",
+            item: `${baseUrl}/academic-programs/`,
+          },
+          {
+            "@type": "ListItem",
+            position: 3,
+            name: courseDetails.title,
+            item: `${baseUrl}/academic-programs/usa/${slug}/`,
+          },
+        ],
+      }
+    : null;
+
+  const courseJsonLd = courseDetails
     ? {
         "@context": "https://schema.org",
         "@type": "Course",
@@ -65,48 +101,63 @@ export default async function Page({
           sameAs: "https://www.institutomexcolusa.com/",
         },
         image: `${baseUrl}${resolveHeroImage(slug).src}`,
-        breadcrumb: {
-          "@type": "BreadcrumbList",
-          itemListElement: [
-            {
-              "@type": "ListItem",
-              position: 1,
-              name: "Inicio",
-              item: `${baseUrl}/`,
-            },
-            {
-              "@type": "ListItem",
-              position: 2,
-              name: "Programas Académicos",
-              item: `${baseUrl}/academic-programs/`,
-            },
-            {
-              "@type": "ListItem",
-              position: 3,
-              name: courseDetails.title,
-              item: `${baseUrl}/academic-programs/usa/${slug}/`,
-            },
-          ],
-        },
+        ...(separateBreadcrumb ? {} : { breadcrumb: breadcrumbList }),
         ...(courseDetails.duration
           ? {
               hasCourseInstance: {
                 "@type": "CourseInstance",
                 courseWorkload: courseDetails.duration,
+                ...(venue
+                  ? {
+                      courseMode: "Onsite",
+                      location: {
+                        "@type": "Place",
+                        name: venue.name,
+                        address: {
+                          "@type": "PostalAddress",
+                          ...venue.postalAddress,
+                        },
+                      },
+                    }
+                  : {}),
               },
             }
           : {}),
       }
     : null;
 
+  const faqJsonLd = faq
+    ? {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        mainEntity: faq.map((item: { question: string; answer: string }) => ({
+          "@type": "Question",
+          name: item.question,
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: item.answer,
+          },
+        })),
+      }
+    : null;
+
+  const jsonLdObjects = [
+    courseJsonLd,
+    separateBreadcrumb && breadcrumbList
+      ? { "@context": "https://schema.org", ...breadcrumbList }
+      : null,
+    faqJsonLd,
+  ].filter(Boolean);
+
   return (
     <>
-      {jsonLd && (
+      {jsonLdObjects.map((obj, idx) => (
         <script
+          key={idx}
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(obj) }}
         />
-      )}
+      ))}
       <ClientPage slug={slug} />
     </>
   );

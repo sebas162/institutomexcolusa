@@ -13,7 +13,7 @@ export const academicPrograms = {
       courses: [
         {
           title:
-            "Master Class: Four Techniques in Facial Harmonization, Facial Contouring, and Profiling Botulinum Toxin, Hyaluronic Acid, Biostimulators, and PDO Threads",
+            "Master Class: 3 Techniques in Facial Harmonization, Facial Contouring, and Profiling Botulinum Toxin, Hyaluronic Acid, and Biostimulators",
           description:
             "Learn advanced facial harmonization techniques with professional results.",
           image: "@/assets/img-heros/img-hero-cursos/master-class-usa.webp",
@@ -46,18 +46,89 @@ export const academicPrograms = {
       courseDetails: {
         "master-class-4-techniques": {
           title:
-            "Master Class: Four Techniques in Facial Harmonization, Facial Contouring, and Profiling Botulinum Toxin, Hyaluronic Acid, Biostimulators, and PDO Threads",
+            "Master Class: 3 Techniques in Facial Harmonization, Facial Contouring, and Profiling Botulinum Toxin, Hyaluronic Acid, and Biostimulators",
           subtitle: "Advanced Facial Harmonization Training",
           description:
-            "Comprehensive hands-on training in the four essential techniques of modern aesthetic medicine.",
+            "Comprehensive training, with theory and live demonstration, in three essential techniques of modern aesthetic medicine.",
           heroImage: "@/assets/img-heros/img-hero-cursos/master-class-usa.webp",
           format: "In-person",
-          duration: "2-day Theoretical and Practical Demonstrative Course",
+          duration: "2 days, theory and live demonstration",
           schedule: "9:00 am – 6:00 pm approx.",
-          location: "Los Angeles, CA",
+          location: "Houston, Texas, USA",
           price: "Contact for pricing",
           capacity: "Limited to 12 participants",
           certification: "Yes",
+          seoTitle: "Facial Harmonization Master Class in Houston | Mex-Col-USA",
+          seoDescription:
+            "In-person master class in Houston: botulinum toxin, hyaluronic acid and biostimulators with live demonstration. Diploma from the American Alliance.",
+          seoLine:
+            "2 in-person days in Houston · Live demonstration · Digital support material · Diploma from the American Alliance of Aesthetic Medicine (USA), backed by an American university",
+          techniques: [
+            {
+              id: "toxina-botulinica",
+              icon: "vial",
+              name: "Botulinum toxin",
+              lead: "Learn to relax facial muscles to prevent and treat expression lines in:",
+              zones: ["Forehead", "Glabella (frown lines)", "Eye contour", "Bunny lines"],
+            },
+            {
+              id: "acido-hialuronico",
+              icon: "syringe",
+              name: "Hyaluronic acid",
+              lead: "Master modeling techniques in:",
+              zones: ["Rhinomodeling", "Cheeks", "Nasolabial folds", "Lips"],
+            },
+            {
+              id: "bioestimuladores",
+              icon: "test-tube",
+              name: "Collagen biostimulators",
+              lead: "Learn about the main bio-stimulators available in the market and their application in:",
+              zones: ["Arms", "Abdomen", "Legs", "Glutes", "Neck", "Face and more"],
+            },
+          ],
+          structureLabel: "Theory and live demonstration",
+          structureIntro:
+            "Acquire comprehensive knowledge about **protocols, indications, contraindications, and management of adverse events** in each of the most innovative aesthetic medicine techniques:",
+          structureNote:
+            "On day two, the instructor performs a **live demonstration** of each technique. Due to U.S. regulations and licensing, participants do not perform procedures directly on patients.",
+          venue: {
+            name: "Instituto Mex-Col-USA, Houston campus",
+            city: "Houston, Texas, USA",
+            address: "1250 West Sam Houston Parkway South, Suite 240, Houston, TX 77042",
+            postalAddress: {
+              streetAddress: "1250 West Sam Houston Parkway South, Suite 240",
+              addressLocality: "Houston",
+              addressRegion: "TX",
+              postalCode: "77042",
+              addressCountry: "US",
+            },
+          },
+          faq: [
+            {
+              question: "Does the course include practice on real patients?",
+              answer: "No. In the United States the practice is demonstrative: the instructor performs each technique live and participants observe, due to regulations and licensing.",
+            },
+            {
+              question: "Who can take the course?",
+              answer: "It is designed for physicians, dentists, nurses, medical assistants, phlebotomists, cosmetologists and/or estheticians under medical supervision, and we also welcome associate medical observers, international injectors and medical spa owners as observers.",
+            },
+            {
+              question: "What does the course include?",
+              answer: "Digital support material, botulinum toxin and hyaluronic acid application videos, and a photographic record of the course.",
+            },
+            {
+              question: "What certificate do I receive?",
+              answer: "A Certificate of Attendance and Participation from the institute and a diploma from the American Alliance of Aesthetic Medicine (USA), backed by an American university, upon passing the exam with at least 80%.",
+            },
+            {
+              question: "How long is it and where is it held?",
+              answer: "2 in-person days in Houston, Texas, approx. 9:00 am to 6:00 pm.",
+            },
+            {
+              question: "When is the next date?",
+              answer: "We open groups with limited spots. Message us on WhatsApp to learn the next date.",
+            },
+          ],
           targetAudience: {
             title: "Course Directed For:",
             highlighted:
@@ -82,13 +153,6 @@ export const academicPrograms = {
                 "Glabella (frown lines)",
                 "Eye contour",
                 "Bunny lines\n",
-                "**PDO Threads (Smooth or Mono)**",
-                "Apply rejuvenation protocols with **immediate lifting effect** in:",
-                "Jawline",
-                "Double chin",
-                "Abdomen",
-                "Glutes",
-                "Other body areas\n",
                 "**Collagen Bio-Stimulators**",
                 "Learn about the main bio-stimulators available in the market and their application in:",
                 "Arms",
@@ -111,32 +175,14 @@ export const academicPrograms = {
             },
           ],
           includes: [
-            "**Digital Support Material**\n\nAt the end of the course, participants will receive a reference and study material package, which includes:",
-            "Specialized books and articles",
-            "**Informed consent** templates",
-            "Instructional videos",
-            "Patient evaluation guides",
-            "Other complementary resources",
-            "\n**Exclusive Audiovisual Content:**",
-            "**Botulinum toxin (Botox®)** application videos: marking, techniques for male and female patients, and dosing",
-            "**Hyaluronic acid** application videos: lips, under-eye area, and other facial areas",
-            "**PDO thread** application videos",
-            "✨ *All materials will be sent to students upon course completion*",
+            "Digital support material: books, articles, informed consent templates and patient assessment guides",
+            "Botulinum toxin and hyaluronic acid application videos (sent after the course)",
+            "Photographic record of the course",
+            "Diploma upon passing",
           ],
           accreditations: [
-            "**Accreditations and Institutional Support:**\n\nThe courses and professional updates we provide, as part of continuing education, are registered with the **Secretariat of Labor and Social Welfare (Mexico)**.\nUpon completion of the practical training, participants will undergo an assessment of knowledge, skills, and competencies. A minimum score is required to receive the certificate, which will be issued after **INSTITUTO MEX-COL-USA** evaluates and confirms that each participant passed with at least **80%**.\n\n**Certificate of Attendance and Participation:** Issued by **INSTITUTO MEX-COL-USA**, certifying active participation and completion of the theoretical-practical course modules, providing academic and professional endorsement.\n\n**Diploma:** INSTITUTO MEX-COL-USA, in partnership with the American Alliance of Aesthetic Medicine, a registered continuing education provider, and in order to support and formalize your training, will award you a certificate issued by the American Alliance of Aesthetic Medicine of the United States, which is backed by an American university, an institution that adds greater value, prestige and credibility to your professional career.",
+            "**Accreditations and Institutional Support:**\n\nAt the end of the course, participants take a final exam; a minimum score of **80%** is required to pass, assessed by **INSTITUTO MEX-COL-USA**.\n\n**Certificate of Attendance and Participation:** Issued by **INSTITUTO MEX-COL-USA**, certifying active participation and completion of the course's theory and demonstration modules, providing academic and professional endorsement.\n\n**Diploma:** Issued by the **American Alliance of Aesthetic Medicine (USA)**, backed by an American university, upon passing the exam with at least **80%**. INSTITUTO MEX-COL-USA has an agreement with the American Alliance of Aesthetic Medicine, a registered continuing education provider.",
           ],
-          productQuality: {
-            title: "Quality Products and Guaranteed Safety Standards",
-            description:
-              "In aesthetic medicine, **product selection is just as important as technique**, as patient safety and treatment efficacy depend on it.\nFor this reason, **Instituto Mex-Col-USA** works exclusively with the **three best laboratories worldwide**, recognized for innovation, experience, and a strong professional track record, as well as high-quality standards.\nAll our products have official registration and certifications from major international regulatory entities, such as:\n\n• **INVIMA (Colombia)**\n• **FDA (United States)**\n• **COFEPRIS (Mexico)**\n• And other competent global health authorities worldwide\n\nThis ensures that every procedure is performed with safe, reliable, and approved supplies, **providing students and patients with peace of mind when using the highest-quality products available on the market**.",
-            certifications: [
-              "All products are certified by major global health authorities:",
-              "**INVIMA (Colombia)**",
-              "**FDA (United States)**",
-              "**COFEPRIS (Mexico)**",
-            ],
-          },
         },
         "intravenous-therapy-chelation": {
           title:
