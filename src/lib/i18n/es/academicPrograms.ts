@@ -174,7 +174,7 @@ export const academicPrograms = {
             "Guías de evaluación de pacientes",
             "Otros recursos complementarios",
             "\n**Contenido Audiovisual Exclusivo:**",
-            "Videos de aplicación de **toxina botulínica (Botox®)**: marcación, técnicas para pacientes masculinos y femeninos, y dosificación",
+            "Videos de aplicación de **toxina botulínica**: marcación, técnicas para pacientes masculinos y femeninos, y dosificación",
             "Videos de aplicación de **ácido hialurónico**: labios, área bajo los ojos y otras áreas faciales",
             "✨ *Todo el material será enviado a los estudiantes al finalizar el curso*",
           ],

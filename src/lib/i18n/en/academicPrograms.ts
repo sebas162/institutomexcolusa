@@ -174,7 +174,7 @@ export const academicPrograms = {
             "Patient evaluation guides",
             "Other complementary resources",
             "\n**Exclusive Audiovisual Content:**",
-            "**Botulinum toxin (Botox®)** application videos: marking, techniques for male and female patients, and dosing",
+            "**Botulinum toxin** application videos: marking, techniques for male and female patients, and dosing",
             "**Hyaluronic acid** application videos: lips, under-eye area, and other facial areas",
             "✨ *All materials will be sent to students upon course completion*",
           ],
