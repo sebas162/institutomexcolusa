@@ -207,6 +207,67 @@ export const academicPrograms = {
           price: "Contact for pricing",
           capacity: "Limited to 10 participants",
           certification: "Yes",
+          seoTitle: "Online IV Therapy Course for US Physicians | Mex-Col-USA",
+          seoDescription:
+            "Live online course in IV therapy, chelation and regenerative medicine for physicians in the United States: stem cells, exosomes and placenta. 2 days.",
+          seoLine:
+            "2-day live online course · For medical professionals in the United States · Diploma from the American Alliance of Aesthetic Medicine of the United States, backed by an American university",
+          // Online course: JSON-LD with courseMode "Online" and no location.
+          courseMode: "Online",
+          // Each technique points to a curriculum day by its exact title.
+          techniques: [
+            {
+              id: "sueroterapia",
+              icon: "droplets",
+              name: "Intravenous therapy",
+              heading: "**Day 1 – Serum Therapy:**",
+            },
+            {
+              id: "medicina-regenerativa",
+              icon: "dna",
+              name: "Regenerative medicine",
+              heading: "**Day 2 – Regenerative Medicine:**",
+            },
+          ],
+          venueNote: "This course is 100% online. These are the institute's offices in Houston.",
+          venue: {
+            name: "Instituto Mex-Col-USA, Houston campus",
+            city: "Houston, Texas, USA",
+            address: "1250 West Sam Houston Parkway South, Suite 240, Houston, TX 77042",
+            postalAddress: {
+              streetAddress: "1250 West Sam Houston Parkway South, Suite 240",
+              addressLocality: "Houston",
+              addressRegion: "TX",
+              postalCode: "77042",
+              addressCountry: "US",
+            },
+          },
+          faq: [
+            {
+              question: "Is the course online?",
+              answer: "Yes. It is a 2-day live online course, from 9:00 AM to 6:00 PM approx. (Houston time).",
+            },
+            {
+              question: "Who can take the course?",
+              answer: "It is intended for medical professionals.",
+            },
+            {
+              question: "What topics are covered?",
+              answer: "Day 1 covers intravenous therapy: neurostimulation, cellular oxygenation, immune system, metabolism and heavy metal removal. Day 2 covers regenerative medicine: mesenchymal stem cells, exosomes, placenta implants and basic chelation.",
+            },
+            {
+              question: "What does the course include?",
+              answer: "Reference and study material.",
+            },
+            {
+              question: "What certificate do I receive?",
+              answer: "Certificate of Attendance and Participation from the institute and a diploma from the American Alliance of Aesthetic Medicine of the United States, backed by an American university, upon passing the evaluation with a minimum of 80%.",
+            },
+            {
+              question: "When is the next date?",
+              answer: "We open groups with limited spots. Message us on WhatsApp to find out the next date.",
+            },
+          ],
           targetAudience: {
             title: "Course Directed For:",
             highlighted: "Medical Professionals",

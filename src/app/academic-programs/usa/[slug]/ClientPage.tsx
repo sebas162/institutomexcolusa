@@ -431,7 +431,45 @@ export default function ClientPage({ slug }: { slug: string }) {
                   </h2>
                 </CardHeader>
                 <CardContent className="space-y-6">
-                  {courseDetails.curriculum.map((day: any, dayIdx: number) => {
+                  {/* Técnicas que son días completos del temario (su heading es
+                      el título del bloque): como Sueroterapia México, título del
+                      día sin asteriscos y su texto en párrafos. */}
+                  {(courseDetails as any).techniques.some((technique: any) =>
+                    courseDetails.curriculum.some(
+                      (module: any) => module.title === technique.heading,
+                    ),
+                  ) ? (
+                    <div className="border-l-2 border-primary/30 pl-4 space-y-6">
+                      {(courseDetails as any).techniques.map((technique: any) => {
+                        const module = courseDetails.curriculum.find(
+                          (item: any) => item.title === technique.heading,
+                        );
+                        if (!module) return null;
+                        const Icon = TECHNIQUE_ICONS[technique.icon] || Target;
+                        return (
+                          <div key={technique.id} className="space-y-3">
+                            <h3
+                              id={technique.id}
+                              className="scroll-mt-32 text-lg font-semibold text-[#1F2937] flex items-center gap-2"
+                            >
+                              <Icon className="h-6 w-6 text-primary" />
+                              {module.title.replace(/\*\*/g, "")}
+                            </h3>
+                            {module.topics
+                              .flatMap((topic: string) => topic.split(/\n\n/))
+                              .map((paragraph: string, idx: number) => (
+                                <p
+                                  key={idx}
+                                  className="text-sm text-[#475569] leading-relaxed"
+                                >
+                                  {formatText(paragraph.trim())}
+                                </p>
+                              ))}
+                          </div>
+                        );
+                      })}
+                    </div>
+                  ) : courseDetails.curriculum.map((day: any, dayIdx: number) => {
                     const techniques = (courseDetails as any).techniques;
                     const findTechnique = (topic: string) =>
                       techniques.find((item: any) => item.heading === topic);
@@ -874,6 +912,11 @@ export default function ClientPage({ slug }: { slug: string }) {
                   </h2>
                 </CardHeader>
                 <CardContent className="space-y-1">
+                  {(courseDetails as any).venueNote && (
+                    <p className="pb-2 text-sm text-[#475569]">
+                      {(courseDetails as any).venueNote}
+                    </p>
+                  )}
                   <p className="text-sm font-semibold text-[#1F2937]">
                     {(courseDetails as any).venue.name}
                   </p>

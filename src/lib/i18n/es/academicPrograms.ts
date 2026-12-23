@@ -207,6 +207,67 @@ export const academicPrograms = {
           price: "Contactar para precios",
           capacity: "Limitado a 10 participantes",
           certification: "Sí",
+          seoTitle: "Sueroterapia Online para Médicos en USA | Mex-Col-USA",
+          seoDescription:
+            "Curso online en vivo de sueroterapia, quelación y medicina regenerativa para médicos en Estados Unidos: células madre, exosomas y placenta. 2 días.",
+          seoLine:
+            "Curso online en vivo de 2 días · Para profesionales médicos en Estados Unidos · Diploma de la Alianza Americana de Medicina Estética de Estados Unidos, respaldada por una universidad americana",
+          // Curso online: JSON-LD con courseMode "Online" y sin location.
+          courseMode: "Online",
+          // Cada técnica apunta a un día del temario por su título exacto.
+          techniques: [
+            {
+              id: "sueroterapia",
+              icon: "droplets",
+              name: "Sueroterapia",
+              heading: "**Día 1 – Sueroterapia Explicación Teórica:**",
+            },
+            {
+              id: "medicina-regenerativa",
+              icon: "dna",
+              name: "Medicina regenerativa",
+              heading: "**Día 2 – Medicina Regenerativa Explicación Teórica:**",
+            },
+          ],
+          venueNote: "Este curso es 100% online. Estas son las oficinas del instituto en Houston.",
+          venue: {
+            name: "Instituto Mex-Col-USA, sede Houston",
+            city: "Houston, Texas, USA",
+            address: "1250 West Sam Houston Parkway South, Suite 240, Houston, TX 77042",
+            postalAddress: {
+              streetAddress: "1250 West Sam Houston Parkway South, Suite 240",
+              addressLocality: "Houston",
+              addressRegion: "TX",
+              postalCode: "77042",
+              addressCountry: "US",
+            },
+          },
+          faq: [
+            {
+              question: "¿El curso es online?",
+              answer: "Sí. Es un curso online en vivo de 2 días, de 9:00 am a 6:00 pm aprox. (hora de Houston).",
+            },
+            {
+              question: "¿Quién puede tomar el curso?",
+              answer: "Está dirigido a profesionales médicos.",
+            },
+            {
+              question: "¿Qué temas se ven?",
+              answer: "El día 1 es de sueroterapia: neuroestimulación, oxigenación celular, sistema inmunológico, metabolismo y eliminación de metales pesados. El día 2 es de medicina regenerativa: células madre mesenquimales, exosomas, implantes de placenta y quelación básica.",
+            },
+            {
+              question: "¿Qué incluye el curso?",
+              answer: "Material de referencia y de estudio.",
+            },
+            {
+              question: "¿Qué certificado recibo?",
+              answer: "Constancia de Asistencia y Participación del instituto y diploma de la Alianza Americana de Medicina Estética de Estados Unidos, respaldada por una universidad americana, al aprobar la evaluación con mínimo 80%.",
+            },
+            {
+              question: "¿Cuándo es la próxima fecha?",
+              answer: "Abrimos grupos con cupo limitado. Escríbenos por WhatsApp para conocer la próxima fecha.",
+            },
+          ],
           targetAudience: {
             title: "Curso Dirigido:",
             highlighted: "Profesionales Médicos",
