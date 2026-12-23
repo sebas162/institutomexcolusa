@@ -418,8 +418,123 @@ export default function ClientPage({ slug }: { slug: string }) {
               </Card>
             )}
 
+            {/* Course structure with techniques: mismo markup que México;
+                el texto sale tal cual del curriculum original del curso. */}
+            {(courseDetails as any).techniques && courseDetails.curriculum && (
+              <Card>
+                <CardHeader>
+                  <h2 className="text-2xl font-semibold leading-none tracking-tight flex items-center gap-2">
+                    <GraduationCap className="h-6 w-6 text-primary" />
+                    {language === "es"
+                      ? "Estructura del curso"
+                      : "Course structure"}
+                  </h2>
+                </CardHeader>
+                <CardContent className="space-y-6">
+                  {courseDetails.curriculum.map((day: any, dayIdx: number) => {
+                    const techniques = (courseDetails as any).techniques;
+                    const findTechnique = (topic: string) =>
+                      techniques.find((item: any) => item.heading === topic);
+                    const hasTechniques = day.topics.some((topic: string) =>
+                      findTechnique(topic),
+                    );
+                    // Día sin técnicas (Día 2): todos sus puntos con check.
+                    if (!hasTechniques) {
+                      return (
+                        <div
+                          key={dayIdx}
+                          className="border-l-2 border-primary/30 pl-4 space-y-6"
+                        >
+                          <p className="font-semibold text-[#475569]">
+                            {day.title}
+                          </p>
+                          <ul className="grid grid-cols-1 gap-2">
+                            {day.topics.map((topic: string, idx: number) => (
+                              <li
+                                key={idx}
+                                className="flex items-start gap-2 text-sm text-[#475569]"
+                              >
+                                <CheckCircle2 className="h-4 w-4 text-primary mt-0.5 flex-shrink-0" />
+                                <span>{formatText(topic.trim())}</span>
+                              </li>
+                            ))}
+                          </ul>
+                        </div>
+                      );
+                    }
+                    // Día con técnicas (Día 1): frase de entrada y, por cada
+                    // técnica, su frase y sus zonas, en el orden del original.
+                    const intro: string[] = [];
+                    const groups: { technique: any; lead?: string; zones: string[] }[] = [];
+                    day.topics.forEach((topic: string) => {
+                      const technique = findTechnique(topic);
+                      if (technique) {
+                        groups.push({ technique, zones: [] });
+                      } else if (groups.length === 0) {
+                        intro.push(topic.trim());
+                      } else {
+                        const group = groups[groups.length - 1];
+                        if (group.lead === undefined) group.lead = topic.trim();
+                        else group.zones.push(topic.trim());
+                      }
+                    });
+                    return (
+                      <div
+                        key={dayIdx}
+                        className="border-l-2 border-primary/30 pl-4 space-y-6"
+                      >
+                        <p className="font-semibold text-[#475569]">
+                          {day.title}
+                        </p>
+                        {intro.map((text, idx) => (
+                          <p
+                            key={idx}
+                            className="text-sm text-[#475569] leading-relaxed"
+                          >
+                            {formatText(text)}
+                          </p>
+                        ))}
+                        {groups.map(({ technique, lead, zones }) => {
+                          const Icon = TECHNIQUE_ICONS[technique.icon] || Target;
+                          return (
+                            <div key={technique.id} className="space-y-3">
+                              <h3
+                                id={technique.id}
+                                className="scroll-mt-32 text-lg font-semibold text-[#1F2937] flex items-center gap-2"
+                              >
+                                <Icon className="h-6 w-6 text-primary" />
+                                {technique.heading.replace(/\*\*/g, "")}
+                              </h3>
+                              {lead && (
+                                <p className="text-sm text-[#475569] leading-relaxed">
+                                  {formatText(lead)}
+                                </p>
+                              )}
+                              {zones.length > 0 && (
+                                <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                                  {zones.map((zone, idx) => (
+                                    <li
+                                      key={idx}
+                                      className="flex items-start gap-2 text-sm text-[#475569]"
+                                    >
+                                      <CheckCircle2 className="h-4 w-4 text-primary mt-0.5 flex-shrink-0" />
+                                      <span>{formatText(zone)}</span>
+                                    </li>
+                                  ))}
+                                </ul>
+                              )}
+                            </div>
+                          );
+                        })}
+                      </div>
+                    );
+                  })}
+                </CardContent>
+              </Card>
+            )}
+
             {/* Curriculum */}
-            {courseDetails.curriculum && (
+            {!(courseDetails as any).techniques && courseDetails.curriculum && (
               <Card>
                 <CardHeader>
                   <CardTitle className="flex items-center gap-2">
@@ -454,31 +569,6 @@ export default function ClientPage({ slug }: { slug: string }) {
                             const isNewSection =
                               topic.startsWith("**") && topicIdx > 0;
                             const hasSpacing = hasNewLines || isNewSection;
-                            // Encabezado de técnica: mismo texto, como h3 con
-                            // ícono e id para los chips del hero.
-                            const technique = (
-                              courseDetails as any
-                            ).techniques?.find(
-                              (item: any) => item.heading === topic,
-                            );
-                            if (technique) {
-                              const Icon =
-                                TECHNIQUE_ICONS[technique.icon] || Target;
-                              return (
-                                <li
-                                  key={topicIdx}
-                                  className={`text-sm ${hasSpacing ? "!mt-8" : ""}`}
-                                >
-                                  <h3
-                                    id={technique.id}
-                                    className="scroll-mt-32 flex items-center gap-2 text-base font-semibold text-[#1F2937]"
-                                  >
-                                    <Icon className="h-5 w-5 text-primary" />
-                                    <span>{formatText(topic)}</span>
-                                  </h3>
-                                </li>
-                              );
-                            }
                             const isLongText =
                               topic.includes("\n") && topic.length > 200;
                             const isLongParagraph =
