@@ -555,7 +555,7 @@ export const academicPrograms = {
           faq: [
             {
               question: "¿El curso es online?",
-              answer: "Sí. Es un curso online en vivo de 2 días, de 9:00 am a 6:00 pm aprox.",
+              answer: "Sí. Es un curso online en vivo de 2 días, de 9:00 am a 6:00 pm aprox. (hora de Ciudad de México).",
             },
             {
               question: "¿Quién puede tomar el curso?",

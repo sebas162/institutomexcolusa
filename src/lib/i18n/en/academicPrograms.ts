@@ -558,7 +558,7 @@ export const academicPrograms = {
           faq: [
             {
               question: "Is the course online?",
-              answer: "Yes. It is a 2-day live online course, from 9:00 AM to 6:00 PM approx.",
+              answer: "Yes. It is a 2-day live online course, from 9:00 AM to 6:00 PM approx. (Mexico City time).",
             },
             {
               question: "Who can take the course?",
