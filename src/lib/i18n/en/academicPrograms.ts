@@ -523,9 +523,9 @@ export const academicPrograms = {
           certification: "Yes",
           seoTitle: "Online IV Therapy and Regenerative Medicine | Mex-Col-USA",
           seoDescription:
-            "Online course in IV therapy, chelation and regenerative medicine for physicians: stem cells, exosomes and placenta implants. 2 days, STPS certificate.",
+            "Live online course in IV therapy, chelation and regenerative medicine for physicians: stem cells, exosomes and placenta implants. 2 days, STPS certificate.",
           seoLine:
-            "2-day online course · For medical professionals · STPS curricular-value certificate (Mexico) · Diploma from the American Alliance of Aesthetic Medicine of the United States, backed by an American university",
+            "2-day live online course · For medical professionals · STPS curricular-value certificate (Mexico) · Diploma from the American Alliance of Aesthetic Medicine of the United States, backed by an American university",
           // Online course: JSON-LD with courseMode "Online" and no location.
           courseMode: "Online",
           // Each technique points to a curriculum day by its exact title.
@@ -558,7 +558,7 @@ export const academicPrograms = {
           faq: [
             {
               question: "Is the course online?",
-              answer: "Yes. It is a 2-day online course, from 9:00 AM to 6:00 PM approx.",
+              answer: "Yes. It is a 2-day live online course, from 9:00 AM to 6:00 PM approx.",
             },
             {
               question: "Who can take the course?",

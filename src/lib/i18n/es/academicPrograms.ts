@@ -520,9 +520,9 @@ export const academicPrograms = {
           certification: "Sí",
           seoTitle: "Sueroterapia y Medicina Regenerativa Online | Mex-Col-USA",
           seoDescription:
-            "Curso online de sueroterapia, quelación y medicina regenerativa para médicos: células madre, exosomas e implantes de placenta. 2 días con constancia STPS.",
+            "Curso online en vivo de sueroterapia, quelación y medicina regenerativa: células madre, exosomas e implantes de placenta. 2 días con constancia STPS.",
           seoLine:
-            "Curso online de 2 días · Para profesionales médicos · Constancia con valor curricular STPS · Diploma de la Alianza Americana de Medicina Estética de Estados Unidos, respaldada por una universidad americana",
+            "Curso online en vivo de 2 días · Para profesionales médicos · Constancia con valor curricular STPS · Diploma de la Alianza Americana de Medicina Estética de Estados Unidos, respaldada por una universidad americana",
           // Curso online: JSON-LD con courseMode "Online" y sin location.
           courseMode: "Online",
           // Cada técnica apunta a un día del temario por su título exacto.
@@ -555,7 +555,7 @@ export const academicPrograms = {
           faq: [
             {
               question: "¿El curso es online?",
-              answer: "Sí. Es un curso online de 2 días, de 9:00 am a 6:00 pm aprox.",
+              answer: "Sí. Es un curso online en vivo de 2 días, de 9:00 am a 6:00 pm aprox.",
             },
             {
               question: "¿Quién puede tomar el curso?",
