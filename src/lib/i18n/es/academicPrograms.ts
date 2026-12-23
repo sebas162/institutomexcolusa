@@ -655,7 +655,7 @@ export const academicPrograms = {
             "Domina la quelación y los fundamentos de medicina regenerativa aplicados a tratamientos estéticos.",
           heroImage: "@/assets/img-heros/img-hero-cursos/suero-mx.webp",
           format: "Online",
-          duration: "2 días",
+          duration: "2 días online",
           schedule: "9:00 am - 6:00 pm Aprox",
           location: "Ciudad de México, México",
           price: "Contactar para precios",
@@ -665,7 +665,7 @@ export const academicPrograms = {
           seoDescription:
             "Curso online en vivo de sueroterapia, quelación y medicina regenerativa: células madre, exosomas e implantes de placenta. 2 días con constancia STPS.",
           seoLine:
-            "Curso online en vivo de 2 días · Para profesionales médicos · Constancia con valor curricular STPS · Diploma de la Alianza Americana de Medicina Estética de Estados Unidos, respaldada por una universidad americana",
+            "Curso online en vivo de 2 días · Para profesionales médicos · Constancia con valor curricular STPS · Diploma de la Alianza Americana de Medicina Estética de Estados Unidos",
           // Curso online: JSON-LD con courseMode "Online" y sin location.
           courseMode: "Online",
           // Cada técnica apunta a un día del temario por su título exacto.
@@ -714,7 +714,7 @@ export const academicPrograms = {
             },
             {
               question: "¿Qué certificado recibo?",
-              answer: "Constancia de Asistencia y Participación del instituto, Constancia con Valor Curricular registrada ante la STPS (válida solo para nativos mexicanos) y diploma de la Alianza Americana de Medicina Estética de Estados Unidos, respaldada por una universidad americana, al aprobar la evaluación con mínimo 80%.",
+              answer: "Constancia de Asistencia y Participación del instituto, Constancia con Valor Curricular registrada ante la STPS (válida solo para nativos mexicanos) y diploma de la Alianza Americana de Medicina Estética de Estados Unidos, al aprobar la evaluación con mínimo 80%.",
             },
             {
               question: "¿Cuándo es la próxima fecha?",
@@ -743,17 +743,12 @@ export const academicPrograms = {
           ],
           includes: ["Incluye material de apoyo digital"],
           accreditations: [
-            "**Avales y Respaldos Institucionales:**\n\nLos cursos y actualizaciones que impartimos al ser educación continua están registrados en la secretaría del trabajo y previsión social (en México). Al finalizar la práctica de su capacitación le será aplicada una evaluación de conocimiento, habilidades y destreza, la cual está sujeta al puntaje mínimo para obtener su certificado el cual se expide después de que **INSTITUTO MEX-COL-USA** haya evaluado y reportado que la evaluación fue aprobada por cada asistente. Misma que deberá ser aprobada con el porcentaje mínimo del **80%**\n\n• **Constancia de Asistencia y Participación:**\nEmitida por el **INSTITUTO MEX-COL-USA**, certifica la participación activa y el cumplimiento de los módulos teórico-prácticos del curso, brindando respaldo académico y formativo.\n\n• **Constancia con Valor Curricular:**\n Emitida y registrada ante la **Secretaría del Trabajo y Previsión Social (STPS)**, avalando la formación del participante como educación formal y reconocida en México.(válido solo para nativos mexicanos).\n\n• **Diploma:**\nINSTITUTO MEX-COL-USA, en convenio con la Alianza Americana de Medicina Estética, en su calidad de entidad registrada como educación continua, con el fin de respaldar y formalizar tu proceso de capacitación, será acreedor a una constancia por la Alianza Americana de Medicina Estética de Estados Unidos, misma que está respaldada por una universidad americana, institución que aportará mayor valor, prestigio y credibilidad a tu trayectoria profesional.",
+            "**Avales y Respaldos Institucionales:**\n\nLos cursos y actualizaciones que impartimos al ser educación continua están registrados en la secretaría del trabajo y previsión social (en México). Al finalizar la práctica de su capacitación le será aplicada una evaluación de conocimiento, habilidades y destreza, la cual está sujeta al puntaje mínimo para obtener su certificado el cual se expide después de que **INSTITUTO MEX-COL-USA** haya evaluado y reportado que la evaluación fue aprobada por cada asistente. Misma que deberá ser aprobada con el porcentaje mínimo del **80%**\n\n• **Constancia de Asistencia y Participación:**\nEmitida por el **INSTITUTO MEX-COL-USA**, certifica la participación activa y el cumplimiento de los módulos teórico-prácticos del curso, brindando respaldo académico y formativo.\n\n• **Constancia con Valor Curricular:**\n Emitida y registrada ante la **Secretaría del Trabajo y Previsión Social (STPS)**, avalando la formación del participante como educación formal y reconocida en México.(válido solo para nativos mexicanos).\n\n• **Diploma:**\nINSTITUTO MEX-COL-USA, en convenio con la Alianza Americana de Medicina Estética, en su calidad de entidad registrada como educación continua, con el fin de respaldar y formalizar tu proceso de capacitación, será acreedor a una constancia por la Alianza Americana de Medicina Estética de Estados Unidos, que aportará mayor valor, prestigio y credibilidad a tu trayectoria profesional.",
           ],
           productQuality: {
             title: "Productos de Calidad y Seguridad Garantizada:",
             description:
               "El **INSTITUTO MEX-COL-USA** recomienda laboratorios que **respaldan la garantía y confianza en sus productos**, asegurando la calidad en cada uno de los tratamientos que se realicen, y compartiendo información sobre estos proveedores en nuestros cursos.\n\nEs importante destacar que **no vendemos productos en nuestras instalaciones ni promocionamos marcas específicas**, ya que la elección de adquisición debe ser **libre y responsable por parte del alumno**. Cada participante es responsable de verificar con quién comprar, así como de revisar permisos, registros, regulaciones locales y cualquier otro aspecto legal vigente en su ciudad o país antes de adquirir cualquier producto.",
-            includedProducts: [
-              "Productos incluidos para práctica:",
-              "Productos utilizados en Terapia Intravenosa",
-              "Implante de placenta",
-            ],
           },
         },
         "mini-lifting-techniques": {

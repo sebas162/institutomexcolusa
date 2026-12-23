@@ -658,7 +658,7 @@ export const academicPrograms = {
             "Master chelation and regenerative medicine fundamentals applied to aesthetic treatments.",
           heroImage: "@/assets/img-heros/img-hero-cursos/suero-MX.png",
           format: "Online",
-          duration: "2 days",
+          duration: "2 days online",
           schedule: "9:00 AM – 6:00 PM (approx.)",
           location: "Mexico City, Mexico",
           price: "Contact for pricing",
@@ -668,7 +668,7 @@ export const academicPrograms = {
           seoDescription:
             "Live online course in IV therapy, chelation and regenerative medicine for physicians: stem cells, exosomes and placenta implants. 2 days, STPS certificate.",
           seoLine:
-            "2-day live online course · For medical professionals · STPS curricular-value certificate (Mexico) · Diploma from the American Alliance of Aesthetic Medicine of the United States, backed by an American university",
+            "2-day live online course · For medical professionals · STPS curricular-value certificate (Mexico) · Diploma from the American Alliance of Aesthetic Medicine of the United States",
           // Online course: JSON-LD with courseMode "Online" and no location.
           courseMode: "Online",
           // Each technique points to a curriculum day by its exact title.
@@ -717,7 +717,7 @@ export const academicPrograms = {
             },
             {
               question: "What certificate do I receive?",
-              answer: "Certificate of Attendance and Participation from the institute, a curricular-value certificate registered with the STPS (Mexico; valid only for Mexican nationals) and a diploma from the American Alliance of Aesthetic Medicine of the United States, backed by an American university, upon passing the evaluation with a minimum of 80%.",
+              answer: "Certificate of Attendance and Participation from the institute, a curricular-value certificate registered with the STPS (Mexico; valid only for Mexican nationals) and a diploma from the American Alliance of Aesthetic Medicine of the United States, upon passing the evaluation with a minimum of 80%.",
             },
             {
               question: "When is the next date?",
@@ -746,17 +746,12 @@ export const academicPrograms = {
           ],
           includes: ["Includes digital support materials"],
           accreditations: [
-            "**Accreditations and Institutional Support:**\n\nAll continuing education courses and updates provided by our institution are registered with the Secretariat of Labor and Social Welfare (STPS) in Mexico. At the end of the practical training component, participants must complete a knowledge, skills, and competency assessment. Certification is subject to achieving the minimum required score of **80%**, after **INSTITUTO MEX-COL-USA** has evaluated and officially reported that the assessment was successfully approved by each participant.\n\n• **Certificate of Attendance and Participation:**\nIssued by **INSTITUTO MEX-COL-USA**, certifying active participation and successful completion of the theoretical and practical modules of the course, providing formal academic and professional support.\n\n• **Certificate with Curricular Value:**\nIssued and registered with the **Secretariat of Labor and Social Welfare (STPS)**, accrediting the participant's training as formal and recognized continuing education in Mexico. (Valid only for Mexican nationals).\n\n• **Diploma:**\nINSTITUTO MEX-COL-USA, in partnership with the American Alliance of Aesthetic Medicine, a registered continuing education provider, and in order to support and formalize your training, will award you a certificate issued by the American Alliance of Aesthetic Medicine of the United States, which is backed by an American university, an institution that adds greater value, prestige and credibility to your professional career.",
+            "**Accreditations and Institutional Support:**\n\nAll continuing education courses and updates provided by our institution are registered with the Secretariat of Labor and Social Welfare (STPS) in Mexico. At the end of the practical training component, participants must complete a knowledge, skills, and competency assessment. Certification is subject to achieving the minimum required score of **80%**, after **INSTITUTO MEX-COL-USA** has evaluated and officially reported that the assessment was successfully approved by each participant.\n\n• **Certificate of Attendance and Participation:**\nIssued by **INSTITUTO MEX-COL-USA**, certifying active participation and successful completion of the theoretical and practical modules of the course, providing formal academic and professional support.\n\n• **Certificate with Curricular Value:**\nIssued and registered with the **Secretariat of Labor and Social Welfare (STPS)**, accrediting the participant's training as formal and recognized continuing education in Mexico. (Valid only for Mexican nationals).\n\n• **Diploma:**\nINSTITUTO MEX-COL-USA, in partnership with the American Alliance of Aesthetic Medicine, a registered continuing education provider, and in order to support and formalize your training, will award you a certificate issued by the American Alliance of Aesthetic Medicine of the United States, which adds greater value, prestige and credibility to your professional career.",
           ],
           productQuality: {
             title: "Products of Guaranteed Quality and Safety:",
             description:
               "**INSTITUTO MEX-COL-USA** recommends laboratories that **stand behind the quality and reliability of their products**, ensuring quality in every treatment performed and sharing information about these suppliers as part of our courses.\n\nIt's important to note that **we do not sell products at our facilities or promote specific brands**, since the decision to purchase must be **made freely and responsibly by each student**. Each participant is responsible for verifying who they buy from, as well as checking permits, registrations, local regulations, and any other applicable legal requirements in their city or country before purchasing any product.",
-            includedProducts: [
-              "Included products for hands-on training:",
-              "Products used in Intravenous Therapy",
-              "Placenta implant",
-            ],
           },
         },
         "mini-lifting-techniques": {
