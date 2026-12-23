@@ -217,7 +217,7 @@ export default function ClientPage({ slug }: { slug: string }) {
               <h1
                 className={
                   hasSeoHero
-                    ? "font-headline text-3xl sm:text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight leading-tight text-balance"
+                    ? "font-headline text-3xl sm:text-3xl md:text-3xl lg:text-4xl font-bold tracking-tight leading-tight text-balance"
                     : "font-headline text-3xl sm:text-3xl md:text-4xl lg:text-6xl font-bold tracking-tight leading-tight text-balance"
                 }
               >
