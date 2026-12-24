@@ -26,6 +26,10 @@ import {
   CreditCard,
   ChevronDown,
   Navigation,
+  FileCheck,
+  BadgeCheck,
+  IdCard,
+  ClipboardCheck,
 } from "lucide-react";
 import { FaWhatsapp } from "react-icons/fa";
 import { useLanguage } from "@/hooks/use-language";
@@ -37,7 +41,7 @@ import LogoUSAVerde from "@/assets/logo-sello-blanco2.png";
 import { resolveHeroImage } from "@/lib/utils/hero-image-resolver";
 import { useAutoPauseVideos } from "@/hooks/use-auto-pause-videos";
 import { useIsMobile } from "@/hooks/use-mobile";
-import { useRef } from "react";
+import { Fragment, useRef } from "react";
 import { TECHNIQUE_ICONS } from "@/components/shared/TechniqueIcons";
 
 // Dynamic imports for below-the-fold components
@@ -50,6 +54,102 @@ const ProductsMarquee = dynamic(
     ssr: false,
   },
 );
+
+// Avales con diseño de credenciales (accreditationsLayout: "cards").
+// Lee el texto tal cual: bloques separados por \n\n; "**Etiqueta:**" = credencial,
+// bloque con "80%" = nota de evaluación; el título interno repetido no se muestra.
+function accreditationIcon(label: string) {
+  if (/^(Constancia|Certificate of Attendance)/i.test(label)) return FileCheck;
+  if (/^Diploma/i.test(label)) return GraduationCap;
+  if (/^(Certificado|Certificate)/i.test(label)) return BadgeCheck;
+  if (/^ID Card/i.test(label)) return IdCard;
+  return Award;
+}
+
+function AccreditationCards({ items }: { items: string[] }) {
+  const blocks = items
+    .join("\n\n")
+    .split(/\n\n/)
+    .map((block) => block.trim())
+    .filter(Boolean);
+  const credentials: { label: string; description: string }[] = [];
+  const notes: string[] = [];
+  const extras: string[] = [];
+  for (const block of blocks) {
+    // Título interno repetido, solo en negritas: no se muestra.
+    if (/^\*\*[^*]+\*\*$/.test(block)) continue;
+    const credential = block.match(/^(?:•\s*)?\*\*([^*]+)\*\*\s*:?\s*([\s\S]+)$/);
+    if (credential) {
+      credentials.push({
+        label: credential[1].trim().replace(/\s*:$/, ""),
+        description: credential[2].trim(),
+      });
+    } else if (block.includes("80%")) {
+      notes.push(block);
+    } else {
+      extras.push(block);
+    }
+  }
+  const gridCols =
+    credentials.length === 3
+      ? "md:grid-cols-2 lg:grid-cols-3"
+      : "md:grid-cols-2";
+  return (
+    <div>
+      {credentials.length > 0 && (
+        <div className={`grid grid-cols-1 ${gridCols} gap-4`}>
+          {credentials.map((credential, idx) => {
+            const Icon = accreditationIcon(credential.label);
+            return (
+              <div
+                key={idx}
+                className="border border-primary/30 rounded-xl p-5"
+              >
+                <div className="flex justify-center">
+                  <div className="h-14 w-14 rounded-full bg-primary/10 flex items-center justify-center">
+                    <Icon className="h-7 w-7 text-primary" />
+                  </div>
+                </div>
+                <p className="text-base font-semibold text-[#1F2937] mt-3 text-center">
+                  {credential.label}
+                </p>
+                <p className="text-sm text-[#475569] leading-relaxed mt-2 whitespace-pre-line">
+                  {formatText(credential.description)}
+                </p>
+              </div>
+            );
+          })}
+        </div>
+      )}
+      {notes.map((note, idx) => (
+        <div
+          key={idx}
+          className="border-t pt-4 mt-4 flex items-start gap-3"
+        >
+          <ClipboardCheck className="h-5 w-5 text-primary flex-shrink-0 mt-0.5" />
+          <p className="text-sm text-[#475569] leading-relaxed">
+            {note.split("**80%**").map((part, partIdx) => (
+              <Fragment key={partIdx}>
+                {partIdx > 0 && (
+                  <strong className="text-primary">80%</strong>
+                )}
+                {formatText(part)}
+              </Fragment>
+            ))}
+          </p>
+        </div>
+      ))}
+      {extras.map((extra, idx) => (
+        <p
+          key={idx}
+          className="text-sm text-[#475569] leading-relaxed mt-4 whitespace-pre-line"
+        >
+          {formatText(extra)}
+        </p>
+      ))}
+    </div>
+  );
+}
 
 export default function ClientPage({ slug }: { slug: string }) {
   const { language } = useLanguage();
@@ -851,18 +951,24 @@ export default function ClientPage({ slug }: { slug: string }) {
                   </CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <div className="space-y-3">
-                    {(courseDetails as any).accreditations.map(
-                      (accr: string, idx: number) => (
-                        <div
-                          key={idx}
-                          className="text-sm text-[#475569] whitespace-pre-line"
-                        >
-                          {formatText(accr)}
-                        </div>
-                      ),
-                    )}
-                  </div>
+                  {(courseDetails as any).accreditationsLayout === "cards" ? (
+                    <AccreditationCards
+                      items={(courseDetails as any).accreditations}
+                    />
+                  ) : (
+                    <div className="space-y-3">
+                      {(courseDetails as any).accreditations.map(
+                        (accr: string, idx: number) => (
+                          <div
+                            key={idx}
+                            className="text-sm text-[#475569] whitespace-pre-line"
+                          >
+                            {formatText(accr)}
+                          </div>
+                        ),
+                      )}
+                    </div>
+                  )}
                 </CardContent>
               </Card>
             )}

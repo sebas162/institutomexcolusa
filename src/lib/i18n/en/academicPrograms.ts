@@ -182,6 +182,8 @@ export const academicPrograms = {
             "**Hyaluronic acid** application videos: lips, under-eye area, and other facial areas",
             "✨ *All materials will be sent to students upon course completion*",
           ],
+          // Accreditations with credential cards layout (test).
+          accreditationsLayout: "cards",
           accreditations: [
             "**Accreditations and Institutional Support:**\n\nAt the end of your training, you will take a knowledge and skills assessment. A minimum score of **80%** is required to obtain certification.\n\n• **Certificate of Attendance and Participation:**\nIssued by **INSTITUTO MEX-COL-USA**, certifying active participation and completion of the theoretical and demonstrative modules.\n\n• **Diploma:**\nINSTITUTO MEX-COL-USA, in partnership with the American Alliance of Aesthetic Medicine, a registered continuing education provider, and in order to support and formalize your training, will award you a certificate issued by the American Alliance of Aesthetic Medicine of the United States, which is backed by an American university, an institution that adds greater value, prestige and credibility to your professional career.",
           ],
