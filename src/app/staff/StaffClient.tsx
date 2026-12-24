@@ -321,13 +321,13 @@ export default function StaffClient() {
           <h2 className="font-headline text-2xl font-semibold mb-6">
             {lang === "es" ? "Directores" : "Directors"}
           </h2>
-          <div className="flex flex-col lg:flex-row lg:items-start gap-6">
+          <div className="flex flex-col gap-6">
             {/* Director General */}
-            <div className="w-full lg:max-w-4xl flex">
+            <div className="w-full flex">
               <Card className="overflow-hidden w-full">
-                <div className="grid grid-cols-1 sm:grid-cols-5 h-full">
-                  <div className="sm:col-span-2">
-                    <div className="relative h-80 sm:h-[640px]">
+                <div className="grid grid-cols-1 md:grid-cols-5">
+                  <div className="md:col-span-2">
+                    <div className="relative h-80 md:h-[520px]">
                       <Image
                         src={DirectoraMovil}
                         alt={directorGeneral[lang].name}
@@ -344,7 +344,7 @@ export default function StaffClient() {
                       />
                     </div>
                   </div>
-                  <div className="sm:col-span-3 flex flex-col">
+                  <div className="md:col-span-3 flex flex-col">
                     <CardHeader>
                       <CardTitle className="font-headline">
                         {directorGeneral[lang].name}
@@ -368,7 +368,7 @@ export default function StaffClient() {
                             <p className="font-semibold text-foreground mb-2">
                               {directorGeneralBio[lang].areasTitle}
                             </p>
-                            <ul className="space-y-2">
+                            <ul className="grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-2">
                               {directorGeneralBio[lang].areas.map((area) => (
                                 <li
                                   key={area}
@@ -398,26 +398,28 @@ export default function StaffClient() {
             </div>
 
             {/* Director Médico */}
-            <div className="w-full lg:max-w-4xl flex">
+            <div className="w-full flex">
               <Card className="overflow-hidden w-full">
-                <div className="grid grid-cols-1 sm:grid-cols-5 h-full">
-                  <div className="relative h-80 sm:h-full sm:col-span-2">
-                    <Image
-                      src={RamosMovil}
-                      alt={medicalDirector[lang].name}
-                      fill
-                      sizes="(max-width: 640px) 100vw, (max-width: 1024px) 45vw, 40vw"
-                      className="object-cover block md:hidden"
-                    />
-                    <Image
-                      src={medicalDirector[lang].photo}
-                      alt={medicalDirector[lang].name}
-                      fill
-                      sizes="(max-width: 640px) 100vw, (max-width: 1024px) 45vw, 40vw"
-                      className="object-cover hidden md:block"
-                    />
+                <div className="grid grid-cols-1 md:grid-cols-5">
+                  <div className="md:col-span-2">
+                    <div className="relative h-80 md:h-[520px]">
+                      <Image
+                        src={RamosMovil}
+                        alt={medicalDirector[lang].name}
+                        fill
+                        sizes="(max-width: 640px) 100vw, (max-width: 1024px) 45vw, 40vw"
+                        className="object-cover block md:hidden"
+                      />
+                      <Image
+                        src={medicalDirector[lang].photo}
+                        alt={medicalDirector[lang].name}
+                        fill
+                        sizes="(max-width: 640px) 100vw, (max-width: 1024px) 45vw, 40vw"
+                        className="object-cover hidden md:block"
+                      />
+                    </div>
                   </div>
-                  <div className="sm:col-span-3 flex flex-col">
+                  <div className="md:col-span-3 flex flex-col">
                     <CardHeader>
                       <CardTitle className="font-headline">
                         {medicalDirector[lang].name}
