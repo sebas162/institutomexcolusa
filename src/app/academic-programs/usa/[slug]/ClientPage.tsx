@@ -90,39 +90,16 @@ function AccreditationCards({ items }: { items: string[] }) {
       extras.push(block);
     }
   }
+  const row = "flex items-start gap-3 py-4 first:pt-0 last:pb-0";
+  const iconCircle =
+    "h-9 w-9 rounded-full bg-primary/10 flex-shrink-0 flex items-center justify-center";
   return (
-    <div>
-      {credentials.length > 0 && (
-        <div className="space-y-3">
-          {credentials.map((credential, idx) => {
-            const Icon = accreditationIcon(credential.label);
-            return (
-              <div
-                key={idx}
-                className="border border-primary/20 rounded-lg p-4 flex items-start gap-3"
-              >
-                <div className="h-9 w-9 rounded-full bg-primary/10 flex-shrink-0 flex items-center justify-center">
-                  <Icon className="h-5 w-5 text-primary" />
-                </div>
-                <div>
-                  <p className="text-sm font-semibold text-[#1F2937]">
-                    {credential.label}
-                  </p>
-                  <p className="text-sm text-[#475569] leading-relaxed mt-1 whitespace-pre-line">
-                    {formatText(credential.description)}
-                  </p>
-                </div>
-              </div>
-            );
-          })}
-        </div>
-      )}
+    <div className="divide-y">
       {notes.map((note, idx) => (
-        <div
-          key={idx}
-          className="border-t pt-4 mt-4 flex items-start gap-3"
-        >
-          <ClipboardCheck className="h-5 w-5 text-primary flex-shrink-0 mt-0.5" />
+        <div key={`note-${idx}`} className={row}>
+          <div className={iconCircle}>
+            <ClipboardCheck className="h-5 w-5 text-primary" />
+          </div>
           <p className="text-sm text-[#475569] leading-relaxed">
             {note.split("**80%**").map((part, partIdx) => (
               <Fragment key={partIdx}>
@@ -135,10 +112,28 @@ function AccreditationCards({ items }: { items: string[] }) {
           </p>
         </div>
       ))}
+      {credentials.map((credential, idx) => {
+        const Icon = accreditationIcon(credential.label);
+        return (
+          <div key={`credential-${idx}`} className={row}>
+            <div className={iconCircle}>
+              <Icon className="h-5 w-5 text-primary" />
+            </div>
+            <div>
+              <p className="text-sm font-semibold text-[#1F2937]">
+                {credential.label}
+              </p>
+              <p className="text-sm text-[#475569] leading-relaxed mt-1 whitespace-pre-line">
+                {formatText(credential.description)}
+              </p>
+            </div>
+          </div>
+        );
+      })}
       {extras.map((extra, idx) => (
         <p
-          key={idx}
-          className="text-sm text-[#475569] leading-relaxed mt-4 whitespace-pre-line"
+          key={`extra-${idx}`}
+          className="text-sm text-[#475569] leading-relaxed whitespace-pre-line py-4 first:pt-0 last:pb-0"
         >
           {formatText(extra)}
         </p>
