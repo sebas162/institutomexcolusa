@@ -90,32 +90,28 @@ function AccreditationCards({ items }: { items: string[] }) {
       extras.push(block);
     }
   }
-  const gridCols =
-    credentials.length === 3
-      ? "md:grid-cols-2 lg:grid-cols-3"
-      : "md:grid-cols-2";
   return (
     <div>
       {credentials.length > 0 && (
-        <div className={`grid grid-cols-1 ${gridCols} gap-4`}>
+        <div className="space-y-3">
           {credentials.map((credential, idx) => {
             const Icon = accreditationIcon(credential.label);
             return (
               <div
                 key={idx}
-                className="border border-primary/30 rounded-xl p-5"
+                className="border border-primary/20 rounded-lg p-4 flex items-start gap-3"
               >
-                <div className="flex justify-center">
-                  <div className="h-14 w-14 rounded-full bg-primary/10 flex items-center justify-center">
-                    <Icon className="h-7 w-7 text-primary" />
-                  </div>
+                <div className="h-9 w-9 rounded-full bg-primary/10 flex-shrink-0 flex items-center justify-center">
+                  <Icon className="h-5 w-5 text-primary" />
                 </div>
-                <p className="text-base font-semibold text-[#1F2937] mt-3 text-center">
-                  {credential.label}
-                </p>
-                <p className="text-sm text-[#475569] leading-relaxed mt-2 whitespace-pre-line">
-                  {formatText(credential.description)}
-                </p>
+                <div>
+                  <p className="text-sm font-semibold text-[#1F2937]">
+                    {credential.label}
+                  </p>
+                  <p className="text-sm text-[#475569] leading-relaxed mt-1 whitespace-pre-line">
+                    {formatText(credential.description)}
+                  </p>
+                </div>
               </div>
             );
           })}
