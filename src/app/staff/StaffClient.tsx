@@ -1,6 +1,7 @@
 "use client";
 
 import Image, { type StaticImageData } from "next/image";
+import { CheckCircle2 } from "lucide-react";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { useLanguage } from "@/hooks/use-language";
 import hero from "@/assets/img-heros/hero-directores.webp";
@@ -55,16 +56,80 @@ export default function StaffClient() {
 
   const directorGeneral: Record<Lang, Person> = {
     es: {
-      name: "Jenny Aragon",
+      name: "Jenny Aragón",
       role: "Directora General",
       photo: DirectoraImage,
       bio: "", // Bio is now rendered inline in the component
     },
     en: {
-      name: "Jenny Aragon",
+      name: "Jenny Aragón",
       role: "General Director",
       photo: DirectoraImage,
       bio: "", // Bio is now rendered inline in the component
+    },
+  };
+
+  const directorGeneralBio: Record<
+    Lang,
+    {
+      lead: string;
+      paragraphs: string[];
+      areasTitle: string;
+      areas: string[];
+      awardsLabel: string;
+      awards: string;
+      philosophy: string;
+    }
+  > = {
+    es: {
+      lead: "Consultora Integral en Desarrollo e Implementación de Med Spas",
+      paragraphs: [
+        "Directora General del Instituto Mex-Col-USA durante 14 años. Licenciada en Administración de Empresas, especializada en Administración de la Salud, y Esteticista Facial y Corporal, con sólida experiencia en la gestión de clínicas de medicina estética y en la educación en medicina estética.",
+        "Como Directora General, lidera la operación y coordinación de las sedes en México, Colombia y Estados Unidos, asegurando excelencia en la gestión administrativa y en la atención al cliente.",
+        "Su trayectoria le ha permitido desarrollar una especialización en la estructuración, organización y puesta en marcha de negocios de medicina estética, integrando conocimientos administrativos, operativos, comerciales y de regulación sanitaria.",
+        "Asimismo, brinda asesoría especializada a médicos, inversionistas y empresarios en la creación de Med Spas y centros de medicina estética, guiando cada proyecto desde su concepción hasta su consolidación empresarial y operativa.",
+      ],
+      areasTitle: "Áreas de especialización:",
+      areas: [
+        "Desarrollo y estructuración de modelos de negocio.",
+        "Planeación de infraestructura y equipamiento.",
+        "Selección y evaluación de proveedores y laboratorios.",
+        "Diseño de portafolios de servicios y estructuras de precios.",
+        "Organización de procesos y protocolos operativos.",
+        "Selección y capacitación del personal.",
+        "Coordinación de requisitos regulatorios y administrativos.",
+        "Implementación de procesos de supervisión y control operativo.",
+      ],
+      awardsLabel: "Reconocimientos:",
+      awards:
+        "premio Orgullo Latino (Latin Chamber, Cámara de Comercio del Golfo de Florida, 2022) y primer lugar en Administración de Soporte Técnico en Medicina Estética por la Alianza Americana de Educación USA (2024–2025).",
+      philosophy:
+        "Su filosofía de trabajo: no se trata solamente de abrir un establecimiento, sino de construir un negocio organizado, estructurado y preparado para funcionar de manera profesional y sostenible.",
+    },
+    en: {
+      lead: "Comprehensive Consultant in Med Spa Development and Implementation",
+      paragraphs: [
+        "General Director of Instituto Mex-Col-USA for 14 years. She holds a Bachelor's degree in Business Administration, specialized in Healthcare Management, and is a Facial and Body Esthetician, with solid experience in managing aesthetic medicine clinics and in aesthetic medicine education.",
+        "As General Director, she leads the operation and coordination of the locations in Mexico, Colombia, and the United States, ensuring excellence in administrative management and customer service.",
+        "Her career has allowed her to develop a specialization in structuring, organizing, and launching aesthetic medicine businesses, integrating administrative, operational, commercial, and health regulatory knowledge.",
+        "She also provides specialized consulting to physicians, investors, and entrepreneurs on the creation of Med Spas and aesthetic medicine centers, guiding each project from its conception to its business and operational consolidation.",
+      ],
+      areasTitle: "Areas of expertise:",
+      areas: [
+        "Business model development and structuring.",
+        "Infrastructure and equipment planning.",
+        "Selection and evaluation of suppliers and laboratories.",
+        "Design of service portfolios and pricing structures.",
+        "Organization of processes and operating protocols.",
+        "Staff selection and training.",
+        "Coordination of regulatory and administrative requirements.",
+        "Implementation of operational supervision and control processes.",
+      ],
+      awardsLabel: "Awards:",
+      awards:
+        "Latin Pride Award (Latin Chamber, Gulf of Florida Chamber of Commerce, 2022) and first place in Technical Support Administration in Aesthetic Medicine by the American Education Alliance USA (2024–2025).",
+      philosophy:
+        "Her work philosophy: it is not just about opening an establishment, but about building an organized, structured business prepared to operate professionally and sustainably.",
     },
   };
 
@@ -256,26 +321,28 @@ export default function StaffClient() {
           <h2 className="font-headline text-2xl font-semibold mb-6">
             {lang === "es" ? "Directores" : "Directors"}
           </h2>
-          <div className="flex flex-col lg:flex-row items-stretch gap-6">
+          <div className="flex flex-col lg:flex-row lg:items-start gap-6">
             {/* Director General */}
             <div className="w-full lg:max-w-4xl flex">
               <Card className="overflow-hidden w-full">
                 <div className="grid grid-cols-1 sm:grid-cols-5 h-full">
-                  <div className="relative h-80 sm:h-full sm:col-span-2">
-                    <Image
-                      src={DirectoraMovil}
-                      alt={directorGeneral[lang].name}
-                      fill
-                      sizes="(max-width: 640px) 100vw, (max-width: 1024px) 45vw, 40vw"
-                      className="object-cover block md:hidden"
-                    />
-                    <Image
-                      src={directorGeneral[lang].photo}
-                      alt={directorGeneral[lang].name}
-                      fill
-                      sizes="(max-width: 640px) 100vw, (max-width: 1024px) 45vw, 40vw"
-                      className="object-cover hidden md:block"
-                    />
+                  <div className="sm:col-span-2">
+                    <div className="relative h-80 sm:h-[640px]">
+                      <Image
+                        src={DirectoraMovil}
+                        alt={directorGeneral[lang].name}
+                        fill
+                        sizes="(max-width: 640px) 100vw, (max-width: 1024px) 45vw, 40vw"
+                        className="object-cover block md:hidden"
+                      />
+                      <Image
+                        src={directorGeneral[lang].photo}
+                        alt={directorGeneral[lang].name}
+                        fill
+                        sizes="(max-width: 640px) 100vw, (max-width: 1024px) 45vw, 40vw"
+                        className="object-cover hidden md:block"
+                      />
+                    </div>
                   </div>
                   <div className="sm:col-span-3 flex flex-col">
                     <CardHeader>
@@ -287,18 +354,43 @@ export default function StaffClient() {
                       </span>
                     </CardHeader>
                     <CardContent className="pt-0 pb-6 flex-1">
-                      <p className="text-sm leading-relaxed whitespace-pre-line">
+                      <div className="text-sm leading-relaxed">
                         <span className="font-semibold text-teal-700 block mb-3">
-                          {lang === "es"
-                            ? "Administradora de Empresas especializada en Administración de la Salud"
-                            : "Business Administrator specialized in Healthcare Management"}
+                          {directorGeneralBio[lang].lead}
                         </span>
-                        <span className="text-muted-foreground">
-                          {lang === "es"
-                            ? "Directora General del Instituto Mex-Col-Usa durante 14 años, con sólida experiencia en la gestión de clínicas de medicina estética y actualmente en la educación en medicina estética. Reconocida por su trayectoria con el premio Orgullo Latino (Latin Chamber, Cámara de Comercio del Golfo de Florida, 2022) y recientemente galardonada con el primer lugar en Administración de Soporte Técnico en Medicina Estética por la Alianza Americana de Educación USA (2024–2025).\n\nComo directora General, lidera la operación y coordinación de las sedes en México, Colombia y Estados Unidos, asegurando excelencia en la gestión administrativa y en la atención al cliente. Anteriormente, se desempeñó como reina de belleza y presentadora, lo que complementa su visión estratégica y habilidades de comunicación."
-                            : "General Director of INSTITUTO MEX-COL-USA for over 14 years, with extensive experience in managing aesthetic medicine clinics and currently leading education in aesthetic medicine. Recognized for her career with the Latin Pride Award (Latin Chamber of Commerce, Gulf of Florida, 2022) and recently awarded first place in Technical Support Administration in Aesthetic Medicine by the American Education Alliance USA (2024–2025).\n\nAs General Director, she oversees operations and coordination across Mexico, Colombia, and the United States, ensuring excellence in administrative management and client care. Previously a beauty queen and TV host, complementing her strategic vision and communication skills."}
-                        </span>
-                      </p>
+                        <div className="text-muted-foreground space-y-4">
+                          {directorGeneralBio[lang].paragraphs.map((text) => (
+                            <p key={text} className="leading-relaxed">
+                              {text}
+                            </p>
+                          ))}
+                          <div>
+                            <p className="font-semibold text-foreground mb-2">
+                              {directorGeneralBio[lang].areasTitle}
+                            </p>
+                            <ul className="space-y-2">
+                              {directorGeneralBio[lang].areas.map((area) => (
+                                <li
+                                  key={area}
+                                  className="flex items-start gap-2 leading-relaxed"
+                                >
+                                  <CheckCircle2 className="h-4 w-4 text-primary mt-0.5 flex-shrink-0" />
+                                  <span>{area}</span>
+                                </li>
+                              ))}
+                            </ul>
+                          </div>
+                          <p className="leading-relaxed">
+                            <strong className="font-semibold text-foreground">
+                              {directorGeneralBio[lang].awardsLabel}
+                            </strong>{" "}
+                            {directorGeneralBio[lang].awards}
+                          </p>
+                          <p className="border-l-2 border-primary/40 pl-4 italic leading-relaxed">
+                            {directorGeneralBio[lang].philosophy}
+                          </p>
+                        </div>
+                      </div>
                     </CardContent>
                   </div>
                 </div>
