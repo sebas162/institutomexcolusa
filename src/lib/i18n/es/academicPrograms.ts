@@ -182,8 +182,6 @@ export const academicPrograms = {
             "Videos de aplicación de **ácido hialurónico**: labios, área bajo los ojos y otras áreas faciales",
             "✨ *Todo el material será enviado a los estudiantes al finalizar el curso*",
           ],
-          // Avales con diseño de credenciales (prueba).
-          accreditationsLayout: "cards",
           accreditations: [
             "**Avales y Respaldos Institucionales:**\n\nAl finalizar la práctica de su capacitación, le será aplicada una evaluación de conocimiento, habilidades y destreza, la cual está sujeta al puntaje mínimo para obtener su certificado. Dicho certificado se expide una vez que **INSTITUTO MEX-COL-USA** haya evaluado y reportado que la evaluación fue aprobada por cada asistente, con un porcentaje mínimo del **80%**\n\n• **Constancia de Asistencia y Participación:**\nEmitida por **INSTITUTO MEX-COL-USA**,  certifica la participación activa y el cumplimiento de los módulos teórico-demostrativos del curso, brindando respaldo académico y formativo.\n\n• **Diploma:**\nINSTITUTO MEX-COL-USA, en convenio con la Alianza Americana de Medicina Estética, en su calidad de entidad registrada como educación continua, con el fin de respaldar y formalizar tu proceso de capacitación, será acreedor a una constancia por la Alianza Americana de Medicina Estética de Estados Unidos, misma que está respaldada por una universidad americana, institución que aportará mayor valor, prestigio y credibilidad a tu trayectoria profesional.",
           ],

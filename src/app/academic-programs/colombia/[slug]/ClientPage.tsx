@@ -30,6 +30,7 @@ import { FaWhatsapp } from "react-icons/fa";
 import { useLanguage } from "@/hooks/use-language";
 import { translations } from "@/lib/i18n";
 import { formatText } from "@/lib/utils/text-formatting";
+import { AccreditationCards } from "@/components/shared/AccreditationCards";
 import dynamic from "next/dynamic";
 import { Skeleton } from "@/components/ui/skeleton";
 import LogoUSAVerde from "@/assets/logo-sello-blanco2.png";
@@ -867,31 +868,9 @@ export default function ClientPage({ slug }: { slug: string }) {
                   </CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <div className="space-y-3">
-                    {(courseDetails as any).accreditations.map(
-                      (accr: string, idx: number) => {
-                        const isBulletItem = accr.startsWith("•");
-                        const displayText = isBulletItem
-                          ? accr.substring(1).trim()
-                          : accr;
-                        return (
-                          <div
-                            key={idx}
-                            className={`text-sm text-[#475569] whitespace-pre-line ${
-                              isBulletItem ? "flex items-start gap-2" : ""
-                            }`}
-                          >
-                            {isBulletItem && (
-                              <span className="text-[#475569] mt-0.5 flex-shrink-0 font-bold">
-                                •
-                              </span>
-                            )}
-                            <span>{formatText(displayText)}</span>
-                          </div>
-                        );
-                      },
-                    )}
-                  </div>
+                  <AccreditationCards
+                    items={(courseDetails as any).accreditations}
+                  />
                 </CardContent>
               </Card>
             )}
