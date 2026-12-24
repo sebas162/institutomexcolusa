@@ -58,7 +58,7 @@ const BrandMarquee = dynamic(() => import("@/components/shared/BrandMarquee"), {
 
 // Curso al que enlaza cada tarjeta de "Nuestros programas internacionales" (mismo orden en es y en).
 const FEATURED_COURSE_HREFS = [
-  "/academic-programs/usa/master-class-4-techniques/",
+  "/academic-programs/usa/master-class-facial-harmonization/",
   "/academic-programs/mexico/intravenous-therapy-mexico/",
   "/academic-programs/colombia/mini-lifting-colombia/",
 ];

@@ -202,7 +202,7 @@ export default function ClientPage({ slug }: { slug: string }) {
                 </video>
               </div>
             )}
-            {slug === "master-class-4-techniques" && (
+            {slug === "master-class-facial-harmonization" && (
               <div className="video-wrapper">
                 <video
                   key={slug}
@@ -277,7 +277,7 @@ export default function ClientPage({ slug }: { slug: string }) {
                 {courseDetails.location &&
                   (slug === "phlebotomy-course" ||
                     slug === "mini-lifting-usa" ||
-                    slug === "master-class-4-techniques") && (
+                    slug === "master-class-facial-harmonization") && (
                     <div className="flex items-start gap-3">
                       <MapPin className="h-5 w-5 text-primary mt-0.5" />
                       <div>

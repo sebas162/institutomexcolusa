@@ -17,7 +17,7 @@ export const academicPrograms = {
           description:
             "Learn advanced facial harmonization techniques with professional results.",
           image: "@/assets/img-heros/img-hero-cursos/master-class-usa.webp",
-          slug: "master-class-4-techniques",
+          slug: "master-class-facial-harmonization",
         },
         {
           title:
@@ -44,7 +44,7 @@ export const academicPrograms = {
         },
       ],
       courseDetails: {
-        "master-class-4-techniques": {
+        "master-class-facial-harmonization": {
           title:
             "Master Class: 3 Techniques in Facial Harmonization, Facial Contouring, and Profiling Botulinum Toxin, Hyaluronic Acid, and Biostimulators",
           subtitle: "Advanced Facial Harmonization Training",

@@ -17,7 +17,7 @@ export const academicPrograms = {
           description:
             "Aprende técnicas avanzadas para armonización facial con resultados profesionales.",
           image: "@/assets/img-heros/img-hero-cursos/master-class-usa.webp",
-          slug: "master-class-4-techniques",
+          slug: "master-class-facial-harmonization",
         },
         {
           title:
@@ -44,7 +44,7 @@ export const academicPrograms = {
         },
       ],
       courseDetails: {
-        "master-class-4-techniques": {
+        "master-class-facial-harmonization": {
           title:
             'Master class 3 técnicas armonización, modelación y perfilación facial "toxina botulínica / ácido hialurónico / bioestimuladores"',
           subtitle: "Capacitación Avanzada en Armonización Facial",

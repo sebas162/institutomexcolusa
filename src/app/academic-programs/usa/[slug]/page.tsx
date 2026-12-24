@@ -40,7 +40,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 }
 export async function generateStaticParams() {
   return [
-    { slug: "master-class-4-techniques" },
+    { slug: "master-class-facial-harmonization" },
     { slug: "intravenous-therapy-chelation" },
     { slug: "mini-lifting-usa" },
     { slug: "phlebotomy-course" },

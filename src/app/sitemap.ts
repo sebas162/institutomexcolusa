@@ -6,7 +6,7 @@ const baseUrl = "https://www.institutomexcolusa.com";
 // Course slugs for each country
 const coursesByCountry = {
   usa: [
-    "master-class-4-techniques",
+    "master-class-facial-harmonization",
     "intravenous-therapy-chelation",
     "phlebotomy-course",
     "mini-lifting-usa",

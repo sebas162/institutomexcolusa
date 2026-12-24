@@ -37,7 +37,7 @@ const courseHeroMap: Record<string, any> = {
   "mini-lifting-colombia": MiniLiftingCol,
 
   // USA courses
-  "master-class-4-techniques": MasterClassUSA,
+  "master-class-facial-harmonization": MasterClassUSA,
   "intravenous-therapy-chelation": SueroUSA,
   "mini-lifting-usa": MiniLiftingUSA,
   "phlebotomy-course": FlebotomiaUSA,
