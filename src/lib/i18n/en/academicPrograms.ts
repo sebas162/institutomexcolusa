@@ -207,7 +207,7 @@ export const academicPrograms = {
           format: "Online",
           duration: "2 days, theoretical-practical",
           schedule: "9:00 AM – 6:00 PM (approx.)",
-          location: "Los Angeles, CA",
+          location: "Online",
           price: "Contact for pricing",
           capacity: "Limited to 10 participants",
           certification: "Yes",
@@ -323,7 +323,7 @@ export const academicPrograms = {
           seoDescription:
             "2-day live online course for physicians in the United States: minimally invasive 3-Point Mini Lifting facial rejuvenation technique.",
           seoLine:
-            "2-day live online course · Video demonstration of the technique · For specialist physicians · Diploma from the American Alliance of Aesthetic Medicine of the United States, backed by an American university",
+            "2-day live online course · Video demonstration of the technique · For plastic surgeons and specialist physicians · Diploma from the American Alliance of Aesthetic Medicine of the United States, backed by an American university",
           // Online course: JSON-LD with courseMode "Online" and no location.
           courseMode: "Online",
           // Single-block curriculum: its paragraphs without repeating the title.
@@ -474,7 +474,7 @@ export const academicPrograms = {
             "Personalized practice",
           ],
           accreditations: [
-            "**Accreditations and Institutional Support:**\n\nUpon successful completion of the **Phlebotomy Course**, participants receive **triple certification**, supporting their professional training and allowing them to work with recognized credentials at a national level within the United States.\n\n•   **Phlebotomy Technician Certificate:** \nConfirms the theoretical and practical competencies acquired during the program, certifying that the participant is qualified to perform blood collection procedures professionally and safely.\n\n•   **ID Card valid for 2 years nationwide:** \nOfficial identification that certifies the graduate as a certified phlebotomy technician, recognized throughout the United States and commonly required by medical institutions, clinics, and laboratories.\n\n•   **Certificate of Attendance and Participation:** \nIssued by **INSTITUTO MEX-COL-USA**, certifying active participation and completion of the course's theoretical and\n    practical modules, providing academic and formative support.\n\nThis combination of documents provides graduates with **solid and recognized training**, opening opportunities to **work in hospitals, clinics, laboratories, and healthcare centers throughout the United States**, with the confidence and institutional backing of an organization committed to professional excellence.",
+            "**Accreditations and Institutional Support:**\n\nUpon successful completion of the **Phlebotomy Course**, participants receive **triple certification**, supporting their professional training and allowing them to work with recognized credentials at a national level within the United States.\n\n•   **Phlebotomy Technician Certificate:** \nConfirms the theoretical and practical competencies acquired during the program, certifying that the participant is qualified to perform blood collection procedures professionally and safely.\n\n•   **ID Card valid for 2 years nationwide:** \nOfficial identification that certifies the graduate as a certified phlebotomy technician, recognized throughout the United States and commonly required by medical institutions, clinics, and laboratories.\n\n•   **Certificate of Attendance and Participation:** \nIssued by **INSTITUTO MEX-COL-USA**, certifying active participation and completion of the course's theoretical and practical modules, providing academic and formative support.\n\nThis combination of documents provides graduates with **solid and recognized training**, opening opportunities to **work in hospitals, clinics, laboratories, and healthcare centers throughout the United States**, with the confidence and institutional backing of an organization committed to professional excellence.",
           ],
         },
       },
@@ -783,7 +783,7 @@ export const academicPrograms = {
           seoDescription:
             "2-day live online course for physicians in Mexico: minimally invasive 3-Point Mini Lifting facial rejuvenation technique.",
           seoLine:
-            "2-day live online course · Video demonstration of the technique · For specialist physicians · Diploma from the American Alliance of Aesthetic Medicine of the United States, backed by an American university",
+            "2-day live online course · Video demonstration of the technique · For plastic surgeons and specialist physicians · Diploma from the American Alliance of Aesthetic Medicine of the United States, backed by an American university",
           // Online course: JSON-LD with courseMode "Online" and no location.
           courseMode: "Online",
           // Single-block curriculum: its paragraphs without repeating the title.
@@ -944,15 +944,6 @@ export const academicPrograms = {
               answer: "We open groups with limited spots. Message us on WhatsApp to find out the next date.",
             },
           ],
-          overview: [
-            "Responsible training with the highest standards of safety, ethics, and scientific knowledge",
-            "2-day intensive practice with internationally certified quality products",
-            "Complete protocols on indications, contraindications, and adverse event management",
-            "International certification endorsed by American Alliance of Aesthetic Medicine and SOPEME",
-            "Certificate registered with STPS (Mexico) with curricular validity",
-            "Products included: Juvederm-Allergan, Botox-Allergan, PDO Threads, Harmonyca/Radiesse",
-            "Knowledge, skills, and proficiency evaluation upon completion",
-          ],
           targetAudience: {
             title: "Course Intended For",
             highlighted: "Specialist Physicians",
@@ -999,12 +990,6 @@ export const academicPrograms = {
             "Complete educational materials",
             "International certificate upon successful completion",
             "Access to hands-on practice with real patients",
-          ],
-          prerequisites: [
-            "Professional degree in Medicine or Dentistry",
-            "Valid professional license",
-            "Commitment to patient ethics and safety",
-            "No prior experience in aesthetic medicine required",
           ],
           accreditations: [
             "**Accreditations and Institutional Support:**\n\nAt the end of your training, you will take a knowledge and skills assessment. A minimum score of **80%** is required to obtain certification.\n\n• **Certificate of Attendance and Participation:**\nIssued by **INSTITUTO MEX-COL-USA**, certifying active participation and completion of the theoretical and practical modules.\n\n• **Diploma:**\nINSTITUTO MEX-COL-USA, in partnership with the American Alliance of Aesthetic Medicine, a registered continuing education provider, and in order to support and formalize your training, will award you a certificate issued by the American Alliance of Aesthetic Medicine of the United States, which is backed by an American university, an institution that adds greater value, prestige and credibility to your professional career.",
@@ -1151,7 +1136,7 @@ export const academicPrograms = {
           seoDescription:
             "2-day live online course for physicians in Colombia: minimally invasive 3-Point Mini Lifting facial rejuvenation technique.",
           seoLine:
-            "2-day live online course · Video demonstration of the technique · For specialist physicians · Diploma from the American Alliance of Aesthetic Medicine of the United States, backed by an American university",
+            "2-day live online course · Video demonstration of the technique · For plastic surgeons and specialist physicians · Diploma from the American Alliance of Aesthetic Medicine of the United States, backed by an American university",
           // Online course: JSON-LD with courseMode "Online" and no location.
           courseMode: "Online",
           // Single-block curriculum: its paragraphs without repeating the title.

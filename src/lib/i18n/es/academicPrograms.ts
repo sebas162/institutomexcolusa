@@ -207,7 +207,7 @@ export const academicPrograms = {
           format: "Online",
           duration: "2 días teórico-práctico",
           schedule: "9:00 am - 6:00 pm Aprox",
-          location: "Los Angeles, CA",
+          location: "Online",
           price: "Contactar para precios",
           capacity: "Limitado a 10 participantes",
           certification: "Sí",
@@ -323,7 +323,7 @@ export const academicPrograms = {
           seoDescription:
             "Curso online en vivo de 2 días para médicos en Estados Unidos: técnica de rejuvenecimiento facial mínimamente invasiva Mini Lifting 3 Puntos.",
           seoLine:
-            "Curso online en vivo de 2 días · Demostración de la técnica en video · Para médicos con especialidad · Diploma de la Alianza Americana de Medicina Estética de Estados Unidos, respaldada por una universidad americana",
+            "Curso online en vivo de 2 días · Demostración de la técnica en video · Para cirujanos plásticos y médicos con especialidad · Diploma de la Alianza Americana de Medicina Estética de Estados Unidos, respaldada por una universidad americana",
           // Curso online: JSON-LD con courseMode "Online" y sin location.
           courseMode: "Online",
           // Temario de un solo bloque: sus párrafos sin repetir el título.
@@ -474,7 +474,7 @@ export const academicPrograms = {
             "Práctica personalizada",
           ],
           accreditations: [
-            "**Avales y Respaldos Institucionales:**\n\nAl finalizar satisfactoriamente el **Curso de Flebotomía**, el participante recibe una **triple certificación**, que respalda su formación y le permite ejercer con reconocimiento a nivel nacional dentro de los Estados Unidos\n\n•   **Certificado de Técnico en Flebotomía:** \nAcredita las competencias teóricas y prácticas adquiridas durante el programa, certificando que el participante está capacitado para realizar procedimientos de extracción sanguínea de manera profesional y segura.\n\n•   **ID Card válida por 2 años a nivel nacional:** \nIdentificación oficial que avala al egresado como técnico certificado en flebotomía, reconocida en todo el territorio estadounidense y requerida por diversas instituciones médicas, clínicas y laboratorios.\n\n•   **Constancia de Asistencia y Participación:** \nEmitida por **INSTITUTO MEX-COL-USA**, certifica la participación activa y el cumplimiento de los módulos teóricos y\n    prácticos del curso, brindando respaldo académico y formativo.\n\nEsta combinación de documentos garantiza al egresado una **formación sólida, avalada y reconocida**, abriendo la posibilidad de **laborar en hospitales, clínicas, laboratorios y centros de salud en todo Estados Unidos**, con la confianza y respaldo de una institución comprometida con la excelencia profesional.",
+            "**Avales y Respaldos Institucionales:**\n\nAl finalizar satisfactoriamente el **Curso de Flebotomía**, el participante recibe una **triple certificación**, que respalda su formación y le permite ejercer con reconocimiento a nivel nacional dentro de los Estados Unidos\n\n•   **Certificado de Técnico en Flebotomía:** \nAcredita las competencias teóricas y prácticas adquiridas durante el programa, certificando que el participante está capacitado para realizar procedimientos de extracción sanguínea de manera profesional y segura.\n\n•   **ID Card válida por 2 años a nivel nacional:** \nIdentificación oficial que avala al egresado como técnico certificado en flebotomía, reconocida en todo el territorio estadounidense y requerida por diversas instituciones médicas, clínicas y laboratorios.\n\n•   **Constancia de Asistencia y Participación:** \nEmitida por **INSTITUTO MEX-COL-USA**, certifica la participación activa y el cumplimiento de los módulos teóricos y prácticos del curso, brindando respaldo académico y formativo.\n\nEsta combinación de documentos garantiza al egresado una **formación sólida, avalada y reconocida**, abriendo la posibilidad de **laborar en hospitales, clínicas, laboratorios y centros de salud en todo Estados Unidos**, con la confianza y respaldo de una institución comprometida con la excelencia profesional.",
           ],
         },
       },
@@ -780,7 +780,7 @@ export const academicPrograms = {
           seoDescription:
             "Curso online en vivo de 2 días para médicos en México: técnica de rejuvenecimiento facial mínimamente invasiva Mini Lifting 3 Puntos.",
           seoLine:
-            "Curso online en vivo de 2 días · Demostración de la técnica en video · Para médicos con especialidad · Diploma de la Alianza Americana de Medicina Estética de Estados Unidos, respaldada por una universidad americana",
+            "Curso online en vivo de 2 días · Demostración de la técnica en video · Para cirujanos plásticos y médicos con especialidad · Diploma de la Alianza Americana de Medicina Estética de Estados Unidos, respaldada por una universidad americana",
           // Curso online: JSON-LD con courseMode "Online" y sin location.
           courseMode: "Online",
           // Temario de un solo bloque: sus párrafos sin repetir el título.
@@ -940,15 +940,6 @@ export const academicPrograms = {
               answer: "Abrimos grupos con cupo limitado. Escríbenos por WhatsApp para conocer la próxima fecha.",
             },
           ],
-          overview: [
-            "Formación responsable con los más altos estándares de seguridad, ética y conocimiento científico",
-            "Práctica intensiva de 2 días con productos de calidad certificados internacionalmente",
-            "Protocolos completos sobre indicaciones, contraindicaciones y manejo de eventos adversos",
-            "Certificación internacional avalada por Alianza Americana de Medicina Estética y SOPEME",
-            "Constancia registrada ante STPS (México) con validez curricular",
-            "Productos incluidos: Juvederm-Allergan, Botox-Allergan, Hilos PDO, Harmonyca/Radiesse",
-            "Evaluación de conocimientos, habilidades y destreza al finalizar",
-          ],
           targetAudience: {
             title: "Curso Dirigido:",
             highlighted: "Médicos especialistas",
@@ -999,12 +990,6 @@ export const academicPrograms = {
                 "Las aplicaciones prácticas se determinarán de acuerdo con el **perfil profesional, formación y ámbito de competencia** de cada participante.",
               ],
             },
-          ],
-          prerequisites: [
-            "Título profesional en Medicina o Odontología",
-            "Cédula profesional vigente",
-            "Compromiso con la ética y seguridad del paciente",
-            "No se requiere experiencia previa en medicina estética",
           ],
           accreditations: [
             "**Avales y Respaldos Institucionales:**\n\nAl finalizar la práctica de su capacitación, le será aplicada una evaluación de conocimiento, habilidades y destreza, la cual está sujeta al puntaje mínimo para obtener su certificado. Dicho certificado se expide una vez que **INSTITUTO MEX-COL-USA** haya evaluado y reportado que la evaluación fue aprobada por cada asistente, con un porcentaje mínimo del **80%**\n\n• **Constancia de Asistencia y Participación:**\nEmitida por **INSTITUTO MEX-COL-USA**,  certifica la participación activa y el cumplimiento de los módulos teórico-prácticos del curso, brindando respaldo académico y formativo.\n\n• **Diploma:**\nINSTITUTO MEX-COL-USA, en convenio con la Alianza Americana de Medicina Estética, en su calidad de entidad registrada como educación continua, con el fin de respaldar y formalizar tu proceso de capacitación, será acreedor a una constancia por la Alianza Americana de Medicina Estética de Estados Unidos, misma que está respaldada por una universidad americana, institución que aportará mayor valor, prestigio y credibilidad a tu trayectoria profesional.",
@@ -1162,7 +1147,7 @@ export const academicPrograms = {
           seoDescription:
             "Curso online en vivo de 2 días para médicos en Colombia: técnica de rejuvenecimiento facial mínimamente invasiva Mini Lifting 3 Puntos.",
           seoLine:
-            "Curso online en vivo de 2 días · Demostración de la técnica en video · Para médicos con especialidad · Diploma de la Alianza Americana de Medicina Estética de Estados Unidos, respaldada por una universidad americana",
+            "Curso online en vivo de 2 días · Demostración de la técnica en video · Para cirujanos plásticos y médicos con especialidad · Diploma de la Alianza Americana de Medicina Estética de Estados Unidos, respaldada por una universidad americana",
           // Curso online: JSON-LD con courseMode "Online" y sin location.
           courseMode: "Online",
           // Temario de un solo bloque: sus párrafos sin repetir el título.
