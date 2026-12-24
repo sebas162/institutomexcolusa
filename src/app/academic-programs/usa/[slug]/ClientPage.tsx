@@ -29,7 +29,6 @@ import {
   FileCheck,
   BadgeCheck,
   IdCard,
-  ClipboardCheck,
 } from "lucide-react";
 import { FaWhatsapp } from "react-icons/fa";
 import { useLanguage } from "@/hooks/use-language";
@@ -95,23 +94,33 @@ function AccreditationCards({ items }: { items: string[] }) {
     "h-9 w-9 rounded-full bg-primary/10 flex-shrink-0 flex items-center justify-center";
   return (
     <div className="divide-y">
-      {notes.map((note, idx) => (
-        <div key={`note-${idx}`} className={row}>
-          <div className={iconCircle}>
-            <ClipboardCheck className="h-5 w-5 text-primary" />
-          </div>
-          <p className="text-sm text-[#475569] leading-relaxed">
-            {note.split("**80%**").map((part, partIdx) => (
-              <Fragment key={partIdx}>
-                {partIdx > 0 && (
-                  <strong className="text-primary">80%</strong>
-                )}
-                {formatText(part)}
-              </Fragment>
-            ))}
+      {notes.map((note, idx) => {
+        // "del **80%**": la palabra anterior y el 80% no se separan de línea.
+        const parts = note.split("**80%**");
+        return (
+          <p
+            key={`note-${idx}`}
+            className="text-sm text-[#475569] leading-relaxed py-4 first:pt-0 last:pb-0"
+          >
+            {parts.map((part, partIdx) => {
+              if (partIdx === parts.length - 1) {
+                return <Fragment key={partIdx}>{formatText(part)}</Fragment>;
+              }
+              const lastWord = part.match(/(\S+\s+)$/);
+              const before = lastWord ? part.slice(0, lastWord.index) : part;
+              return (
+                <Fragment key={partIdx}>
+                  {formatText(before)}
+                  <span className="whitespace-nowrap">
+                    {lastWord ? lastWord[1] : ""}
+                    <strong className="text-primary">80%</strong>
+                  </span>
+                </Fragment>
+              );
+            })}
           </p>
-        </div>
-      ))}
+        );
+      })}
       {credentials.map((credential, idx) => {
         const Icon = accreditationIcon(credential.label);
         return (
