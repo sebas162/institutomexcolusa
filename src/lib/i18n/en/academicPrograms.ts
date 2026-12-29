@@ -709,7 +709,7 @@ export const academicPrograms = {
           regulatoryNotice: [
             "These procedures may only be performed by physicians. It is therefore the professional's responsibility to consult the relevant authorities, before and after taking the course, about the regulations that apply to their profession and to their practice in a medical office or facility. These authorities will determine the necessary requirements, such as holding a completed degree or having a supervising physician, as applicable.",
             "These requirements will not be requested by the institution for participation in the course; compliance with them is the sole responsibility of the participating professional.",
-            "This course is academic and continuing-education in nature and does not constitute a license, health authorization or specialty certification.",
+            "This is an academic, continuing-education course and does not constitute a license, health authorization or specialty certification.",
           ],
           includes: [
             "Specialized digital support material",
@@ -1313,7 +1313,7 @@ export const academicPrograms = {
           regulatoryNotice: [
             "These procedures may only be performed by physicians. It is therefore the professional's responsibility to consult the relevant authorities, before and after taking the course, about the regulations that apply to their profession and to their practice in a medical office or facility. These authorities will determine the necessary requirements, such as holding a completed degree or having a supervising physician, as applicable.",
             "These requirements will not be requested by the institution for participation in the course; compliance with them is the sole responsibility of the participating professional.",
-            "This course is academic and continuing-education in nature and does not constitute a license, health authorization or specialty certification.",
+            "This is an academic, continuing-education course and does not constitute a license, health authorization or specialty certification.",
           ],
           includes: [
             "Specialized digital support material",
@@ -1788,7 +1788,7 @@ export const academicPrograms = {
           regulatoryNotice: [
             "These procedures may only be performed by physicians. It is therefore the professional's responsibility to consult the relevant authorities, before and after taking the course, about the regulations that apply to their profession and to their practice in a medical office or facility. These authorities will determine the necessary requirements, such as holding a completed degree or having a supervising physician, as applicable.",
             "These requirements will not be requested by the institution for participation in the course; compliance with them is the sole responsibility of the participating professional.",
-            "This course is academic and continuing-education in nature and does not constitute a license, health authorization or specialty certification.",
+            "This is an academic, continuing-education course and does not constitute a license, health authorization or specialty certification.",
           ],
           includes: [
             "Specialized digital support material",
