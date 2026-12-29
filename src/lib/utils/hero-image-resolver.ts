@@ -43,12 +43,26 @@ const courseHeroMap: Record<string, any> = {
   "phlebotomy-course": FlebotomiaUSA,
 };
 
+// Cursos con el mismo slug en varios países: imagen por país.
+// Curso de glúteos 3D: portada TEMPORAL (la de Armonización de cada país)
+// hasta tener la definitiva.
+const courseHeroMapByCountry: Record<string, Record<string, any>> = {
+  mexico: { "3d-gluteal-remodeling-course": MasterClassMX },
+  usa: { "3d-gluteal-remodeling-course": MasterClassUSA },
+};
+
 /**
  * Resolves hero image for a course slug with fallback chain
  * @param slug - Course slug identifier
  * @returns StaticImageData with guaranteed hero image
  */
-export function resolveHeroImage(slug: string) {
+export function resolveHeroImage(slug: string, country?: string) {
+  // 0. Imagen por país (mismo slug en varios países)
+  const byCountry = country ? courseHeroMapByCountry[country]?.[slug] : undefined;
+  if (byCountry) {
+    return byCountry;
+  }
+
   // 1. Try course-specific image
   if (courseHeroMap[slug]) {
     return courseHeroMap[slug];
