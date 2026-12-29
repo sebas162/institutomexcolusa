@@ -41,14 +41,6 @@ const organizationJsonLd = {
     },
     {
       "@type": "PostalAddress",
-      streetAddress: "2180 Central Florida Parkway, Suite A2",
-      addressLocality: "Orlando",
-      addressRegion: "FL",
-      postalCode: "32837",
-      addressCountry: "US",
-    },
-    {
-      "@type": "PostalAddress",
       streetAddress: "1250 West Sam Houston Parkway South, Suite 240",
       addressLocality: "Houston",
       addressRegion: "TX",
