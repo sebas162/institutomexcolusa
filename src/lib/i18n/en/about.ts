@@ -50,28 +50,6 @@ export const about = {
     content:
       "Our team of directors and medical specialists is the foundation of our institution. We are supported by aesthetic physicians, plastic surgeons, and biomedical engineers, all of whom are leaders in research and aesthetic practice. Their expertise guarantees the quality of each program and allows us to deliver the latest updates in medical and beauty techniques.",
     cta: "Meet Our Entire Medical Staff",
-    members: [
-      {
-        name: "Dr. Evelyn Reed",
-        role: "Founder & CEO",
-        bio: "With over 20 years in education technology, Dr. Reed leads our mission to make learning accessible to all.",
-      },
-      {
-        name: "Juan Carlos Pérez",
-        role: "Head of Academics (LATAM)",
-        bio: "Specializing in curriculum development for Spanish-speaking regions, ensuring cultural and academic relevance.",
-      },
-      {
-        name: "Michael Chen",
-        role: "Chief Technology Officer",
-        bio: "The architect of our robust learning platform, Michael is passionate about seamless user experiences.",
-      },
-      {
-        name: "Sofia Gomez",
-        role: "Director of Medical Programs",
-        bio: "A licensed physician and educator, Dr. Gomez oversees all medical and healthcare-related programs.",
-      },
-    ],
   },
   finalCta: {
     title:

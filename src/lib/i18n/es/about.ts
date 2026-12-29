@@ -43,28 +43,6 @@ title: 'Conócenos',
             title: 'Nuestro Equipo',
             content: 'Nuestro equipo de directores y especialistas médicos es el pilar de nuestra institución. Contamos con médicos estéticos, cirujanos plásticos, ingenieros biomédicos, todos líderes en investigación y práctica estética. Su experiencia garantiza la calidad de cada programa y permite transmitir las últimas actualizaciones en técnicas médicas y de belleza.',
             cta: 'Conoce a todo nuestro Staff Médico',
-            members: [
-                {
-                    name: 'Dr. Evelyn Reed',
-                    role: 'Fundadora & CEO',
-                    bio: 'Con más de 20 años en tecnología educativa, la Dra. Reed lidera nuestra misión de hacer que el aprendizaje sea accesible para todos.',
-                },
-                {
-                    name: 'Juan Carlos Pérez',
-                    role: 'Director Académico (LATAM)',
-                    bio: 'Especializado en el desarrollo de planes de estudio para regiones de habla hispana, asegurando la relevancia cultural y académica.',
-                },
-                {
-                    name: 'Michael Chen',
-                    role: 'Director de Tecnología',
-                    bio: 'El arquitecto de nuestra robusta plataforma de aprendizaje, Michael es un apasionado de las experiencias de usuario fluidas.',
-                },
-                {
-                    name: 'Sofia Gomez',
-                    role: 'Directora de Programas Médicos',
-                    bio: 'Médica y educadora licenciada, la Dra. Gómez supervisa todos los programas médicos y relacionados con la atención médica.',
-                },
-            ]
         },
         finalCta: {
             title: 'Forma parte de nuestra comunidad médica y lleva tu práctica estética al siguiente nivel.',

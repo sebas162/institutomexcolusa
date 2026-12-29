@@ -1,5 +1,23 @@
+# Robots de buscadores e IA permitidos explícitamente
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: PerplexityBot
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Google-Extended
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: Applebot
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /admin
+Disallow: /login
+
+# Resto de robots
 User-agent: *
 Allow: /
 Disallow: /admin
 Disallow: /login
+
 Sitemap: https://www.institutomexcolusa.com/sitemap.xml
