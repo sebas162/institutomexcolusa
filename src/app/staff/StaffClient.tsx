@@ -84,7 +84,7 @@ export default function StaffClient() {
     es: {
       lead: "Consultora Integral en Desarrollo e Implementación de Med Spas",
       paragraphs: [
-        "Directora General del Instituto Mex-Col-USA durante 14 años. Licenciada en Administración de Empresas, especializada en Administración de la Salud, y Esteticista Facial y Corporal, con sólida experiencia en la gestión de clínicas de medicina estética y en la educación en medicina estética.",
+        "Directora General del Instituto Mex-Col-USA, con más de 20 años de experiencia en el sector de la medicina estética. Licenciada en Administración de Empresas, especializada en Administración de la Salud, y Esteticista Facial y Corporal, con sólida experiencia en la gestión de clínicas de medicina estética y en la educación en medicina estética.",
         "Como Directora General, lidera la operación y coordinación de las sedes en México, Colombia y Estados Unidos, asegurando excelencia en la gestión administrativa y en la atención al cliente.",
         "Su trayectoria le ha permitido desarrollar una especialización en la estructuración, organización y puesta en marcha de negocios de medicina estética, integrando conocimientos administrativos, operativos, comerciales y de regulación sanitaria.",
         "Asimismo, brinda asesoría especializada a médicos, inversionistas y empresarios en la creación de Med Spas y centros de medicina estética, guiando cada proyecto desde su concepción hasta su consolidación empresarial y operativa.",
@@ -109,7 +109,7 @@ export default function StaffClient() {
     en: {
       lead: "Comprehensive Consultant in Med Spa Development and Implementation",
       paragraphs: [
-        "General Director of Instituto Mex-Col-USA for 14 years. She holds a Bachelor's degree in Business Administration, specialized in Healthcare Management, and is a Facial and Body Esthetician, with solid experience in managing aesthetic medicine clinics and in aesthetic medicine education.",
+        "General Director of Instituto Mex-Col-USA, with over 20 years of experience in the aesthetic medicine industry. She holds a Bachelor's degree in Business Administration, specialized in Healthcare Management, and is a Facial and Body Esthetician, with solid experience in managing aesthetic medicine clinics and in aesthetic medicine education.",
         "As General Director, she leads the operation and coordination of the locations in Mexico, Colombia, and the United States, ensuring excellence in administrative management and customer service.",
         "Her career has allowed her to develop a specialization in structuring, organizing, and launching aesthetic medicine businesses, integrating administrative, operational, commercial, and health regulatory knowledge.",
         "She also provides specialized consulting to physicians, investors, and entrepreneurs on the creation of Med Spas and aesthetic medicine centers, guiding each project from its conception to its business and operational consolidation.",

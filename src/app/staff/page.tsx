@@ -16,7 +16,7 @@ const directorGeneralJsonLd = {
   },
   image: `${SITE_URL}${DirectoraImage.src}`,
   description:
-    "Directora General del Instituto Mex-Col-USA durante 14 años. Licenciada en Administración de Empresas, especializada en Administración de la Salud, y Esteticista Facial y Corporal, con sólida experiencia en la gestión de clínicas de medicina estética y en la educación en medicina estética.",
+    "Directora General del Instituto Mex-Col-USA, con más de 20 años de experiencia en el sector de la medicina estética. Licenciada en Administración de Empresas, especializada en Administración de la Salud, y Esteticista Facial y Corporal, con sólida experiencia en la gestión de clínicas de medicina estética y en la educación en medicina estética.",
 };
 
 export const metadata: Metadata = {
