@@ -45,6 +45,7 @@ export async function generateStaticParams() {
     { slug: "mini-lifting-usa" },
     { slug: "phlebotomy-course" },
     { slug: "3d-gluteal-remodeling-course" },
+    { slug: "advanced-regenerative-medicine-course" },
   ];
 }
 

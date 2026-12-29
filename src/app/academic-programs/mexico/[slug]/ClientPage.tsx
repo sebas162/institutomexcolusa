@@ -416,6 +416,21 @@ export default function ClientPage({ slug }: { slug: string }) {
                         </p>
                       ))}
                   </div>
+                  {/* Aviso regulatorio opcional (regulatoryNotice) */}
+                  {(courseDetails as any).regulatoryNotice && (
+                    <div className="space-y-3">
+                      {(courseDetails as any).regulatoryNotice.map(
+                        (paragraph: string, idx: number) => (
+                          <p
+                            key={idx}
+                            className="text-sm text-[#475569] leading-relaxed"
+                          >
+                            {formatText(paragraph)}
+                          </p>
+                        ),
+                      )}
+                    </div>
+                  )}
                 </CardContent>
               </Card>
             )}

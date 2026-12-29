@@ -43,6 +43,7 @@ export async function generateStaticParams() {
     { slug: "master-class-facial-modeling" },
     { slug: "intravenous-therapy-online" },
     { slug: "mini-lifting-colombia" },
+    { slug: "advanced-regenerative-medicine-course" },
   ];
 }
 
@@ -99,7 +100,7 @@ export default async function Page({
           name: "Instituto Mex-Col-USA",
           sameAs: "https://www.institutomexcolusa.com/",
         },
-        image: `${baseUrl}${resolveHeroImage(slug).src}`,
+        image: `${baseUrl}${resolveHeroImage(slug, "colombia").src}`,
         ...(separateBreadcrumb ? {} : { breadcrumb: breadcrumbList }),
         ...(courseDetails.duration
           ? {

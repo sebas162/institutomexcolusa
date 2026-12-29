@@ -11,17 +11,20 @@ const coursesByCountry = {
     "phlebotomy-course",
     "mini-lifting-usa",
     "3d-gluteal-remodeling-course",
+    "advanced-regenerative-medicine-course",
   ],
   mexico: [
     "facial-harmonization-course",
     "intravenous-therapy-mexico",
     "mini-lifting-techniques",
     "3d-gluteal-remodeling-course",
+    "advanced-regenerative-medicine-course",
   ],
   colombia: [
     "master-class-facial-modeling",
     "intravenous-therapy-online",
     "mini-lifting-colombia",
+    "advanced-regenerative-medicine-course",
   ],
 };
 

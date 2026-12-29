@@ -44,6 +44,7 @@ export async function generateStaticParams() {
     { slug: "intravenous-therapy-mexico" },
     { slug: "mini-lifting-techniques" },
     { slug: "3d-gluteal-remodeling-course" },
+    { slug: "advanced-regenerative-medicine-course" },
   ];
 }
 

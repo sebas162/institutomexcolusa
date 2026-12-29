@@ -47,8 +47,15 @@ const courseHeroMap: Record<string, any> = {
 // Curso de glúteos 3D: portada TEMPORAL (la de Armonización de cada país)
 // hasta tener la definitiva.
 const courseHeroMapByCountry: Record<string, Record<string, any>> = {
-  mexico: { "3d-gluteal-remodeling-course": MasterClassMX },
-  usa: { "3d-gluteal-remodeling-course": MasterClassUSA },
+  mexico: {
+    "3d-gluteal-remodeling-course": MasterClassMX,
+    "advanced-regenerative-medicine-course": SueroMX,
+  },
+  usa: {
+    "3d-gluteal-remodeling-course": MasterClassUSA,
+    "advanced-regenerative-medicine-course": SueroUSA,
+  },
+  colombia: { "advanced-regenerative-medicine-course": SueroCol },
 };
 
 /**
