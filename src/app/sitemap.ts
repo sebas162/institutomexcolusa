@@ -10,11 +10,13 @@ const coursesByCountry = {
     "intravenous-therapy-chelation",
     "phlebotomy-course",
     "mini-lifting-usa",
+    "3d-gluteal-remodeling-course",
   ],
   mexico: [
     "facial-harmonization-course",
     "intravenous-therapy-mexico",
     "mini-lifting-techniques",
+    "3d-gluteal-remodeling-course",
   ],
   colombia: [
     "master-class-facial-modeling",

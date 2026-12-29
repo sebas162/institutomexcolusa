@@ -23,6 +23,8 @@ import MasterClassUSA from "@/assets/img-heros/img-hero-cursos/master-class-usa.
 import SueroUSA from "@/assets/img-heros/img-hero-cursos/suero-usa.webp";
 import MiniLiftingUSA from "@/assets/img-heros/img-hero-cursos/mini-lifting-usa.webp";
 import FlebotomiaUSA from "@/assets/img-heros/img-hero-cursos/flebotomia-usa.webp";
+import Gluteos3DMX from "@/assets/img-heros/img-hero-cursos/gluteos-3d-mx.webp";
+import Gluteos3DUSA from "@/assets/img-heros/img-hero-cursos/gluteos-3d-usa.webp";
 
 // Slug-to-image mapping
 const courseHeroMap: Record<string, any> = {
@@ -43,12 +45,24 @@ const courseHeroMap: Record<string, any> = {
   "phlebotomy-course": FlebotomiaUSA,
 };
 
+// Cursos con el mismo slug en varios países: imagen por país.
+const courseHeroMapByCountry: Record<string, Record<string, any>> = {
+  mexico: { "3d-gluteal-remodeling-course": Gluteos3DMX },
+  usa: { "3d-gluteal-remodeling-course": Gluteos3DUSA },
+};
+
 /**
  * Resolves hero image for a course slug with fallback chain
  * @param slug - Course slug identifier
  * @returns StaticImageData with guaranteed hero image
  */
-export function resolveHeroImage(slug: string) {
+export function resolveHeroImage(slug: string, country?: string) {
+  // 0. Imagen por país (mismo slug en varios países)
+  const byCountry = country ? courseHeroMapByCountry[country]?.[slug] : undefined;
+  if (byCountry) {
+    return byCountry;
+  }
+
   // 1. Try course-specific image
   if (courseHeroMap[slug]) {
     return courseHeroMap[slug];

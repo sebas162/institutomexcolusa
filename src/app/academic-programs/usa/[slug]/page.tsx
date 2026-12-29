@@ -44,6 +44,7 @@ export async function generateStaticParams() {
     { slug: "intravenous-therapy-chelation" },
     { slug: "mini-lifting-usa" },
     { slug: "phlebotomy-course" },
+    { slug: "3d-gluteal-remodeling-course" },
   ];
 }
 
@@ -100,7 +101,7 @@ export default async function Page({
           name: "Instituto Mex-Col-USA",
           sameAs: "https://www.institutomexcolusa.com/",
         },
-        image: `${baseUrl}${resolveHeroImage(slug).src}`,
+        image: `${baseUrl}${resolveHeroImage(slug, "usa").src}`,
         // Idioma del curso si el curso lo declara (inLanguage).
         ...(courseDetails.inLanguage ? { inLanguage: courseDetails.inLanguage } : {}),
         ...(separateBreadcrumb ? {} : { breadcrumb: breadcrumbList }),
