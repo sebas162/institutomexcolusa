@@ -248,7 +248,7 @@ export default function ClientPage({ slug }: { slug: string }) {
                   data-autopause-video
                 >
                   <source
-                    src="/video-cursos/mex-col-master.mp4"
+                    src="/video-cursos/mex-col-master-mx.mp4"
                     type="video/mp4"
                   />
                   {language === "es"
