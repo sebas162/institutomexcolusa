@@ -53,7 +53,7 @@ export function OptimizedImage({
   const imageSrc = typeof src === "string" ? src : src.src;
 
   // Normalize the source path and generate webp path
-  const normalizedSrc = normalizeFilename(imageSrc);
+  const normalizedSrc = imageSrc.startsWith("/_next/") ? imageSrc : normalizeFilename(imageSrc);
   const webpSrc = normalizedSrc.replace(/\.(png|jpg|jpeg)$/i, ".webp");
 
   return (
