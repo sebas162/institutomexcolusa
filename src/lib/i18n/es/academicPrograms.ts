@@ -45,7 +45,7 @@ export const academicPrograms = {
         {
           title: "Curso Intensivo en Remodelación Glútea Tridimensional",
           description: "Remodelación glútea tridimensional con bioestimuladores de colágeno: valoración, anatomía, técnicas y seguridad.",
-          image: "@/assets/img-heros/img-hero-cursos/master-class-usa.webp",
+          image: "@/assets/img-heros/img-hero-cursos/gluteos-3d-usa.webp",
           slug: "3d-gluteal-remodeling-course",
         },
         {
@@ -493,7 +493,7 @@ export const academicPrograms = {
           title: "Curso Intensivo en Remodelación Glútea Tridimensional",
           subtitle: "Capacitación Avanzada en Medicina Estética",
           description: "Un día intensivo para valorar, planear y abordar la remodelación glútea tridimensional con bioestimuladores de colágeno, con enfoque en anatomía y seguridad clínica.",
-          heroImage: "@/assets/img-heros/img-hero-cursos/master-class-usa.webp",
+          heroImage: "@/assets/img-heros/img-hero-cursos/gluteos-3d-usa.webp",
           format: "Presencial",
           duration: "1 día Teórico - Práctico",
           schedule: "9:00 am – 6:00 pm aprox.",
@@ -754,7 +754,7 @@ export const academicPrograms = {
         {
           title: "Curso Intensivo en Remodelación Glútea Tridimensional",
           description: "Remodelación glútea tridimensional con bioestimuladores de colágeno: valoración, anatomía, técnicas y seguridad.",
-          image: "@/assets/img-heros/img-hero-cursos/master-class-mx.webp",
+          image: "@/assets/img-heros/img-hero-cursos/gluteos-3d-mx.webp",
           slug: "3d-gluteal-remodeling-course",
         },
         {
@@ -1099,7 +1099,7 @@ export const academicPrograms = {
           title: "Curso Intensivo en Remodelación Glútea Tridimensional",
           subtitle: "Capacitación Avanzada en Medicina Estética",
           description: "Un día intensivo para valorar, planear y abordar la remodelación glútea tridimensional con bioestimuladores de colágeno, con enfoque en anatomía y seguridad clínica.",
-          heroImage: "@/assets/img-heros/img-hero-cursos/master-class-mx.webp",
+          heroImage: "@/assets/img-heros/img-hero-cursos/gluteos-3d-mx.webp",
           format: "Presencial",
           duration: "1 día Teórico - Práctico",
           schedule: "9:00 am - 7:00 pm Aprox",

@@ -45,7 +45,7 @@ export const academicPrograms = {
         {
           title: "Intensive Course in Three-Dimensional Gluteal Remodeling",
           description: "Three-dimensional gluteal remodeling with collagen biostimulators: assessment, anatomy, techniques and safety.",
-          image: "@/assets/img-heros/img-hero-cursos/master-class-usa.webp",
+          image: "@/assets/img-heros/img-hero-cursos/gluteos-3d-usa.webp",
           slug: "3d-gluteal-remodeling-course",
         },
         {
@@ -493,7 +493,7 @@ export const academicPrograms = {
           title: "Intensive Course in Three-Dimensional Gluteal Remodeling",
           subtitle: "Advanced Aesthetic Medicine Training",
           description: "An intensive day to assess, plan and approach three-dimensional gluteal remodeling with collagen biostimulators, with a focus on anatomy and clinical safety.",
-          heroImage: "@/assets/img-heros/img-hero-cursos/master-class-usa.webp",
+          heroImage: "@/assets/img-heros/img-hero-cursos/gluteos-3d-usa.webp",
           format: "In-person",
           duration: "1 day, theoretical-practical",
           schedule: "9:00 am – 6:00 pm approx.",
@@ -754,7 +754,7 @@ export const academicPrograms = {
         {
           title: "Intensive Course in Three-Dimensional Gluteal Remodeling",
           description: "Three-dimensional gluteal remodeling with collagen biostimulators: assessment, anatomy, techniques and safety.",
-          image: "@/assets/img-heros/img-hero-cursos/master-class-mx.webp",
+          image: "@/assets/img-heros/img-hero-cursos/gluteos-3d-mx.webp",
           slug: "3d-gluteal-remodeling-course",
         },
         {
@@ -1102,7 +1102,7 @@ export const academicPrograms = {
           title: "Intensive Course in Three-Dimensional Gluteal Remodeling",
           subtitle: "Advanced Aesthetic Medicine Training",
           description: "An intensive day to assess, plan and approach three-dimensional gluteal remodeling with collagen biostimulators, with a focus on anatomy and clinical safety.",
-          heroImage: "@/assets/img-heros/img-hero-cursos/master-class-MX.png",
+          heroImage: "@/assets/img-heros/img-hero-cursos/gluteos-3d-mx.webp",
           format: "In-person",
           duration: "1 day, theoretical-practical",
           schedule: "9:00 am - 7:00 pm Approx",

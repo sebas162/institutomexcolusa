@@ -21,6 +21,8 @@ import MiniLiftingUSA from "@/assets/img-heros/img-hero-cursos/mini-lifting-usa.
 import MiniLiftingMX from "@/assets/img-heros/img-hero-cursos/mini-lifting-mx.webp";
 import MiniLiftingCol from "@/assets/img-heros/img-hero-cursos/mini-lifting-col.webp";
 import FlebotomiaUSA from "@/assets/img-heros/img-hero-cursos/flebotomia-usa.webp";
+import Gluteos3DMX from "@/assets/img-heros/img-hero-cursos/gluteos-3d-mx.webp";
+import Gluteos3DUSA from "@/assets/img-heros/img-hero-cursos/gluteos-3d-usa.webp";
 
 // Mapeo de rutas de imágenes a imports
 const imageMap: Record<string, any> = {
@@ -34,6 +36,8 @@ const imageMap: Record<string, any> = {
   "@/assets/img-heros/img-hero-cursos/mini-lifting-mx.webp": MiniLiftingMX,
   "@/assets/img-heros/img-hero-cursos/mini-lifting-col.webp": MiniLiftingCol,
   "@/assets/img-heros/img-hero-cursos/flebotomia-usa.webp": FlebotomiaUSA,
+  "@/assets/img-heros/img-hero-cursos/gluteos-3d-mx.webp": Gluteos3DMX,
+  "@/assets/img-heros/img-hero-cursos/gluteos-3d-usa.webp": Gluteos3DUSA,
 };
 
 type Country = "usa" | "mexico" | "colombia";
