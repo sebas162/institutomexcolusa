@@ -13,11 +13,11 @@ export const academicPrograms = {
       courses: [
         {
           title:
-            'Master class 4 técnicas armonización, modelación y perfilación facial "toxina botulínica / ácido hialurónico / bioestimuladores / hilos pdo"',
+            'Master class 3 técnicas armonización, modelación y perfilación facial "toxina botulínica / ácido hialurónico / bioestimuladores"',
           description:
             "Aprende técnicas avanzadas para armonización facial con resultados profesionales.",
           image: "@/assets/img-heros/img-hero-cursos/master-class-usa.webp",
-          slug: "master-class-4-techniques",
+          slug: "master-class-facial-harmonization",
         },
         {
           title:
@@ -44,27 +44,94 @@ export const academicPrograms = {
         },
       ],
       courseDetails: {
-        "master-class-4-techniques": {
+        "master-class-facial-harmonization": {
           title:
-            'Master class 4 técnicas armonización, modelación y perfilación facial "toxina botulínica / ácido hialurónico / bioestimuladores / hilos pdo"',
+            'Master class 3 técnicas armonización, modelación y perfilación facial "toxina botulínica / ácido hialurónico / bioestimuladores"',
           subtitle: "Capacitación Avanzada en Armonización Facial",
           description:
-            "Capacitación práctica integral en las cuatro técnicas esenciales de la medicina estética moderna.",
+            "Capacitación integral de 2 días en técnicas de armonización facial con los más altos estándares de seguridad, ética y conocimiento científico.",
           heroImage: "@/assets/img-heros/img-hero-cursos/master-class-usa.webp",
           format: "Presencial",
           duration: "2 días Teórico y Práctico Demostrativo",
           schedule: "9:00 am – 6:00 pm aprox.",
-          location: "Los Angeles, CA",
+          location: "Houston, Texas, USA",
           price: "Contactar para precios",
           capacity: "Limitado a 12 participantes",
           certification: "Sí",
+          seoTitle: "Master Class de Armonización Facial en Houston | Mex-Col-USA",
+          seoDescription:
+            "Master class presencial en Houston: toxina botulínica, ácido hialurónico y bioestimuladores con demostración en vivo. Diploma de la Alianza Americana.",
+          seoLine:
+            "2 días presenciales en Houston · Demostración en vivo · Material digital de apoyo · Diploma de la Alianza Americana de Medicina Estética de Estados Unidos, respaldada por una universidad americana",
+          techniques: [
+            {
+              id: "toxina-botulinica",
+              icon: "vial",
+              name: "Toxina botulínica",
+              heading: "**Toxina Botulínica**",
+            },
+            {
+              id: "acido-hialuronico",
+              icon: "syringe",
+              name: "Ácido hialurónico",
+              heading: "**Ácido Hialurónico**",
+            },
+            {
+              id: "bioestimuladores",
+              icon: "test-tube",
+              name: "Bioestimuladores de colágeno",
+              heading: "**Bioestimuladores de Colágeno**",
+            },
+          ],
+          venue: {
+            name: "Instituto Mex-Col-USA, sede Houston",
+            city: "Houston, Texas, USA",
+            address: "1250 West Sam Houston Parkway South, Suite 240, Houston, TX 77042",
+            postalAddress: {
+              streetAddress: "1250 West Sam Houston Parkway South, Suite 240",
+              addressLocality: "Houston",
+              addressRegion: "TX",
+              postalCode: "77042",
+              addressCountry: "US",
+            },
+          },
+          faq: [
+            {
+              question: "¿El curso incluye práctica con pacientes reales?",
+              answer: "No. En Estados Unidos la práctica es demostrativa: el director médico realiza cada técnica en vivo y los participantes observan, por regulación y licencias.",
+            },
+            {
+              question: "¿Quién puede tomar el curso?",
+              answer: "Está dirigido a médicos. También podrán asistir profesionales que cuenten con un responsable médico.",
+            },
+            {
+              question: "¿Qué incluye el curso?",
+              answer: "Material digital de apoyo, videos de aplicación de toxina botulínica y de ácido hialurónico, y registro fotográfico del curso.",
+            },
+            {
+              question: "¿Qué certificado recibo?",
+              answer: "Constancia de Asistencia y Participación del instituto y diploma de la Alianza Americana de Medicina Estética de Estados Unidos, respaldada por una universidad americana, al aprobar con mínimo 80% el examen.",
+            },
+            {
+              question: "¿Cuánto dura y dónde se imparte?",
+              answer: "2 días presenciales en Houston, Texas, de 9:00 a 18:00 aprox.",
+            },
+            {
+              question: "¿Cuándo es la próxima fecha?",
+              answer: "Abrimos grupos con cupo limitado. Escríbenos por WhatsApp para conocer la próxima fecha.",
+            },
+          ],
           targetAudience: {
             title: "Curso Dirigido:",
-            highlighted:
-              "Médicos, odontólogos, enfermeras, medical assistants, flebotomistas, cosmetólogas y/o esteticistas",
+            highlighted: "Médicos",
             description:
-              "**Formamos a los profesionales que cuidan la belleza y la salud del mundo**\n\nMédicos, odontólogos, enfermeras, medical assistants, flebotomistas, cosmetólogas y/o esteticistas con médico responsable son bienvenidos a capacitarse con nosotros.\nTambién abrimos nuestras puertas a oyentes asociados médicos, inyectores internacionales y propietarios de spas médicos que buscan adquirir el conocimiento necesario para supervisar y guiar a su equipo con responsabilidad.\n\nA nivel mundial, se han presentado numerosas complicaciones en tratamientos de medicina estética, muchas de ellas ocasionadas por personal no idóneo o sin la capacitación adecuada.\n\nEn el **INSTITUTO MEX-COL-USA** asumimos el compromiso de cambiar esta realidad.\nFormamos profesionales preparados, con sólidos valores éticos y científicos, para que cada procedimiento estético se realice bajo los más altos estándares de seguridad, conocimiento y responsabilidad.\n\nNuestro objetivo es claro: que cada especialista formado con nosotros se convierta en un guardián de la salud, la seguridad y el bienestar de sus pacientes.",
+              "**Formamos a los profesionales que cuidan la belleza y la salud del mundo.** También podrán asistir profesionales que cuenten con un responsable médico.\n\nMédicos internacionales, odontólogos, enfermeras, medical assistants, flebotomistas, cosmetólogas y/o esteticistas con médico responsable son bienvenidos a capacitarse con nosotros. También abrimos nuestras puertas a oyentes asociados médicos, inyectores internacionales y propietarios de spas médicos que buscan adquirir el conocimiento necesario para supervisar y guiar a su equipo con responsabilidad.\n\nA nivel mundial, se han presentado numerosas complicaciones en tratamientos de medicina estética, muchas de ellas ocasionadas por personal no idóneo o sin la capacitación adecuada.\n\nEn el **INSTITUTO MEX-COL-USA** asumimos el compromiso de cambiar esta realidad. Formamos profesionales preparados, con sólidos valores éticos y científicos, para que cada procedimiento estético se realice bajo los más altos estándares de seguridad, conocimiento y responsabilidad.\n\nNuestro objetivo es claro: que cada especialista formado con nosotros se convierta en un guardián de la salud, la seguridad y el bienestar de sus pacientes.",
           },
+          // Aviso regulatorio en recuadro, debajo de Curso dirigido.
+          regulatoryNotice: [
+              "Estos procedimientos únicamente pueden ser realizados por médicos, por lo cual es responsabilidad del profesional informarse, antes y después de tomar el curso, ante las autoridades correspondientes sobre las regulaciones aplicables a su profesión y al ejercicio de su práctica en consultorio o establecimiento. Dichas entidades determinarán los requisitos necesarios, como contar con licenciatura concluida o responsable médico, según corresponda.",
+              "Para la participación en el curso, estos requisitos no serán solicitados por la institución, siendo su cumplimiento responsabilidad exclusiva del profesional participante.",
+          ],
           curriculum: [
             {
               title: "Día 1 – Explicación teórica",
@@ -82,13 +149,6 @@ export const academicPrograms = {
                 "Entrecejo",
                 "Contorno de ojos",
                 "Bunny lines\n",
-                "**Hilos PDO Liso o Mono**",
-                "Aplica protocolos de rejuvenecimiento con **efecto lifting inmediato** en:",
-                "Contorno mandibular",
-                "Papada",
-                "Abdomen",
-                "Glúteos",
-                "Otras zonas corporales\n",
                 "**Bioestimuladores de Colágeno**",
                 "Conoce los principales bioestimuladores disponibles en el mercado y su aplicación en:",
                 "Brazos",
@@ -102,7 +162,7 @@ export const academicPrograms = {
             {
               title: "Día 2 – Práctica demostrativa",
               topics: [
-                "Práctica demostrativa. **(Debido a regulaciones y licencias de los alumnos, no será posible realizar prácticas directas con pacientes. La actividad se llevará a cabo únicamente de manera demostrativa por parte del instructor).**",
+                "Práctica demostrativa. **(Debido a regulaciones y licencias de los alumnos, no será posible realizar prácticas directas con pacientes. La actividad se llevará a cabo únicamente de manera demostrativa por parte del director médico).**",
                 "Entrega de constancias de participación emitidas por el **Instituto Mex-Col-USA**.",
                 "Registro fotográfico como evidencia del curso.",
                 "Examen final (se requiere una calificación mínima del **80%** para aprobar).",
@@ -118,13 +178,12 @@ export const academicPrograms = {
             "Guías de evaluación de pacientes",
             "Otros recursos complementarios",
             "\n**Contenido Audiovisual Exclusivo:**",
-            "Videos de aplicación de **toxina botulínica (Botox®)**: marcación, técnicas para pacientes masculinos y femeninos, y dosificación",
+            "Videos de aplicación de **toxina botulínica**: marcación, técnicas para pacientes masculinos y femeninos, y dosificación",
             "Videos de aplicación de **ácido hialurónico**: labios, área bajo los ojos y otras áreas faciales",
-            "Videos de aplicación de **hilos PDO**",
             "✨ *Todo el material será enviado a los estudiantes al finalizar el curso*",
           ],
           accreditations: [
-            "**Avales y Respaldo Institucional :**\n\nLos cursos y actualizaciones que proporcionamos, siendo educación continua, están registrados en la Secretaría del Trabajo y Previsión Social (México).\nAl completar la capacitación práctica, los participantes serán evaluados en conocimientos, habilidades y destreza. Se requiere un puntaje mínimo para recibir el certificado, el cual será emitido después de que **INSTITUTO MEX-COL-USA** evalúe y confirme que cada participante aprobó con al menos **80%**.\n\n**Constancia de Asistencia y Participación:** Emitida por **INSTITUTO MEX-COL-USA**, certificando la participación activa y el cumplimiento de los módulos teórico-prácticos del curso, brindando respaldo académico y formativo.\n\n**Diploma:** INSTITUTO MEX-COL-USA, en convenio con la Alianza Americana de Medicina Estética, en su calidad de entidad registrada como educación continua, con el fin de respaldar y formalizar tu proceso de capacitación, será acreedor a una constancia por la Alianza Americana de Medicina Estética de Estados Unidos, misma que está respaldada por una universidad americana, institución que aportará mayor valor, prestigio y credibilidad a tu trayectoria profesional.",
+            "**Avales y Respaldos Institucionales:**\n\nAl finalizar la práctica de su capacitación, le será aplicada una evaluación de conocimiento, habilidades y destreza, la cual está sujeta al puntaje mínimo para obtener su certificado. Dicho certificado se expide una vez que **INSTITUTO MEX-COL-USA** haya evaluado y reportado que la evaluación fue aprobada por cada asistente, con un porcentaje mínimo del **80%**\n\n• **Constancia de Asistencia y Participación:**\nEmitida por **INSTITUTO MEX-COL-USA**,  certifica la participación activa y el cumplimiento de los módulos teórico-demostrativos del curso, brindando respaldo académico y formativo.\n\n• **Diploma:**\nINSTITUTO MEX-COL-USA, en convenio con la Alianza Americana de Medicina Estética, en su calidad de entidad registrada como educación continua, con el fin de respaldar y formalizar tu proceso de capacitación, será acreedor a una constancia por la Alianza Americana de Medicina Estética de Estados Unidos, misma que está respaldada por una universidad americana, institución que aportará mayor valor, prestigio y credibilidad a tu trayectoria profesional.",
           ],
           productQuality: {
             title: "Productos de Calidad y Seguridad Garantizada",
@@ -146,12 +205,73 @@ export const academicPrograms = {
             "Capacitación integral en técnicas de terapia intravenosa y quelación.",
           heroImage: "@/assets/img-heros/img-hero-cursos/suero-usa.webp",
           format: "Online",
-          duration: "2 días",
+          duration: "2 días teórico-práctico",
           schedule: "9:00 am - 6:00 pm Aprox",
-          location: "Los Angeles, CA",
+          location: "Online",
           price: "Contactar para precios",
           capacity: "Limitado a 10 participantes",
           certification: "Sí",
+          seoTitle: "Sueroterapia Online para Médicos en USA | Mex-Col-USA",
+          seoDescription:
+            "Curso online en vivo de sueroterapia, quelación y medicina regenerativa para médicos en Estados Unidos: células madre, exosomas y placenta. 2 días.",
+          seoLine:
+            "Curso online en vivo de 2 días · Para profesionales médicos en Estados Unidos · Diploma de la Alianza Americana de Medicina Estética de Estados Unidos, respaldada por una universidad americana",
+          // Curso online: JSON-LD con courseMode "Online" y sin location.
+          courseMode: "Online",
+          // Cada técnica apunta a un día del temario por su título exacto.
+          techniques: [
+            {
+              id: "sueroterapia",
+              icon: "droplets",
+              name: "Sueroterapia",
+              heading: "**Día 1 – Sueroterapia Explicación Teórica:**",
+            },
+            {
+              id: "medicina-regenerativa",
+              icon: "dna",
+              name: "Medicina regenerativa",
+              heading: "**Día 2 – Medicina Regenerativa Explicación Teórica:**",
+            },
+          ],
+          venueNote: "Este curso es 100% online. Estas son las oficinas del instituto en Houston.",
+          venue: {
+            name: "Instituto Mex-Col-USA, sede Houston",
+            city: "Houston, Texas, USA",
+            address: "1250 West Sam Houston Parkway South, Suite 240, Houston, TX 77042",
+            postalAddress: {
+              streetAddress: "1250 West Sam Houston Parkway South, Suite 240",
+              addressLocality: "Houston",
+              addressRegion: "TX",
+              postalCode: "77042",
+              addressCountry: "US",
+            },
+          },
+          faq: [
+            {
+              question: "¿El curso es online?",
+              answer: "Sí. Es un curso online en vivo de 2 días, de 9:00 am a 6:00 pm aprox.",
+            },
+            {
+              question: "¿Quién puede tomar el curso?",
+              answer: "Está dirigido a profesionales médicos.",
+            },
+            {
+              question: "¿Qué temas se ven?",
+              answer: "El día 1 es de sueroterapia: neuroestimulación, oxigenación celular, sistema inmunológico, metabolismo y eliminación de metales pesados. El día 2 es de medicina regenerativa: células madre mesenquimales, exosomas, implantes de placenta y quelación básica.",
+            },
+            {
+              question: "¿Qué incluye el curso?",
+              answer: "Material de referencia y de estudio.",
+            },
+            {
+              question: "¿Qué certificado recibo?",
+              answer: "Constancia de Asistencia y Participación del instituto y diploma de la Alianza Americana de Medicina Estética de Estados Unidos, respaldada por una universidad americana, al aprobar la evaluación con mínimo 80%.",
+            },
+            {
+              question: "¿Cuándo es la próxima fecha?",
+              answer: "Abrimos grupos con cupo limitado. Escríbenos por WhatsApp para conocer la próxima fecha.",
+            },
+          ],
           targetAudience: {
             title: "Curso Dirigido:",
             highlighted: "Profesionales Médicos",
@@ -177,7 +297,7 @@ export const academicPrograms = {
             "Práctica demostrativa en video",
           ],
           accreditations: [
-            "**Avales y Respaldo Institucional :**\n\nLos cursos y actualizaciones que impartimos al ser educación continua están registrados en la secretaría del trabajo y previsión social (en México). Al finalizar la práctica de su capacitación le será aplicada una evaluación de conocimiento, habilidades y destreza, la cual está sujeta al puntaje mínimo para obtener su certificado el cual se expide después de que **INSTITUTO MEX-COL-USA** haya evaluado y reportado que la evaluación fue aprobada por cada asistente. Misma que deberá ser aprobada con el porcentaje mínimo del **80%** \n\n**Constancia de Asistencia y Participación:** Emitida por **INSTITUTO MEX-COL-USA**, certifica la participación activa y el cumplimiento de los módulos teóricos y prácticos, brindando respaldo académico y formativo.\n\n**Diploma:** INSTITUTO MEX-COL-USA, en convenio con la Alianza Americana de Medicina Estética, en su calidad de entidad registrada como educación continua, con el fin de respaldar y formalizar tu proceso de capacitación, será acreedor a una constancia por la Alianza Americana de Medicina Estética de Estados Unidos, misma que está respaldada por una universidad americana, institución que aportará mayor valor, prestigio y credibilidad a tu trayectoria profesional.",
+            "**Avales y Respaldo Institucional :**\n\nAl finalizar la práctica de su capacitación le será aplicada una evaluación de conocimiento, habilidades y destreza, la cual está sujeta al puntaje mínimo para obtener su certificado el cual se expide después de que **INSTITUTO MEX-COL-USA** haya evaluado y reportado que la evaluación fue aprobada por cada asistente. Misma que deberá ser aprobada con el porcentaje mínimo del **80%** \n\n**Constancia de Asistencia y Participación:** Emitida por **INSTITUTO MEX-COL-USA**, certifica la participación activa y el cumplimiento de los módulos teóricos y prácticos, brindando respaldo académico y formativo.\n\n**Diploma:** INSTITUTO MEX-COL-USA, en convenio con la Alianza Americana de Medicina Estética, en su calidad de entidad registrada como educación continua, con el fin de respaldar y formalizar tu proceso de capacitación, será acreedor a una constancia por la Alianza Americana de Medicina Estética de Estados Unidos, misma que está respaldada por una universidad americana, institución que aportará mayor valor, prestigio y credibilidad a tu trayectoria profesional.",
           ],
           productQuality: {
             title: "Productos de Calidad y Seguridad Garantizada",
@@ -199,6 +319,41 @@ export const academicPrograms = {
           price: "Contactar para precios",
           capacity: "Inscripción limitada",
           certification: "Sí",
+          seoTitle: "Curso Online Mini Lifting 3 Puntos en USA | Mex-Col-USA",
+          seoDescription:
+            "Curso online en vivo de 2 días para médicos en Estados Unidos: técnica de rejuvenecimiento facial mínimamente invasiva Mini Lifting 3 Puntos.",
+          seoLine:
+            "Curso online en vivo de 2 días · Demostración de la técnica en video · Para cirujanos plásticos y médicos con especialidad · Diploma de la Alianza Americana de Medicina Estética de Estados Unidos, respaldada por una universidad americana",
+          // Curso online: JSON-LD con courseMode "Online" y sin location.
+          courseMode: "Online",
+          // Temario de un solo bloque: sus párrafos sin repetir el título.
+          structureSingleBlock: true,
+          faq: [
+            {
+              question: "¿El curso es online?",
+              answer: "Sí. Es un curso online en vivo de 2 días, de 9:00 am a 7:00 pm aprox. La demostración de la técnica se hace en video.",
+            },
+            {
+              question: "¿Quién puede tomar el curso?",
+              answer: "Está dirigido a cirujanos plásticos. También es apto para médicos con especialidad que cuenten con un cirujano plástico en su clínica.",
+            },
+            {
+              question: "¿Qué temas se ven?",
+              answer: "Historia de las técnicas de rejuvenecimiento facial, anatomía facial, técnicas actuales de ritidoplastia y sus desventajas, valoración y elección del paciente, técnica quirúrgica aplicada y casos clínicos.",
+            },
+            {
+              question: "¿Qué incluye el curso?",
+              answer: "Material de referencia y de estudio, y video de práctica.",
+            },
+            {
+              question: "¿Qué certificado recibo?",
+              answer: "Constancia de Asistencia y Participación del instituto y diploma de la Alianza Americana de Medicina Estética de Estados Unidos, respaldada por una universidad americana, al aprobar la evaluación con mínimo 80%.",
+            },
+            {
+              question: "¿Cuándo es la próxima fecha?",
+              answer: "Abrimos grupos con cupo limitado. Escríbenos por WhatsApp para conocer la próxima fecha.",
+            },
+          ],
           targetAudience: {
             title: "Curso Dirigido:",
             highlighted: "Médico cirujano plástico",
@@ -220,10 +375,9 @@ export const academicPrograms = {
           includes: [
             "Material de referencia y de estudio",
             "Video de práctica",
-            "Insumos y materiales de prácticas",
           ],
           accreditations: [
-            "Al finalizar la práctica de su capacitación le será aplicada una evaluación de conocimiento, habilidades y destreza, la cual está sujeta al puntaje mínimo para obtener su certificado, el cual se expide después de que **INSTITUTO MEX-COL-USA** haya evaluado y reportado que la evaluación fue aprobada por cada asistente. Misma que deberá ser aprobada con el porcentaje mínimo del **80%**.\n\n**Constancia de Asistencia y Participación:** Emitida por **INSTITUTO MEX-COL-USA**, certifica la participación activa y el cumplimiento de los módulos teórico-prácticos del curso, brindando respaldo académico y formativo.\n\n**Diploma:** INSTITUTO MEX-COL-USA, en convenio con la Alianza Americana de Medicina Estética, en su calidad de entidad registrada como educación continua, con el fin de respaldar y formalizar tu proceso de capacitación, será acreedor a una constancia por la Alianza Americana de Medicina Estética de Estados Unidos, misma que está respaldada por una universidad americana, institución que aportará mayor valor, prestigio y credibilidad a tu trayectoria profesional.",
+            "Al finalizar la práctica demostrativa online de su capacitación le será aplicada una evaluación de conocimiento, habilidades y destreza, la cual está sujeta al puntaje mínimo para obtener su certificado, el cual se expide después de que **INSTITUTO MEX-COL-USA** haya evaluado y reportado que la evaluación fue aprobada por cada asistente. Misma que deberá ser aprobada con el porcentaje mínimo del **80%**.\n\n**Constancia de Asistencia y Participación:** Emitida por **INSTITUTO MEX-COL-USA**, certifica la participación activa y el cumplimiento de los módulos teórico-prácticos del curso, brindando respaldo académico y formativo.\n\n**Diploma:** INSTITUTO MEX-COL-USA, en convenio con la Alianza Americana de Medicina Estética, en su calidad de entidad registrada como educación continua, con el fin de respaldar y formalizar tu proceso de capacitación, será acreedor a una constancia por la Alianza Americana de Medicina Estética de Estados Unidos, misma que está respaldada por una universidad americana, institución que aportará mayor valor, prestigio y credibilidad a tu trayectoria profesional.",
           ],
         },
         "phlebotomy-course": {
@@ -235,11 +389,66 @@ export const academicPrograms = {
           format: "Presencial",
           duration: "2 días Teórico y Práctico",
           schedule: "9:00 am – 5:00 pm aprox.",
-          location: "Los Angeles, CA",
+          location: "Houston, Texas, USA",
           price: "Contactar para precios",
           capacity: "Inscripción limitada",
           certification: "Sí",
           idCard: "Sí",
+          seoTitle: "Curso de Flebotomía en Español en Houston | Mex-Col-USA",
+          seoDescription:
+            "Curso de flebotomía en español en Houston para profesionales de la salud: 2 días teórico-prácticos, certificado de técnico e ID Card nacional por 2 años.",
+          seoLine:
+            "2 días presenciales en Houston · Curso en español · Teórico y práctico · Certificado de técnico en flebotomía · ID Card válida por 2 años a nivel nacional",
+          // Idioma en que se imparte (JSON-LD inLanguage).
+          inLanguage: "es",
+          // Temario de un solo bloque: sus párrafos sin repetir el título.
+          structureSingleBlock: true,
+          venue: {
+            name: "Instituto Mex-Col-USA, sede Houston",
+            city: "Houston, Texas, USA",
+            address: "1250 West Sam Houston Parkway South, Suite 240, Houston, TX 77042",
+            postalAddress: {
+              streetAddress: "1250 West Sam Houston Parkway South, Suite 240",
+              addressLocality: "Houston",
+              addressRegion: "TX",
+              postalCode: "77042",
+              addressCountry: "US",
+            },
+          },
+          faq: [
+            {
+              question: "¿Para quién es el curso?",
+              answer: "Para profesionales y estudiantes del área de la salud: enfermeros, médicos, técnicos de laboratorio, asistentes médicos, paramédicos y estudiantes de ciencias de la salud. No se requiere experiencia previa en flebotomía.",
+            },
+            {
+              question: "¿En qué idioma se imparte?",
+              answer: "En español.",
+            },
+            {
+              question: "¿Qué certificación recibo?",
+              answer: "Una triple certificación: Certificado de Técnico en Flebotomía, ID Card válida por 2 años a nivel nacional y Constancia de Asistencia y Participación del Instituto Mex-Col-USA.",
+            },
+            {
+              question: "¿Qué incluye el curso?",
+              answer: "Copia de la presentación en físico, certificado de técnico en flebotomía, ID Card válida por 2 años a nivel nacional y práctica personalizada.",
+            },
+            {
+              question: "¿Cuánto dura y dónde se imparte?",
+              answer: "2 días presenciales, teórico y prácticos, de 9:00 am a 5:00 pm aprox., en Houston, Texas.",
+            },
+            {
+              question: "¿Cómo es la práctica?",
+              answer: "La práctica se realiza primero en modelos sintéticos y después entre los mismos estudiantes, bajo supervisión.",
+            },
+            {
+              question: "¿Hay examen?",
+              answer: "Sí. Al final del curso se presenta un examen evaluativo, que se exige para obtener el certificado.",
+            },
+            {
+              question: "¿Cuándo es la próxima fecha?",
+              answer: "Abrimos grupos con cupo limitado. Escríbenos por WhatsApp para conocer la próxima fecha.",
+            },
+          ],
           targetAudience: {
             title: "Curso Dirigido:",
             highlighted: "Profesionales del área de la salud",
@@ -265,7 +474,7 @@ export const academicPrograms = {
             "Práctica personalizada",
           ],
           accreditations: [
-            "**Avales y Respaldos Institucionales:**\n\nAl finalizar satisfactoriamente el **Curso de Flebotomía**, el participante recibe una **triple certificación**, que respalda su formación y le permite ejercer con reconocimiento a nivel nacional dentro de los Estados Unidos\n\n•   **Certificado de Técnico en Flebotomía:** \nAcredita las competencias teóricas y prácticas adquiridas durante el programa, certificando que el participante está capacitado para realizar procedimientos de extracción sanguínea de manera profesional y segura.\n\n•   **ID Card válida por 2 años a nivel nacional:** \nIdentificación oficial que avala al egresado como técnico certificado en flebotomía, reconocida en todo el territorio estadounidense y requerida por diversas instituciones médicas, clínicas y laboratorios.\n\n•   **Constancia de Asistencia y Participación:** \nEmitida por **INSTITUTO MEX-COL-USA**, certifica la participación activa y el cumplimiento de los módulos teóricos y\n    prácticos del curso, brindando respaldo académico y formativo.\n\nEsta combinación de documentos garantiza al egresado una **formación sólida, avalada y reconocida**, abriendo la posibilidad de **laborar en hospitales, clínicas, laboratorios y centros de salud en todo Estados Unidos**, con la confianza y respaldo de una institución comprometida con la excelencia profesional.",
+            "**Avales y Respaldos Institucionales:**\n\nAl finalizar satisfactoriamente el **Curso de Flebotomía**, el participante recibe una **triple certificación**, que respalda su formación y le permite ejercer con reconocimiento a nivel nacional dentro de los Estados Unidos\n\n•   **Certificado de Técnico en Flebotomía:** \nAcredita las competencias teóricas y prácticas adquiridas durante el programa, certificando que el participante está capacitado para realizar procedimientos de extracción sanguínea de manera profesional y segura.\n\n•   **ID Card válida por 2 años a nivel nacional:** \nIdentificación oficial que avala al egresado como técnico certificado en flebotomía, reconocida en todo el territorio estadounidense y requerida por diversas instituciones médicas, clínicas y laboratorios.\n\n•   **Constancia de Asistencia y Participación:** \nEmitida por **INSTITUTO MEX-COL-USA**, certifica la participación activa y el cumplimiento de los módulos teóricos y prácticos del curso, brindando respaldo académico y formativo.\n\nEsta combinación de documentos garantiza al egresado una **formación sólida, avalada y reconocida**, abriendo la posibilidad de **laborar en hospitales, clínicas, laboratorios y centros de salud en todo Estados Unidos**, con la confianza y respaldo de una institución comprometida con la excelencia profesional.",
           ],
         },
       },
@@ -274,7 +483,7 @@ export const academicPrograms = {
       courses: [
         {
           title:
-            'Curso de modelación, perfilación y armonización facial con "toxina botulínica / ácido hialurónico / bioestimuladores / hilos PDO"',
+            'Curso de modelación, perfilación y armonización facial con "toxina botulínica / ácido hialurónico / bioestimuladores"',
           description:
             "Aprende técnicas avanzadas para armonización facial con resultados naturales y precisos.",
           image: "@/assets/img-heros/img-hero-cursos/master-class-mx.webp",
@@ -300,23 +509,92 @@ export const academicPrograms = {
       courseDetails: {
         "facial-harmonization-course": {
           title:
-            "Curso de modelación, perfilación y armonización facial con “toxina botulínica / ácido hialurónico / bioestimuladores / hilos PDO”",
+            "Curso de modelación, perfilación y armonización facial con “toxina botulínica / ácido hialurónico / bioestimuladores”",
           subtitle: "Capacitación Avanzada en Medicina Estética",
           description:
             "Capacitación integral en técnicas de armonización facial con los más altos estándares de seguridad, ética y conocimiento científico.",
           heroImage: "@/assets/img-heros/img-hero-cursos/master-class-mx.webp",
           format: "Presencial",
-          duration: "2 días teóricos y 2 días prácticos",
+          duration: "3 días Teórico - Práctico",
           schedule: "9:00 am - 7:00 pm Aprox",
           location: "Ciudad de México, México",
           price: "Contactar para precios",
           capacity: "Inscripción limitada",
           certification: "Sí",
+          seoTitle: "Curso de Armonización Facial en CDMX | Instituto Mex-Col-USA",
+          seoDescription:
+            "Aprende toxina botulínica, ácido hialurónico y bioestimuladores con práctica en pacientes reales en CDMX. Curso presencial para médicos.",
+          seoLine:
+            "3 días presenciales en la Ciudad de México · Práctica con pacientes reales · Productos incluidos · Constancia con valor curricular STPS · Constancia por la Alianza Americana de Medicina Estética de Estados Unidos, respaldada por una universidad americana",
+          techniques: [
+            {
+              id: "toxina-botulinica",
+              icon: "vial",
+              name: "Toxina botulínica",
+              lead: "Aprende a relajar los músculos faciales para prevenir y tratar líneas de expresión en:",
+              zones: ["Frente", "Entrecejo", "Contorno de ojos", "Bunny lines"],
+            },
+            {
+              id: "acido-hialuronico",
+              icon: "syringe",
+              name: "Ácido hialurónico",
+              lead: "Domina técnicas de modelado en:",
+              zones: ["Rinomodelación", "Pómulos", "Surcos nasogenianos", "Labios"],
+            },
+            {
+              id: "bioestimuladores",
+              icon: "test-tube",
+              name: "Bioestimuladores de colágeno",
+              lead: "Conoce los principales bioestimuladores disponibles en el mercado y su aplicación en:",
+              zones: ["Brazos", "Abdomen", "Piernas", "Glúteos", "Cuello", "Rostro y más"],
+            },
+          ],
+          structureIntro:
+            "Adquiere conocimientos completos sobre **protocolos, indicaciones, contraindicaciones y manejo de eventos adversos** en cada una de las técnicas más innovadoras en medicina estética:",
+          structureNote:
+            "Las aplicaciones prácticas se determinarán de acuerdo con el **perfil profesional, formación y ámbito de competencia** de cada participante.",
+          venue: {
+            name: "Instituto Mex-Col-USA, sede Ciudad de México",
+            city: "Ciudad de México, México",
+            address: "Av. Insurgentes Sur 546-piso 7, Roma Sur, Cuauhtémoc, 06760, CDMX",
+            postalAddress: {
+              streetAddress: "Av. Insurgentes Sur 546-piso 7, Roma Sur, Cuauhtémoc",
+              addressLocality: "Ciudad de México",
+              postalCode: "06760",
+              addressCountry: "MX",
+            },
+          },
+          faq: [
+            {
+              question: "¿El curso incluye práctica de toxina botulínica con pacientes reales?",
+              answer: "Sí. La toxina botulínica, el ácido hialurónico y los bioestimuladores se practican en pacientes reales durante el curso.",
+            },
+            {
+              question: "¿Quién puede tomar el curso?",
+              answer: "Está dirigido a médicos. Las aplicaciones prácticas se asignan según el perfil profesional y el ámbito de competencia de cada participante.",
+            },
+            {
+              question: "¿Los productos están incluidos?",
+              answer: "Sí. Cada participante tiene incluido el producto para trabajar con su modelo.",
+            },
+            {
+              question: "¿Qué certificado recibo?",
+              answer: "Constancia de Asistencia y Participación del instituto, Constancia con Valor Curricular registrada ante la STPS (válida para nacionales mexicanos) y diploma de la Alianza Americana de Medicina Estética de Estados Unidos, misma que está respaldada por una universidad americana, al aprobar con mínimo 80% el examen.",
+            },
+            {
+              question: "¿Cuánto dura y dónde se imparte?",
+              answer: "3 días presenciales en la Ciudad de México, de 9:00 a 19:00 aprox.",
+            },
+            {
+              question: "¿Cuándo es la próxima fecha?",
+              answer: "Abrimos grupos con cupo limitado. Escríbenos por WhatsApp para conocer la próxima fecha.",
+            },
+          ],
           targetAudience: {
             title: "Curso Dirigido:",
             highlighted: "Médicos especialistas",
             description:
-              "A nivel mundial, se han presentado numerosas complicaciones en tratamientos de medicina estética, muchas de ellas ocasionadas por ser realizados por **personal no idóneo ni debidamente capacitado**.\n\nEn el **INSTITUTO MEX-COL-USA**, asumimos con responsabilidad el reto de contribuir a que estas negligencias no ocurran en ninguna parte del mundo.\n\nPor ello, estamos **comprometidos con la formación y capacitación de profesionales médicos y odontólogos** en sus diferentes especialidades, garantizando que cada tratamiento sea realizado bajo los **más altos estándares de seguridad, ética y conocimiento científico**.\n\nNuestro objetivo es claro: **formar especialistas preparados que cuiden la salud, la seguridad y el bienestar de los pacientes en cada procedimiento estético**.",
+              "A nivel mundial, se han presentado numerosas complicaciones en tratamientos de medicina estética, muchas de ellas ocasionadas por ser realizados por **personal no idóneo ni debidamente capacitado**.\n\nEn el **INSTITUTO MEX-COL-USA**, asumimos con responsabilidad el reto de contribuir a que estas negligencias no ocurran en ninguna parte del mundo.\n\nPor ello, estamos **comprometidos con la formación y capacitación de profesionales médicos** en sus diferentes especialidades, garantizando que cada tratamiento sea realizado bajo los **más altos estándares de seguridad, ética y conocimiento científico**.\n\nNuestro objetivo es claro: **formar especialistas preparados que cuiden la salud, la seguridad y el bienestar de los pacientes en cada procedimiento estético**.",
           },
           curriculum: [
             {
@@ -335,13 +613,6 @@ export const academicPrograms = {
                 "Entrecejo",
                 "Contorno de ojos",
                 "Bunny lines\n",
-                "**Hilos PDO (Liso o Mono)**",
-                "Aplica protocolos de rejuvenecimiento con efecto lifting inmediato en:",
-                "Contorno mandibular",
-                "Papada",
-                "Abdomen",
-                "Glúteos",
-                "Otras zonas corporales\n",
                 "**Bioestimuladores de colágeno**",
                 "Conoce los principales bioestimuladores disponibles en el mercado y su aplicación en:",
                 "Brazos",
@@ -355,10 +626,9 @@ export const academicPrograms = {
             },
           ],
           includes: [
-            "Ácido Hialurónico Juvederm-Allergan (certificado FDA, INVIMA, COFEPRIS)",
-            "Toxina Botulínica Botox-Allergan (certificado FDA, INVIMA, COFEPRIS)",
-            "Hilos PDO Monos o Lisos (certificados internacionales)",
-            "Bioestimulador Harmonyca o Radiesse (certificados internacionales)",
+            "Ácido hialurónico (certificado FDA, INVIMA, COFEPRIS)",
+            "Toxina botulínica (certificado FDA, INVIMA, COFEPRIS)",
+            "Bioestimulador de colágeno (certificados internacionales)",
             "Material didáctico completo",
             "Certificado internacional al aprobar",
             "Acceso a práctica con pacientes reales",
@@ -396,12 +666,72 @@ export const academicPrograms = {
             "Domina la quelación y los fundamentos de medicina regenerativa aplicados a tratamientos estéticos.",
           heroImage: "@/assets/img-heros/img-hero-cursos/suero-mx.webp",
           format: "Online",
-          duration: "2 días",
+          duration: "2 días online",
           schedule: "9:00 am - 6:00 pm Aprox",
           location: "Ciudad de México, México",
           price: "Contactar para precios",
           capacity: "Inscripción limitada",
           certification: "Sí",
+          seoTitle: "Sueroterapia y Medicina Regenerativa Online | Mex-Col-USA",
+          seoDescription:
+            "Curso online en vivo de sueroterapia, quelación y medicina regenerativa: células madre, exosomas e implantes de placenta. 2 días con constancia STPS.",
+          seoLine:
+            "Curso online en vivo de 2 días · Para profesionales médicos · Constancia con valor curricular STPS · Diploma de la Alianza Americana de Medicina Estética de Estados Unidos",
+          // Curso online: JSON-LD con courseMode "Online" y sin location.
+          courseMode: "Online",
+          // Cada técnica apunta a un día del temario por su título exacto.
+          techniques: [
+            {
+              id: "sueroterapia",
+              icon: "droplets",
+              name: "Sueroterapia",
+              heading: "Día 1 Sueroterapia Explicación Teórica",
+            },
+            {
+              id: "medicina-regenerativa",
+              icon: "dna",
+              name: "Medicina regenerativa",
+              heading: "Día 2 Medicina Regenerativa Explicación Teórica",
+            },
+          ],
+          venueNote: "Este curso es 100% online. Estas son las oficinas del instituto.",
+          venue: {
+            name: "Instituto Mex-Col-USA, sede Ciudad de México",
+            city: "Ciudad de México, México",
+            address: "Av. Insurgentes Sur 546-piso 7, Roma Sur, Cuauhtémoc, 06760, CDMX",
+            postalAddress: {
+              streetAddress: "Av. Insurgentes Sur 546-piso 7, Roma Sur, Cuauhtémoc",
+              addressLocality: "Ciudad de México",
+              postalCode: "06760",
+              addressCountry: "MX",
+            },
+          },
+          faq: [
+            {
+              question: "¿El curso es online?",
+              answer: "Sí. Es un curso online en vivo de 2 días, de 9:00 am a 6:00 pm aprox. (hora de Ciudad de México).",
+            },
+            {
+              question: "¿Quién puede tomar el curso?",
+              answer: "Está dirigido a profesionales médicos.",
+            },
+            {
+              question: "¿Qué temas se ven?",
+              answer: "El día 1 es de sueroterapia: neuroestimulación, oxigenación celular, sistema inmunológico, metabolismo y eliminación de metales pesados. El día 2 es de medicina regenerativa: células madre mesenquimales, exosomas, implantes de placenta y quelación básica.",
+            },
+            {
+              question: "¿Qué incluye el curso?",
+              answer: "Material de apoyo digital.",
+            },
+            {
+              question: "¿Qué certificado recibo?",
+              answer: "Constancia de Asistencia y Participación del instituto, Constancia con Valor Curricular registrada ante la STPS (válida solo para nativos mexicanos) y diploma de la Alianza Americana de Medicina Estética de Estados Unidos, al aprobar la evaluación con mínimo 80%.",
+            },
+            {
+              question: "¿Cuándo es la próxima fecha?",
+              answer: "Abrimos grupos con cupo limitado. Escríbenos por WhatsApp para conocer la próxima fecha.",
+            },
+          ],
           targetAudience: {
             title: "Curso Dirigido:",
             highlighted: "Profesionales Médicos",
@@ -424,17 +754,12 @@ export const academicPrograms = {
           ],
           includes: ["Incluye material de apoyo digital"],
           accreditations: [
-            "**Avales y Respaldos Institucionales:**\n\nLos cursos y actualizaciones que impartimos al ser educación continua están registrados en la secretaría del trabajo y previsión social (en México). Al finalizar la práctica de su capacitación le será aplicada una evaluación de conocimiento, habilidades y destreza, la cual está sujeta al puntaje mínimo para obtener su certificado el cual se expide después de que **INSTITUTO MEX-COL-USA** haya evaluado y reportado que la evaluación fue aprobada por cada asistente. Misma que deberá ser aprobada con el porcentaje mínimo del **80%**\n\n• **Constancia de Asistencia y Participación:**\nEmitida por el **INSTITUTO MEX-COL-USA**, certifica la participación activa y el cumplimiento de los módulos teórico-prácticos del curso, brindando respaldo académico y formativo.\n\n• **Constancia con Valor Curricular:**\n Emitida y registrada ante la **Secretaría del Trabajo y Previsión Social (STPS)**, avalando la formación del participante como educación formal y reconocida en México.(válido solo para nativos mexicanos).\n\n• **Diploma:**\nINSTITUTO MEX-COL-USA, en convenio con la Alianza Americana de Medicina Estética, en su calidad de entidad registrada como educación continua, con el fin de respaldar y formalizar tu proceso de capacitación, será acreedor a una constancia por la Alianza Americana de Medicina Estética de Estados Unidos, misma que está respaldada por una universidad americana, institución que aportará mayor valor, prestigio y credibilidad a tu trayectoria profesional.",
+            "**Avales y Respaldos Institucionales:**\n\nLos cursos y actualizaciones que impartimos al ser educación continua están registrados en la secretaría del trabajo y previsión social (en México). Al finalizar la práctica de su capacitación le será aplicada una evaluación de conocimiento, habilidades y destreza, la cual está sujeta al puntaje mínimo para obtener su certificado el cual se expide después de que **INSTITUTO MEX-COL-USA** haya evaluado y reportado que la evaluación fue aprobada por cada asistente. Misma que deberá ser aprobada con el porcentaje mínimo del **80%**\n\n• **Constancia de Asistencia y Participación:**\nEmitida por el **INSTITUTO MEX-COL-USA**, certifica la participación activa y el cumplimiento de los módulos teórico-prácticos del curso, brindando respaldo académico y formativo.\n\n• **Constancia con Valor Curricular:**\n Emitida y registrada ante la **Secretaría del Trabajo y Previsión Social (STPS)**, avalando la formación del participante como educación formal y reconocida en México.(válido solo para nativos mexicanos).\n\n• **Diploma:**\nINSTITUTO MEX-COL-USA, en convenio con la Alianza Americana de Medicina Estética, en su calidad de entidad registrada como educación continua, con el fin de respaldar y formalizar tu proceso de capacitación, será acreedor a una constancia por la Alianza Americana de Medicina Estética de Estados Unidos, que aportará mayor valor, prestigio y credibilidad a tu trayectoria profesional.",
           ],
           productQuality: {
             title: "Productos de Calidad y Seguridad Garantizada:",
             description:
               "El **INSTITUTO MEX-COL-USA** recomienda laboratorios que **respaldan la garantía y confianza en sus productos**, asegurando la calidad en cada uno de los tratamientos que se realicen, y compartiendo información sobre estos proveedores en nuestros cursos.\n\nEs importante destacar que **no vendemos productos en nuestras instalaciones ni promocionamos marcas específicas**, ya que la elección de adquisición debe ser **libre y responsable por parte del alumno**. Cada participante es responsable de verificar con quién comprar, así como de revisar permisos, registros, regulaciones locales y cualquier otro aspecto legal vigente en su ciudad o país antes de adquirir cualquier producto.",
-            includedProducts: [
-              "Productos incluidos para práctica:",
-              "Productos utilizados en Terapia Intravenosa",
-              "Implante de placenta",
-            ],
           },
         },
         "mini-lifting-techniques": {
@@ -451,6 +776,41 @@ export const academicPrograms = {
           price: "Contactar para precios",
           capacity: "Inscripción limitada",
           certification: "Sí",
+          seoTitle: "Curso Online Mini Lifting 3 Puntos en México | Mex-Col-USA",
+          seoDescription:
+            "Curso online en vivo de 2 días para médicos en México: técnica de rejuvenecimiento facial mínimamente invasiva Mini Lifting 3 Puntos.",
+          seoLine:
+            "Curso online en vivo de 2 días · Demostración de la técnica en video · Para cirujanos plásticos y médicos con especialidad · Diploma de la Alianza Americana de Medicina Estética de Estados Unidos, respaldada por una universidad americana",
+          // Curso online: JSON-LD con courseMode "Online" y sin location.
+          courseMode: "Online",
+          // Temario de un solo bloque: sus párrafos sin repetir el título.
+          structureSingleBlock: true,
+          faq: [
+            {
+              question: "¿El curso es online?",
+              answer: "Sí. Es un curso online en vivo de 2 días, de 9:00 am a 7:00 pm aprox. La demostración de la técnica se hace en video.",
+            },
+            {
+              question: "¿Quién puede tomar el curso?",
+              answer: "Está dirigido a cirujanos plásticos. También es apto para médicos con especialidad que cuenten con un cirujano plástico en su clínica.",
+            },
+            {
+              question: "¿Qué temas se ven?",
+              answer: "Historia de las técnicas de rejuvenecimiento facial, anatomía facial, técnicas actuales de ritidoplastia y sus desventajas, valoración y elección del paciente, técnica quirúrgica aplicada y casos clínicos.",
+            },
+            {
+              question: "¿Qué incluye el curso?",
+              answer: "Material de referencia y de estudio, y video de práctica.",
+            },
+            {
+              question: "¿Qué certificado recibo?",
+              answer: "Constancia de Asistencia y Participación del instituto y diploma de la Alianza Americana de Medicina Estética de Estados Unidos, respaldada por una universidad americana, al aprobar la evaluación con mínimo 80%.",
+            },
+            {
+              question: "¿Cuándo es la próxima fecha?",
+              answer: "Abrimos grupos con cupo limitado. Escríbenos por WhatsApp para conocer la próxima fecha.",
+            },
+          ],
           targetAudience: {
             title: "Curso Dirigido:",
             highlighted: "Médico cirujano plástico",
@@ -472,10 +832,9 @@ export const academicPrograms = {
           includes: [
             "Material de referencia y de estudio",
             "Video de práctica",
-            "Insumos y materiales de prácticas",
           ],
           accreditations: [
-            "Al finalizar la práctica de su capacitación le será aplicada una evaluación de conocimiento, habilidades y destreza, la cual está sujeta al puntaje mínimo para obtener su certificado, el cual se expide después de que **INSTITUTO MEX-COL-USA** haya evaluado y reportado que la evaluación fue aprobada por cada asistente. Misma que deberá ser aprobada con el porcentaje mínimo del **80%**.\n\n**Constancia de Asistencia y Participación:** Emitida por **INSTITUTO MEX-COL-USA**, certifica la participación activa y el cumplimiento de los módulos teórico-prácticos del curso, brindando respaldo académico y formativo.\n\n**Diploma:** INSTITUTO MEX-COL-USA, en convenio con la Alianza Americana de Medicina Estética, en su calidad de entidad registrada como educación continua, con el fin de respaldar y formalizar tu proceso de capacitación, será acreedor a una constancia por la Alianza Americana de Medicina Estética de Estados Unidos, misma que está respaldada por una universidad americana, institución que aportará mayor valor, prestigio y credibilidad a tu trayectoria profesional.",
+            "Al finalizar la práctica demostrativa online de su capacitación le será aplicada una evaluación de conocimiento, habilidades y destreza, la cual está sujeta al puntaje mínimo para obtener su certificado, el cual se expide después de que **INSTITUTO MEX-COL-USA** haya evaluado y reportado que la evaluación fue aprobada por cada asistente. Misma que deberá ser aprobada con el porcentaje mínimo del **80%**.\n\n**Constancia de Asistencia y Participación:** Emitida por **INSTITUTO MEX-COL-USA**, certifica la participación activa y el cumplimiento de los módulos teórico-prácticos del curso, brindando respaldo académico y formativo.\n\n**Diploma:** INSTITUTO MEX-COL-USA, en convenio con la Alianza Americana de Medicina Estética, en su calidad de entidad registrada como educación continua, con el fin de respaldar y formalizar tu proceso de capacitación, será acreedor a una constancia por la Alianza Americana de Medicina Estética de Estados Unidos, misma que está respaldada por una universidad americana, institución que aportará mayor valor, prestigio y credibilidad a tu trayectoria profesional.",
           ],
         },
       },
@@ -484,7 +843,7 @@ export const academicPrograms = {
       courses: [
         {
           title:
-            "Master class 4 técnicas armonización, modelación y perfilación facial “toxina botulínica / ácido hialurónico / bioestimuladores / hilos PDO”.",
+            "Master class 3 técnicas armonización, modelación y perfilación facial “toxina botulínica / ácido hialurónico / bioestimuladores”.",
           description:
             "Aprende técnicas avanzadas de armonización facial para resultados profesionales y naturales.",
           image: "@/assets/img-heros/img-hero-cursos/master-class-col.webp",
@@ -510,26 +869,76 @@ export const academicPrograms = {
       courseDetails: {
         "master-class-facial-modeling": {
           title:
-            "Master class 4 técnicas armonización, modelación y perfilación facial “toxina botulínica / ácido hialurónico / bioestimuladores / hilos PDO”",
+            "Master class 3 técnicas armonización, modelación y perfilación facial “toxina botulínica / ácido hialurónico / bioestimuladores”",
           subtitle: "Formación Integral en Medicina Estética Facial y Corporal",
           description:
             "Curso presencial con 2 días teóricos y 2 días de práctica intensiva. Aprende las técnicas más innovadoras en medicina estética con productos de los mejores laboratorios mundiales certificados por INVIMA, FDA y COFEPRIS.",
           heroImage: "@/assets/img-heros/img-hero-cursos/master-class-col.webp",
           format: "Presencial",
-          duration: "2 días teóricos y 2 días prácticos",
+          duration: "4 días Teórico - Práctico",
           schedule: "9:00 am - 7:00 pm Aprox",
           location: "Bogotá, Colombia",
           price: "Contactar para precios",
           capacity: "Grupos reducidos",
           certification: "Sí",
-          overview: [
-            "Formación responsable con los más altos estándares de seguridad, ética y conocimiento científico",
-            "Práctica intensiva de 2 días con productos de calidad certificados internacionalmente",
-            "Protocolos completos sobre indicaciones, contraindicaciones y manejo de eventos adversos",
-            "Certificación internacional avalada por Alianza Americana de Medicina Estética y SOPEME",
-            "Constancia registrada ante STPS (México) con validez curricular",
-            "Productos incluidos: Juvederm-Allergan, Botox-Allergan, Hilos PDO, Harmonyca/Radiesse",
-            "Evaluación de conocimientos, habilidades y destreza al finalizar",
+          seoTitle: "Master Class de Armonización Facial en Bogotá | Mex-Col-USA",
+          seoDescription:
+            "Aprende toxina botulínica, ácido hialurónico y bioestimuladores con práctica en pacientes reales en Bogotá. Curso presencial de 4 días.",
+          seoLine:
+            "4 días presenciales en Bogotá · Práctica con pacientes reales · Productos incluidos · Constancia por la Alianza Americana de Medicina Estética de Estados Unidos, respaldada por una universidad americana",
+          techniques: [
+            {
+              id: "acido-hialuronico",
+              icon: "syringe",
+              name: "Ácido hialurónico",
+              heading: "Ácido Hialurónico",
+            },
+            {
+              id: "toxina-botulinica",
+              icon: "vial",
+              name: "Toxina botulínica",
+              heading: "Toxina Botulínica",
+            },
+            {
+              id: "bioestimuladores",
+              icon: "test-tube",
+              name: "Bioestimuladores de colágeno",
+              heading: "Bioestimuladores de Colágeno",
+            },
+          ],
+          // Solo para el JSON-LD (ciudad, sin sede fija): no se muestra tarjeta de sede.
+          venue: {
+            name: "Bogotá, Colombia",
+            postalAddress: {
+              addressLocality: "Bogotá",
+              addressCountry: "CO",
+            },
+          },
+          faq: [
+            {
+              question: "¿El curso incluye práctica con pacientes reales?",
+              answer: "Sí. Cada participante practica con pacientes reales bajo supervisión, con el producto incluido.",
+            },
+            {
+              question: "¿Quién puede tomar el curso?",
+              answer: "Está dirigido a médicos. Las aplicaciones prácticas se asignan según el perfil profesional y el ámbito de competencia de cada participante.",
+            },
+            {
+              question: "¿Los productos están incluidos?",
+              answer: "Sí. Cada participante tiene incluido el producto para trabajar con su modelo.",
+            },
+            {
+              question: "¿Qué certificado recibo?",
+              answer: "Constancia de Asistencia y Participación del instituto y diploma de la Alianza Americana de Medicina Estética de Estados Unidos, misma que está respaldada por una universidad americana, al aprobar con mínimo 80% el examen.",
+            },
+            {
+              question: "¿Cuánto dura y dónde se imparte?",
+              answer: "4 días presenciales (2 teóricos y 2 prácticos) en Bogotá, Colombia, de 9:00 am a 7:00 pm aprox.",
+            },
+            {
+              question: "¿Cuándo es la próxima fecha?",
+              answer: "Abrimos grupos con cupo limitado. Escríbenos por WhatsApp para conocer la próxima fecha.",
+            },
           ],
           targetAudience: {
             title: "Curso Dirigido:",
@@ -537,7 +946,7 @@ export const academicPrograms = {
             description: [
               "A nivel mundial, se han presentado numerosas complicaciones en tratamientos de medicina estética, muchas de ellas ocasionadas por ser realizados por **personal no idóneo ni debidamente capacitado**.",
               "En el **INSTITUTO MEX-COL-USA**, asumimos con responsabilidad el reto de contribuir a que estas negligencias no ocurran en ninguna parte del mundo.",
-              "Por ello, estamos **comprometidos con la formación y capacitación de profesionales médicos y odontólogos** en sus diferentes especialidades, garantizando que cada tratamiento sea realizado bajo los **más altos estándares de seguridad, ética y conocimiento científico**.",
+              "Por ello, estamos **comprometidos con la formación y capacitación de profesionales médicos** en sus diferentes especialidades, garantizando que cada tratamiento sea realizado bajo los **más altos estándares de seguridad, ética y conocimiento científico**.",
               "Nuestro objetivo es claro: **formar especialistas preparados que cuiden la salud, la seguridad y el bienestar de los pacientes en cada procedimiento estético**.",
             ],
           },
@@ -569,17 +978,6 @@ export const academicPrograms = {
               ],
             },
             {
-              title: "Hilos PDO Liso o Mono",
-              topics: [
-                "Aplica protocolos de rejuvenecimiento con efecto **lifting inmediato** en:",
-                "Contorno mandibular",
-                "Papada",
-                "Abdomen",
-                "Glúteos",
-                "Otras zonas corporales",
-              ],
-            },
-            {
               title: "Bioestimuladores de Colágeno",
               topics: [
                 "Conoce los principales bioestimuladores disponibles en el mercado y su aplicación en:",
@@ -593,20 +991,13 @@ export const academicPrograms = {
               ],
             },
           ],
-          prerequisites: [
-            "Título profesional en Medicina o Odontología",
-            "Cédula profesional vigente",
-            "Compromiso con la ética y seguridad del paciente",
-            "No se requiere experiencia previa en medicina estética",
-          ],
           accreditations: [
-            "**Avales y Respaldos Institucionales:**\n\nLos cursos y actualizaciones que impartimos al ser educación continua están registrados en la secretaría del trabajo y previsión social (en México). Al finalizar la práctica de su capacitación le será aplicada una evaluación de conocimiento, habilidades y destreza, la cual está sujeta al puntaje mínimo para obtener su certificado el cual se expide después de que **INSTITUTO MEX-COL-USA** haya evaluado y reportado que la evaluación fue aprobada por cada asistente. Misma que deberá ser aprobada con el porcentaje mínimo del **80%**\n\n**Constancia de Asistencia y Participación:** Emitida por **INSTITUTO MEX-COL-USA**, certifica la participación activa y el cumplimiento de los módulos teórico-prácticos del curso, brindando respaldo académico y formativo.\n\n**Diploma:** INSTITUTO MEX-COL-USA, en convenio con la Alianza Americana de Medicina Estética, en su calidad de entidad registrada como educación continua, con el fin de respaldar y formalizar tu proceso de capacitación, será acreedor a una constancia por la Alianza Americana de Medicina Estética de Estados Unidos, misma que está respaldada por una universidad americana, institución que aportará mayor valor, prestigio y credibilidad a tu trayectoria profesional.",
+            "**Avales y Respaldos Institucionales:**\n\nAl finalizar la práctica de su capacitación, le será aplicada una evaluación de conocimiento, habilidades y destreza, la cual está sujeta al puntaje mínimo para obtener su certificado. Dicho certificado se expide una vez que **INSTITUTO MEX-COL-USA** haya evaluado y reportado que la evaluación fue aprobada por cada asistente, con un porcentaje mínimo del **80%**\n\n• **Constancia de Asistencia y Participación:**\nEmitida por **INSTITUTO MEX-COL-USA**,  certifica la participación activa y el cumplimiento de los módulos teórico-prácticos del curso, brindando respaldo académico y formativo.\n\n• **Diploma:**\nINSTITUTO MEX-COL-USA, en convenio con la Alianza Americana de Medicina Estética, en su calidad de entidad registrada como educación continua, con el fin de respaldar y formalizar tu proceso de capacitación, será acreedor a una constancia por la Alianza Americana de Medicina Estética de Estados Unidos, misma que está respaldada por una universidad americana, institución que aportará mayor valor, prestigio y credibilidad a tu trayectoria profesional.",
           ],
           includes: [
-            "Ácido Hialurónico Juvederm-Allergan (certificado FDA, INVIMA, COFEPRIS)",
-            "Toxina Botulínica Botox-Allergan (certificado FDA, INVIMA, COFEPRIS)",
-            "Hilos PDO Monos o Lisos (certificados internacionales)",
-            "Bioestimulador Harmonyca o Radiesse (certificados internacionales)",
+            "Ácido Hialurónico (certificado FDA, INVIMA, COFEPRIS)",
+            "Toxina Botulínica (certificado FDA, INVIMA, COFEPRIS)",
+            "Bioestimulador (certificados internacionales)",
             "Material didáctico completo",
             "Certificado internacional al aprobar",
             "Acceso a práctica con pacientes reales",
@@ -638,10 +1029,59 @@ export const academicPrograms = {
             "Curso online de 2 días sobre técnicas avanzadas de Sueroterapia y principios de Medicina Regenerativa con enfoque práctico y seguro.",
           heroImage: "@/assets/img-heros/img-hero-cursos/suero-col.webp",
           format: "Online",
-          duration: "2 días",
+          duration: "2 días teórico-práctico demostrativo online",
           schedule: "9:00 am - 6:00 pm Aprox",
           location: "Online",
           certification: "Sí",
+          seoTitle: "Sueroterapia Online para Médicos en Colombia | Mex-Col-USA",
+          seoDescription:
+            "Curso online en vivo de sueroterapia, quelación y medicina regenerativa para médicos en Colombia: células madre, exosomas y placenta. 2 días.",
+          seoLine:
+            "Curso online en vivo de 2 días · Para profesionales médicos · Grabaciones del curso incluidas · Diploma de la Alianza Americana de Medicina Estética de Estados Unidos, respaldada por una universidad americana",
+          // Curso online: JSON-LD con courseMode "Online" y sin location.
+          courseMode: "Online",
+          // Estructura por días: cada técnica es un día completo del temario.
+          structureByDays: true,
+          techniques: [
+            {
+              id: "sueroterapia",
+              icon: "droplets",
+              name: "Sueroterapia",
+              heading: "Día 1 - Sueroterapia Explicación Teórica",
+            },
+            {
+              id: "medicina-regenerativa",
+              icon: "dna",
+              name: "Medicina regenerativa",
+              heading: "Día 2 - Medicina Regenerativa Explicación Teórica",
+            },
+          ],
+          faq: [
+            {
+              question: "¿El curso es online?",
+              answer: "Sí. Es un curso online en vivo de 2 días, de 9:00 am a 6:00 pm aprox.",
+            },
+            {
+              question: "¿Quién puede tomar el curso?",
+              answer: "Está dirigido a profesionales médicos.",
+            },
+            {
+              question: "¿Qué temas se ven?",
+              answer: "El día 1 es de sueroterapia: neuroestimulación, oxigenación celular, sistema inmunológico, metabolismo y eliminación de metales pesados. El día 2 es de medicina regenerativa: células madre mesenquimales, exosomas, implantes de placenta y quelación básica.",
+            },
+            {
+              question: "¿Qué incluye el curso?",
+              answer: "Material de referencia y de estudio, práctica demostrativa en vivo y grabaciones del curso.",
+            },
+            {
+              question: "¿Qué certificado recibo?",
+              answer: "Constancia de Asistencia y Participación del instituto y diploma de la Alianza Americana de Medicina Estética de Estados Unidos, respaldada por una universidad americana, al aprobar la evaluación con mínimo 80%.",
+            },
+            {
+              question: "¿Cuándo es la próxima fecha?",
+              answer: "Abrimos grupos con cupo limitado. Escríbenos por WhatsApp para conocer la próxima fecha.",
+            },
+          ],
           targetAudience: {
             title: "Curso Dirigido:",
             highlighted: "Profesionales Médicos",
@@ -679,7 +1119,7 @@ export const academicPrograms = {
             "Grabaciones del curso",
           ],
           accreditations: [
-            "Los cursos y actualizaciones que impartimos al ser educación continua están registrados en la secretaría del trabajo y previsión social (en México). Al finalizar la práctica de su capacitación le será aplicada una evaluación de conocimiento, habilidades y destreza, la cual está sujeta al puntaje mínimo para obtener su certificado el cual se expide después de que **INSTITUTO MEX-COL-USA** haya evaluado y reportado que la evaluación fue aprobada por cada asistente. Misma que deberá ser aprobada con el porcentaje mínimo del **80%**",
+            "Al finalizar la práctica online de su capacitación le será aplicada una evaluación de conocimiento, habilidades y destreza, la cual está sujeta al puntaje mínimo para obtener su certificado el cual se expide después de que **INSTITUTO MEX-COL-USA** haya evaluado y reportado que la evaluación fue aprobada por cada asistente. Misma que deberá ser aprobada con el porcentaje mínimo del **80%**",
             "• **Constancia de asistencia y participación:** Emitida por el **INSTITUTO MEX-COL-USA**, certifica la participación activa y el cumplimiento de los módulos teórico-prácticos del curso, brindando respaldo académico y formativo.",
             "• **Diploma:** INSTITUTO MEX-COL-USA, en convenio con la Alianza Americana de Medicina Estética, en su calidad de entidad registrada como educación continua, con el fin de respaldar y formalizar tu proceso de capacitación, será acreedor a una constancia por la Alianza Americana de Medicina Estética de Estados Unidos, misma que está respaldada por una universidad americana, institución que aportará mayor valor, prestigio y credibilidad a tu trayectoria profesional.",
           ],
@@ -703,6 +1143,41 @@ export const academicPrograms = {
           schedule: "9:00 am - 7:00 pm Aprox",
           location: "Colombia - Remoto",
           certification: "Sí",
+          seoTitle: "Curso Online Mini Lifting 3 Puntos en Colombia | Mex-Col-USA",
+          seoDescription:
+            "Curso online en vivo de 2 días para médicos en Colombia: técnica de rejuvenecimiento facial mínimamente invasiva Mini Lifting 3 Puntos.",
+          seoLine:
+            "Curso online en vivo de 2 días · Demostración de la técnica en video · Para cirujanos plásticos y médicos con especialidad · Diploma de la Alianza Americana de Medicina Estética de Estados Unidos, respaldada por una universidad americana",
+          // Curso online: JSON-LD con courseMode "Online" y sin location.
+          courseMode: "Online",
+          // Temario de un solo bloque: sus párrafos sin repetir el título.
+          structureSingleBlock: true,
+          faq: [
+            {
+              question: "¿El curso es online?",
+              answer: "Sí. Es un curso online en vivo de 2 días, de 9:00 am a 7:00 pm aprox. La demostración de la técnica se hace en video.",
+            },
+            {
+              question: "¿Quién puede tomar el curso?",
+              answer: "Está dirigido a cirujanos plásticos. También es apto para médicos con especialidad que cuenten con un cirujano plástico en su clínica.",
+            },
+            {
+              question: "¿Qué temas se ven?",
+              answer: "Historia de las técnicas de rejuvenecimiento facial, anatomía facial, técnicas actuales de ritidoplastia y sus desventajas, valoración y elección del paciente, técnica quirúrgica aplicada y casos clínicos.",
+            },
+            {
+              question: "¿Qué incluye el curso?",
+              answer: "Material de referencia y de estudio, y video de práctica.",
+            },
+            {
+              question: "¿Qué certificado recibo?",
+              answer: "Constancia de Asistencia y Participación del instituto y diploma de la Alianza Americana de Medicina Estética de Estados Unidos, respaldada por una universidad americana, al aprobar la evaluación con mínimo 80%.",
+            },
+            {
+              question: "¿Cuándo es la próxima fecha?",
+              answer: "Abrimos grupos con cupo limitado. Escríbenos por WhatsApp para conocer la próxima fecha.",
+            },
+          ],
           targetAudience: {
             title: "Curso Dirigido:",
             highlighted: "Médico cirujano plástico",
@@ -728,10 +1203,9 @@ export const academicPrograms = {
           includes: [
             "Material de referencia y de estudio",
             "Video de práctica",
-            "Insumos y materiales de prácticas",
           ],
           accreditations: [
-            "Al finalizar la práctica de su capacitación le será aplicada una evaluación de conocimiento, habilidades y destreza, la cual está sujeta al puntaje mínimo para obtener su certificado, el cual se expide después de que **INSTITUTO MEX-COL-USA** haya evaluado y reportado que la evaluación fue aprobada por cada asistente. Misma que deberá ser aprobada con el porcentaje mínimo del **80%**.",
+            "Al finalizar la práctica demostrativa online de su capacitación le será aplicada una evaluación de conocimiento, habilidades y destreza, la cual está sujeta al puntaje mínimo para obtener su certificado, el cual se expide después de que **INSTITUTO MEX-COL-USA** haya evaluado y reportado que la evaluación fue aprobada por cada asistente. Misma que deberá ser aprobada con el porcentaje mínimo del **80%**.",
             "**Constancia de Asistencia y Participación:** Emitida por **INSTITUTO MEX-COL-USA**, certifica la participación activa y el cumplimiento de los módulos teórico-prácticos del curso, brindando respaldo académico y formativo.",
             "**Diploma:** INSTITUTO MEX-COL-USA, en convenio con la Alianza Americana de Medicina Estética, en su calidad de entidad registrada como educación continua, con el fin de respaldar y formalizar tu proceso de capacitación, será acreedor a una constancia por la Alianza Americana de Medicina Estética de Estados Unidos, misma que está respaldada por una universidad americana, institución que aportará mayor valor, prestigio y credibilidad a tu trayectoria profesional.",
           ],

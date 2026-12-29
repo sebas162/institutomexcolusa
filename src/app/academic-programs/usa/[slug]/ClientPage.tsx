@@ -24,11 +24,14 @@ import {
   Package,
   ClipboardList,
   CreditCard,
+  ChevronDown,
+  Navigation,
 } from "lucide-react";
 import { FaWhatsapp } from "react-icons/fa";
 import { useLanguage } from "@/hooks/use-language";
 import { translations } from "@/lib/i18n";
 import { formatText } from "@/lib/utils/text-formatting";
+import { AccreditationCards } from "@/components/shared/AccreditationCards";
 import dynamic from "next/dynamic";
 import { Skeleton } from "@/components/ui/skeleton";
 import LogoUSAVerde from "@/assets/logo-sello-blanco2.png";
@@ -36,6 +39,7 @@ import { resolveHeroImage } from "@/lib/utils/hero-image-resolver";
 import { useAutoPauseVideos } from "@/hooks/use-auto-pause-videos";
 import { useIsMobile } from "@/hooks/use-mobile";
 import { useRef } from "react";
+import { TECHNIQUE_ICONS } from "@/components/shared/TechniqueIcons";
 
 // Dynamic imports for below-the-fold components
 const ProductsMarquee = dynamic(
@@ -71,13 +75,21 @@ export default function ClientPage({ slug }: { slug: string }) {
     );
   }
 
+  // Hero ajustado solo para cursos con seoLine; los demás cursos conservan
+  // exactamente las clases de antes.
+  const hasSeoHero = Boolean((courseDetails as any).seoLine);
+
   return (
     <div className="min-h-screen bg-background">
       {/* Hero Section */}
       <section
         /* className="relative overflow-hidden"
         style={{ height: "458.14px" }} */
-        className="relative w-full section-modern min-h-[500px] sm:min-h-[600px] md:h-screen -mt-16"
+        className={
+          hasSeoHero
+            ? "relative w-full section-modern min-h-[500px] sm:min-h-[600px] md:min-h-screen md:flex md:flex-col -mt-16"
+            : "relative w-full section-modern min-h-[500px] sm:min-h-[600px] md:h-screen -mt-16"
+        }
       >
         <div className="absolute inset-0">
           <OptimizedImage
@@ -90,7 +102,13 @@ export default function ClientPage({ slug }: { slug: string }) {
           />
           <div className="absolute inset-0 bg-black/30"></div>
         </div>
-        <div className="container mx-auto px-4 relative z-10 h-full flex flex-col">
+        <div
+          className={
+            hasSeoHero
+              ? "container mx-auto px-4 relative z-10 h-full flex flex-col md:flex-1"
+              : "container mx-auto px-4 relative z-10 h-full flex flex-col"
+          }
+        >
           <div className="flex items-center justify-between pt-4 md:pt-8 lg:pt-6 pr-4 md:pr-4 lg:pr-6">
             <Button
               asChild
@@ -113,15 +131,48 @@ export default function ClientPage({ slug }: { slug: string }) {
               />
             </div>
           </div>
-          <div className="mt-60 md:mt-auto flex flex-col text-white gap-3 pb-6 md:pb-12 lg:pb-16 ml-5">
+          <div
+            className={
+              hasSeoHero
+                ? "mt-32 md:mt-auto flex flex-col text-white gap-3 pb-6 md:pb-16 lg:pb-20 ml-5"
+                : "mt-60 md:mt-auto flex flex-col text-white gap-3 pb-6 md:pb-12 lg:pb-16 ml-5"
+            }
+          >
             <Badge className="w-fit bg-primary text-primary-foreground">
               <MapPin className="mr-1 h-3 w-3" />
               USA
             </Badge>
-            <div className="flex flex-col gap-3 w-full px-4 sm:px-6 md:px-0 md:max-w-3xl">
-              <h1 className="font-headline text-3xl sm:text-3xl md:text-4xl lg:text-6xl font-bold tracking-tight leading-tight text-balance">
+            <div
+              className={
+                hasSeoHero
+                  ? "flex flex-col gap-3 w-full px-4 sm:px-6 md:px-0 md:max-w-4xl"
+                  : "flex flex-col gap-3 w-full px-4 sm:px-6 md:px-0 md:max-w-3xl"
+              }
+            >
+              <h1 className="font-headline text-[26px] md:text-3xl lg:text-4xl font-bold tracking-tight leading-tight text-balance">
                 {courseDetails.title}
               </h1>
+              {(courseDetails as any).seoLine && (
+                <p className="text-[15px] md:text-lg md:max-w-3xl text-white leading-relaxed drop-shadow-md">
+                  {(courseDetails as any).seoLine}
+                </p>
+              )}
+              {(courseDetails as any).techniques && (
+                <nav
+                  aria-label={language === "es" ? "Técnicas del curso" : "Course techniques"}
+                  className="flex flex-wrap gap-2 pt-1"
+                >
+                  {(courseDetails as any).techniques.map((technique: any) => (
+                    <a
+                      key={technique.id}
+                      href={`#${technique.id}`}
+                      className="inline-flex items-center rounded-full border border-white/40 bg-white/10 px-4 py-1.5 text-sm font-medium text-white backdrop-blur-sm transition-colors duration-200 hover:bg-white/25 hover:border-white/60"
+                    >
+                      {technique.name}
+                    </a>
+                  ))}
+                </nav>
+              )}
             </div>
           </div>
         </div>
@@ -152,7 +203,7 @@ export default function ClientPage({ slug }: { slug: string }) {
                 </video>
               </div>
             )}
-            {slug === "master-class-4-techniques" && (
+            {slug === "master-class-facial-harmonization" && (
               <div className="video-wrapper">
                 <video
                   key={slug}
@@ -225,8 +276,9 @@ export default function ClientPage({ slug }: { slug: string }) {
                 )}
 
                 {courseDetails.location &&
-                  (slug === "phlebotomy-technician" ||
-                    slug === "mini-lifting-usa") && (
+                  (slug === "phlebotomy-course" ||
+                    slug === "mini-lifting-usa" ||
+                    slug === "master-class-facial-harmonization") && (
                     <div className="flex items-start gap-3">
                       <MapPin className="h-5 w-5 text-primary mt-0.5" />
                       <div>
@@ -336,6 +388,21 @@ export default function ClientPage({ slug }: { slug: string }) {
                         </p>
                       ))}
                   </div>
+                  {/* Aviso regulatorio opcional (regulatoryNotice) */}
+                  {(courseDetails as any).regulatoryNotice && (
+                    <div className="space-y-3">
+                      {(courseDetails as any).regulatoryNotice.map(
+                        (paragraph: string, idx: number) => (
+                          <p
+                            key={idx}
+                            className="text-sm text-[#475569] leading-relaxed"
+                          >
+                            {formatText(paragraph)}
+                          </p>
+                        ),
+                      )}
+                    </div>
+                  )}
                 </CardContent>
               </Card>
             )}
@@ -367,8 +434,203 @@ export default function ClientPage({ slug }: { slug: string }) {
               </Card>
             )}
 
+            {/* Course structure with techniques: mismo markup que México;
+                el texto sale tal cual del curriculum original del curso. */}
+            {(courseDetails as any).techniques && courseDetails.curriculum && (
+              <Card>
+                <CardHeader>
+                  <h2 className="text-2xl font-semibold leading-none tracking-tight flex items-center gap-2">
+                    <GraduationCap className="h-6 w-6 text-primary" />
+                    {language === "es"
+                      ? "Estructura del curso"
+                      : "Course structure"}
+                  </h2>
+                </CardHeader>
+                <CardContent className="space-y-6">
+                  {/* Técnicas que son días completos del temario (su heading es
+                      el título del bloque): como Sueroterapia México, título del
+                      día sin asteriscos y su texto en párrafos. */}
+                  {(courseDetails as any).techniques.some((technique: any) =>
+                    courseDetails.curriculum.some(
+                      (module: any) => module.title === technique.heading,
+                    ),
+                  ) ? (
+                    <div className="border-l-2 border-primary/30 pl-4 space-y-6">
+                      {(courseDetails as any).techniques.map((technique: any) => {
+                        const module = courseDetails.curriculum.find(
+                          (item: any) => item.title === technique.heading,
+                        );
+                        if (!module) return null;
+                        const Icon = TECHNIQUE_ICONS[technique.icon] || Target;
+                        return (
+                          <div key={technique.id} className="space-y-3">
+                            <h3
+                              id={technique.id}
+                              className="scroll-mt-32 text-lg font-semibold text-[#1F2937] flex items-center gap-2"
+                            >
+                              <Icon className="h-6 w-6 text-primary" />
+                              {module.title.replace(/\*\*/g, "")}
+                            </h3>
+                            {module.topics
+                              .flatMap((topic: string) => topic.split(/\n\n/))
+                              .map((paragraph: string, idx: number) => (
+                                <p
+                                  key={idx}
+                                  className="text-sm text-[#475569] leading-relaxed"
+                                >
+                                  {formatText(paragraph.trim())}
+                                </p>
+                              ))}
+                          </div>
+                        );
+                      })}
+                    </div>
+                  ) : courseDetails.curriculum.map((day: any, dayIdx: number) => {
+                    const techniques = (courseDetails as any).techniques;
+                    const findTechnique = (topic: string) =>
+                      techniques.find((item: any) => item.heading === topic);
+                    const hasTechniques = day.topics.some((topic: string) =>
+                      findTechnique(topic),
+                    );
+                    // Día sin técnicas (Día 2): el primer punto como párrafo,
+                    // igual que la frase de entrada del Día 1; el resto con check.
+                    if (!hasTechniques) {
+                      const [firstTopic, ...restTopics] = day.topics;
+                      return (
+                        <div
+                          key={dayIdx}
+                          className="border-l-2 border-primary/30 pl-4 space-y-6"
+                        >
+                          <p className="font-semibold text-[#475569]">
+                            {day.title}
+                          </p>
+                          {firstTopic && (
+                            <p className="text-sm text-[#475569] leading-relaxed">
+                              {formatText(firstTopic.trim())}
+                            </p>
+                          )}
+                          <ul className="grid grid-cols-1 gap-2">
+                            {restTopics.map((topic: string, idx: number) => (
+                              <li
+                                key={idx}
+                                className="flex items-start gap-2 text-sm text-[#475569]"
+                              >
+                                <CheckCircle2 className="h-4 w-4 text-primary mt-0.5 flex-shrink-0" />
+                                <span>{formatText(topic.trim())}</span>
+                              </li>
+                            ))}
+                          </ul>
+                        </div>
+                      );
+                    }
+                    // Día con técnicas (Día 1): frase de entrada y, por cada
+                    // técnica, su frase y sus zonas, en el orden del original.
+                    const intro: string[] = [];
+                    const groups: { technique: any; lead?: string; zones: string[] }[] = [];
+                    day.topics.forEach((topic: string) => {
+                      const technique = findTechnique(topic);
+                      if (technique) {
+                        groups.push({ technique, zones: [] });
+                      } else if (groups.length === 0) {
+                        intro.push(topic.trim());
+                      } else {
+                        const group = groups[groups.length - 1];
+                        if (group.lead === undefined) group.lead = topic.trim();
+                        else group.zones.push(topic.trim());
+                      }
+                    });
+                    return (
+                      <div
+                        key={dayIdx}
+                        className="border-l-2 border-primary/30 pl-4 space-y-6"
+                      >
+                        <p className="font-semibold text-[#475569]">
+                          {day.title}
+                        </p>
+                        {intro.map((text, idx) => (
+                          <p
+                            key={idx}
+                            className="text-sm text-[#475569] leading-relaxed"
+                          >
+                            {formatText(text)}
+                          </p>
+                        ))}
+                        {groups.map(({ technique, lead, zones }) => {
+                          const Icon = TECHNIQUE_ICONS[technique.icon] || Target;
+                          return (
+                            <div key={technique.id} className="space-y-3">
+                              <h3
+                                id={technique.id}
+                                className="scroll-mt-32 text-lg font-semibold text-[#1F2937] flex items-center gap-2"
+                              >
+                                <Icon className="h-6 w-6 text-primary" />
+                                {technique.heading.replace(/\*\*/g, "")}
+                              </h3>
+                              {lead && (
+                                <p className="text-sm text-[#475569] leading-relaxed">
+                                  {formatText(lead)}
+                                </p>
+                              )}
+                              {zones.length > 0 && (
+                                <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                                  {zones.map((zone, idx) => (
+                                    <li
+                                      key={idx}
+                                      className="flex items-start gap-2 text-sm text-[#475569]"
+                                    >
+                                      <CheckCircle2 className="h-4 w-4 text-primary mt-0.5 flex-shrink-0" />
+                                      <span>{formatText(zone)}</span>
+                                    </li>
+                                  ))}
+                                </ul>
+                              )}
+                            </div>
+                          );
+                        })}
+                      </div>
+                    );
+                  })}
+                </CardContent>
+              </Card>
+            )}
+
+            {/* Temario de un solo bloque: mismo diseño que México, sin repetir
+                el título del bloque; sus párrafos tal cual. */}
+            {(courseDetails as any).structureSingleBlock &&
+              courseDetails.curriculum && (
+                <Card>
+                  <CardHeader>
+                    <h2 className="text-2xl font-semibold leading-none tracking-tight flex items-center gap-2">
+                      <GraduationCap className="h-6 w-6 text-primary" />
+                      {language === "es"
+                        ? "Estructura del curso"
+                        : "Course structure"}
+                    </h2>
+                  </CardHeader>
+                  <CardContent className="space-y-6">
+                    <div className="border-l-2 border-primary/30 pl-4 space-y-6">
+                      <div className="space-y-3">
+                        {courseDetails.curriculum
+                          .flatMap((module: any) => module.topics)
+                          .flatMap((topic: string) => topic.split(/\n\n/))
+                          .map((paragraph: string, idx: number) => (
+                            <p
+                              key={idx}
+                              className="text-sm text-[#475569] leading-relaxed"
+                            >
+                              {formatText(paragraph.trim())}
+                            </p>
+                          ))}
+                      </div>
+                    </div>
+                  </CardContent>
+                </Card>
+              )}
+
             {/* Curriculum */}
-            {courseDetails.curriculum && (
+            {!(courseDetails as any).techniques &&
+              !(courseDetails as any).structureSingleBlock &&
+              courseDetails.curriculum && (
               <Card>
                 <CardHeader>
                   <CardTitle className="flex items-center gap-2">
@@ -590,18 +852,9 @@ export default function ClientPage({ slug }: { slug: string }) {
                   </CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <div className="space-y-3">
-                    {(courseDetails as any).accreditations.map(
-                      (accr: string, idx: number) => (
-                        <div
-                          key={idx}
-                          className="text-sm text-[#475569] whitespace-pre-line"
-                        >
-                          {formatText(accr)}
-                        </div>
-                      ),
-                    )}
-                  </div>
+                  <AccreditationCards
+                    items={(courseDetails as any).accreditations}
+                  />
                 </CardContent>
               </Card>
             )}
@@ -687,6 +940,89 @@ export default function ClientPage({ slug }: { slug: string }) {
                         : "Verified Testimonial"}
                     </span>
                   </div>
+                </CardContent>
+              </Card>
+            )}
+
+            {/* Venue */}
+            {(courseDetails as any).venue && (
+              <Card>
+                <CardHeader>
+                  <h2 className="text-2xl font-semibold leading-none tracking-tight flex items-center gap-2">
+                    <MapPin className="h-6 w-6 text-primary" />
+                    {language === "es" ? "Sede" : "Location"}
+                  </h2>
+                </CardHeader>
+                <CardContent className="space-y-1">
+                  {(courseDetails as any).venueNote && (
+                    <p className="pb-2 text-sm text-[#475569]">
+                      {(courseDetails as any).venueNote}
+                    </p>
+                  )}
+                  <p className="text-sm font-semibold text-[#1F2937]">
+                    {(courseDetails as any).venue.name}
+                  </p>
+                  {(courseDetails as any).venue.address && (
+                    <p className="text-sm text-[#475569]">
+                      {(courseDetails as any).venue.address}
+                    </p>
+                  )}
+                  {(courseDetails as any).venue.city && (
+                    <p className="text-sm text-[#475569]">
+                      {(courseDetails as any).venue.city}
+                    </p>
+                  )}
+                  {(courseDetails as any).venue.address && (
+                    <>
+                      <iframe
+                        src={`https://www.google.com/maps?q=${encodeURIComponent(
+                          (courseDetails as any).venue.address,
+                        )}&output=embed`}
+                        title={language === "es" ? "Mapa de la sede" : "Location map"}
+                        loading="lazy"
+                        referrerPolicy="no-referrer-when-downgrade"
+                        className="!mt-4 block w-full h-[250px] md:h-[300px] rounded-lg border-0"
+                      />
+                      <a
+                        href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
+                          (courseDetails as any).venue.address,
+                        )}`}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="!mt-3 inline-flex items-center gap-2 text-sm font-semibold text-primary underline-offset-4 hover:underline"
+                      >
+                        <Navigation className="h-4 w-4" />
+                        {language === "es" ? "Cómo llegar" : "Get directions"}
+                      </a>
+                    </>
+                  )}
+                </CardContent>
+              </Card>
+            )}
+
+            {/* FAQ */}
+            {(courseDetails as any).faq && (
+              <Card>
+                <CardHeader>
+                  <h2 className="text-2xl font-semibold leading-none tracking-tight flex items-center gap-2">
+                    <MessageCircle className="h-6 w-6 text-primary" />
+                    {language === "es"
+                      ? "Preguntas frecuentes"
+                      : "Frequently asked questions"}
+                  </h2>
+                </CardHeader>
+                <CardContent className="divide-y">
+                  {(courseDetails as any).faq.map((item: any, idx: number) => (
+                    <details key={idx} className="group py-3">
+                      <summary className="flex cursor-pointer list-none items-center justify-between gap-4 text-sm font-semibold text-[#1F2937] [&::-webkit-details-marker]:hidden">
+                        <h3>{item.question}</h3>
+                        <ChevronDown className="h-4 w-4 flex-shrink-0 text-primary transition-transform duration-200 group-open:rotate-180" />
+                      </summary>
+                      <p className="pt-2 text-sm text-[#475569] leading-relaxed">
+                        {item.answer}
+                      </p>
+                    </details>
+                  ))}
                 </CardContent>
               </Card>
             )}

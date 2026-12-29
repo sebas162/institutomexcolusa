@@ -13,11 +13,11 @@ export const academicPrograms = {
       courses: [
         {
           title:
-            "Master Class: Four Techniques in Facial Harmonization, Facial Contouring, and Profiling Botulinum Toxin, Hyaluronic Acid, Biostimulators, and PDO Threads",
+            "Master Class: 3 Techniques in Facial Harmonization, Facial Contouring, and Profiling Botulinum Toxin, Hyaluronic Acid, and Biostimulators",
           description:
             "Learn advanced facial harmonization techniques with professional results.",
           image: "@/assets/img-heros/img-hero-cursos/master-class-usa.webp",
-          slug: "master-class-4-techniques",
+          slug: "master-class-facial-harmonization",
         },
         {
           title:
@@ -44,27 +44,94 @@ export const academicPrograms = {
         },
       ],
       courseDetails: {
-        "master-class-4-techniques": {
+        "master-class-facial-harmonization": {
           title:
-            "Master Class: Four Techniques in Facial Harmonization, Facial Contouring, and Profiling Botulinum Toxin, Hyaluronic Acid, Biostimulators, and PDO Threads",
+            "Master Class: 3 Techniques in Facial Harmonization, Facial Contouring, and Profiling Botulinum Toxin, Hyaluronic Acid, and Biostimulators",
           subtitle: "Advanced Facial Harmonization Training",
           description:
-            "Comprehensive hands-on training in the four essential techniques of modern aesthetic medicine.",
+            "Comprehensive 2-day training in facial harmonization techniques with the highest standards of safety, ethics, and scientific knowledge.",
           heroImage: "@/assets/img-heros/img-hero-cursos/master-class-usa.webp",
           format: "In-person",
           duration: "2-day Theoretical and Practical Demonstrative Course",
           schedule: "9:00 am – 6:00 pm approx.",
-          location: "Los Angeles, CA",
+          location: "Houston, Texas, USA",
           price: "Contact for pricing",
           capacity: "Limited to 12 participants",
           certification: "Yes",
+          seoTitle: "Facial Harmonization Master Class in Houston | Mex-Col-USA",
+          seoDescription:
+            "In-person master class in Houston: botulinum toxin, hyaluronic acid and biostimulators with live demonstration. Diploma from the American Alliance.",
+          seoLine:
+            "2 in-person days in Houston · Live demonstration · Digital support material · Diploma from the American Alliance of Aesthetic Medicine (USA), backed by an American university",
+          techniques: [
+            {
+              id: "toxina-botulinica",
+              icon: "vial",
+              name: "Botulinum toxin",
+              heading: "**Botulinum Toxin**",
+            },
+            {
+              id: "acido-hialuronico",
+              icon: "syringe",
+              name: "Hyaluronic acid",
+              heading: "**Hyaluronic Acid**",
+            },
+            {
+              id: "bioestimuladores",
+              icon: "test-tube",
+              name: "Collagen biostimulators",
+              heading: "**Collagen Bio-Stimulators**",
+            },
+          ],
+          venue: {
+            name: "Instituto Mex-Col-USA, Houston campus",
+            city: "Houston, Texas, USA",
+            address: "1250 West Sam Houston Parkway South, Suite 240, Houston, TX 77042",
+            postalAddress: {
+              streetAddress: "1250 West Sam Houston Parkway South, Suite 240",
+              addressLocality: "Houston",
+              addressRegion: "TX",
+              postalCode: "77042",
+              addressCountry: "US",
+            },
+          },
+          faq: [
+            {
+              question: "Does the course include practice on real patients?",
+              answer: "No. In the United States the practice is demonstrative: the medical director performs each technique live and participants observe, due to regulations and licensing.",
+            },
+            {
+              question: "Who can take the course?",
+              answer: "It is designed for physicians. Professionals who have a supervising physician may also attend.",
+            },
+            {
+              question: "What does the course include?",
+              answer: "Digital support material, botulinum toxin and hyaluronic acid application videos, and a photographic record of the course.",
+            },
+            {
+              question: "What certificate do I receive?",
+              answer: "A Certificate of Attendance and Participation from the institute and a diploma from the American Alliance of Aesthetic Medicine (USA), backed by an American university, upon passing the exam with at least 80%.",
+            },
+            {
+              question: "How long is it and where is it held?",
+              answer: "2 in-person days in Houston, Texas, approx. 9:00 am to 6:00 pm.",
+            },
+            {
+              question: "When is the next date?",
+              answer: "We open groups with limited spots. Message us on WhatsApp to learn the next date.",
+            },
+          ],
           targetAudience: {
             title: "Course Directed For:",
-            highlighted:
-              "Physicians, dentists, nurses, medical assistants, phlebotomists, cosmetologists and/or aestheticians",
+            highlighted: "Physicians",
             description:
-              "We train the professionals who care for the beauty and health of the world\n\nPhysicians, dentists, nurses, medical assistants, phlebotomists, cosmetologists, and/or estheticians under medical supervision are welcome to train with us.\n\nWe also welcome associate medical observers, international injectors, and medical spa owners seeking the knowledge necessary to supervise and guide their teams responsibly.\n\nWorldwide, numerous complications have arisen in aesthetic medicine treatments, often due to unqualified personnel or insufficient training.\n\nAt **INSTITUTO MEX-COL-USA**, we are committed to changing this reality.\nWe train professionals with solid ethical and scientific values so that every aesthetic procedure is performed under the highest standards of safety, knowledge, and responsibility.\n\nOur goal is clear: every specialist trained with us becomes a guardian of their patients' health, safety, and well-being.",
+              "**We train the professionals who care for the beauty and health of the world.** Professionals who have a supervising physician may also attend.\n\nInternational physicians, dentists, nurses, medical assistants, phlebotomists, cosmetologists and/or estheticians under medical supervision are welcome to train with us. We also open our doors to associate medical observers, international injectors and medical spa owners seeking the knowledge necessary to supervise and guide their teams responsibly.\n\nWorldwide, numerous complications have arisen in aesthetic medicine treatments, many of them caused by unqualified personnel or personnel without adequate training.\n\nAt **INSTITUTO MEX-COL-USA** we are committed to changing this reality. We train prepared professionals, with solid ethical and scientific values, so that every aesthetic procedure is performed under the highest standards of safety, knowledge and responsibility.\n\nOur goal is clear: that every specialist trained with us becomes a guardian of the health, safety and well-being of their patients.",
           },
+          // Regulatory notice in a box, below Course Directed For.
+          regulatoryNotice: [
+              "These procedures may only be performed by physicians. It is therefore the professional's responsibility to consult the relevant authorities, before and after taking the course, about the regulations that apply to their profession and to their practice in a medical office or facility. These authorities will determine the necessary requirements, such as holding a completed degree or having a supervising physician, as applicable.",
+              "These requirements will not be requested by the institution for participation in the course; compliance with them is the sole responsibility of the participating professional.",
+          ],
           curriculum: [
             {
               title: "Day 1 – Theoretical Explanation",
@@ -82,13 +149,6 @@ export const academicPrograms = {
                 "Glabella (frown lines)",
                 "Eye contour",
                 "Bunny lines\n",
-                "**PDO Threads (Smooth or Mono)**",
-                "Apply rejuvenation protocols with **immediate lifting effect** in:",
-                "Jawline",
-                "Double chin",
-                "Abdomen",
-                "Glutes",
-                "Other body areas\n",
                 "**Collagen Bio-Stimulators**",
                 "Learn about the main bio-stimulators available in the market and their application in:",
                 "Arms",
@@ -102,7 +162,7 @@ export const academicPrograms = {
             {
               title: "Day 2 – Demonstrative Practice",
               topics: [
-                "Demonstrative practice. **(Due to student regulations and licensing requirements, direct patient practice will not be possible. The activity will be conducted solely as a demonstration by the instructor).**",
+                "Demonstrative practice. **(Due to student regulations and licensing requirements, direct patient practice will not be possible. The activity will be conducted solely as a demonstration by the medical director).**",
                 "Delivery of Certificates of Participation issued by **Instituto Mex-Col-USA**.",
                 "Photographic record as course documentation.",
                 "Final exam (a minimum score of **80%** is required to pass).",
@@ -118,13 +178,12 @@ export const academicPrograms = {
             "Patient evaluation guides",
             "Other complementary resources",
             "\n**Exclusive Audiovisual Content:**",
-            "**Botulinum toxin (Botox®)** application videos: marking, techniques for male and female patients, and dosing",
+            "**Botulinum toxin** application videos: marking, techniques for male and female patients, and dosing",
             "**Hyaluronic acid** application videos: lips, under-eye area, and other facial areas",
-            "**PDO thread** application videos",
             "✨ *All materials will be sent to students upon course completion*",
           ],
           accreditations: [
-            "**Accreditations and Institutional Support:**\n\nThe courses and professional updates we provide, as part of continuing education, are registered with the **Secretariat of Labor and Social Welfare (Mexico)**.\nUpon completion of the practical training, participants will undergo an assessment of knowledge, skills, and competencies. A minimum score is required to receive the certificate, which will be issued after **INSTITUTO MEX-COL-USA** evaluates and confirms that each participant passed with at least **80%**.\n\n**Certificate of Attendance and Participation:** Issued by **INSTITUTO MEX-COL-USA**, certifying active participation and completion of the theoretical-practical course modules, providing academic and professional endorsement.\n\n**Diploma:** INSTITUTO MEX-COL-USA, in partnership with the American Alliance of Aesthetic Medicine, a registered continuing education provider, and in order to support and formalize your training, will award you a certificate issued by the American Alliance of Aesthetic Medicine of the United States, which is backed by an American university, an institution that adds greater value, prestige and credibility to your professional career.",
+            "**Accreditations and Institutional Support:**\n\nAt the end of your training, you will take a knowledge and skills assessment. A minimum score of **80%** is required to obtain certification.\n\n• **Certificate of Attendance and Participation:**\nIssued by **INSTITUTO MEX-COL-USA**, certifying active participation and completion of the theoretical and demonstrative modules.\n\n• **Diploma:**\nINSTITUTO MEX-COL-USA, in partnership with the American Alliance of Aesthetic Medicine, a registered continuing education provider, and in order to support and formalize your training, will award you a certificate issued by the American Alliance of Aesthetic Medicine of the United States, which is backed by an American university, an institution that adds greater value, prestige and credibility to your professional career.",
           ],
           productQuality: {
             title: "Quality Products and Guaranteed Safety Standards",
@@ -146,12 +205,73 @@ export const academicPrograms = {
             "Comprehensive training in intravenous therapy and chelation therapy techniques.",
           heroImage: "@/assets/img-heros/img-hero-cursos/suero-usa.webp",
           format: "Online",
-          duration: "2 days",
+          duration: "2 days, theoretical-practical",
           schedule: "9:00 AM – 6:00 PM (approx.)",
-          location: "Los Angeles, CA",
+          location: "Online",
           price: "Contact for pricing",
           capacity: "Limited to 10 participants",
           certification: "Yes",
+          seoTitle: "Online IV Therapy Course for US Physicians | Mex-Col-USA",
+          seoDescription:
+            "Live online course in IV therapy, chelation and regenerative medicine for physicians in the United States: stem cells, exosomes and placenta. 2 days.",
+          seoLine:
+            "2-day live online course · For medical professionals in the United States · Diploma from the American Alliance of Aesthetic Medicine of the United States, backed by an American university",
+          // Online course: JSON-LD with courseMode "Online" and no location.
+          courseMode: "Online",
+          // Each technique points to a curriculum day by its exact title.
+          techniques: [
+            {
+              id: "sueroterapia",
+              icon: "droplets",
+              name: "Intravenous therapy",
+              heading: "**Day 1 – Serum Therapy:**",
+            },
+            {
+              id: "medicina-regenerativa",
+              icon: "dna",
+              name: "Regenerative medicine",
+              heading: "**Day 2 – Regenerative Medicine:**",
+            },
+          ],
+          venueNote: "This course is 100% online. These are the institute's offices in Houston.",
+          venue: {
+            name: "Instituto Mex-Col-USA, Houston campus",
+            city: "Houston, Texas, USA",
+            address: "1250 West Sam Houston Parkway South, Suite 240, Houston, TX 77042",
+            postalAddress: {
+              streetAddress: "1250 West Sam Houston Parkway South, Suite 240",
+              addressLocality: "Houston",
+              addressRegion: "TX",
+              postalCode: "77042",
+              addressCountry: "US",
+            },
+          },
+          faq: [
+            {
+              question: "Is the course online?",
+              answer: "Yes. It is a 2-day live online course, from 9:00 AM to 6:00 PM approx.",
+            },
+            {
+              question: "Who can take the course?",
+              answer: "It is intended for medical professionals.",
+            },
+            {
+              question: "What topics are covered?",
+              answer: "Day 1 covers intravenous therapy: neurostimulation, cellular oxygenation, immune system, metabolism and heavy metal removal. Day 2 covers regenerative medicine: mesenchymal stem cells, exosomes, placenta implants and basic chelation.",
+            },
+            {
+              question: "What does the course include?",
+              answer: "Reference and study material.",
+            },
+            {
+              question: "What certificate do I receive?",
+              answer: "Certificate of Attendance and Participation from the institute and a diploma from the American Alliance of Aesthetic Medicine of the United States, backed by an American university, upon passing the evaluation with a minimum of 80%.",
+            },
+            {
+              question: "When is the next date?",
+              answer: "We open groups with limited spots. Message us on WhatsApp to find out the next date.",
+            },
+          ],
           targetAudience: {
             title: "Course Directed For:",
             highlighted: "Medical Professionals",
@@ -174,10 +294,10 @@ export const academicPrograms = {
           ],
           includes: [
             "Reference and study material",
-            "Live demonstrative practice",
+            "Demonstrative practice on video",
           ],
           accreditations: [
-            "**Accreditations and Institutional Support:**\n\nThe courses and updates we offer, as part of continuing education, are registered with the **Secretariat of Labor and Social Welfare (STPS)** in Mexico.\nUpon completion of the practical training, participants will undergo an evaluation of knowledge, skills, and competencies. Passing requires a minimum score of **80%**, after which **INSTITUTO MEX-COL-USA** will issue the certificate confirming that each participant has successfully completed and passed the evaluation. \n\n**Certificate of Attendance and Participation:** Issued by **INSTITUTO MEX-COL-USA**, certifying active participation and completion of the course’s theoretical and practical modules, providing academic and formative support.\n\n**Diploma:** INSTITUTO MEX-COL-USA, in partnership with the American Alliance of Aesthetic Medicine, a registered continuing education provider, and in order to support and formalize your training, will award you a certificate issued by the American Alliance of Aesthetic Medicine of the United States, which is backed by an American university, an institution that adds greater value, prestige and credibility to your professional career.",
+            "**Accreditations and Institutional Support:**\n\nUpon completion of the practical training, participants will undergo an evaluation of knowledge, skills, and competencies. Passing requires a minimum score of **80%**, after which **INSTITUTO MEX-COL-USA** will issue the certificate confirming that each participant has successfully completed and passed the evaluation. \n\n**Certificate of Attendance and Participation:** Issued by **INSTITUTO MEX-COL-USA**, certifying active participation and completion of the course’s theoretical and practical modules, providing academic and formative support.\n\n**Diploma:** INSTITUTO MEX-COL-USA, in partnership with the American Alliance of Aesthetic Medicine, a registered continuing education provider, and in order to support and formalize your training, will award you a certificate issued by the American Alliance of Aesthetic Medicine of the United States, which is backed by an American university, an institution that adds greater value, prestige and credibility to your professional career.",
           ],
           productQuality: {
             title: "Quality Products and Guaranteed Safety",
@@ -199,6 +319,41 @@ export const academicPrograms = {
           price: "Contact for pricing",
           capacity: "Limited enrollment",
           certification: "Yes",
+          seoTitle: "Online 3-Point Mini Lifting Course in the US | Mex-Col-USA",
+          seoDescription:
+            "2-day live online course for physicians in the United States: minimally invasive 3-Point Mini Lifting facial rejuvenation technique.",
+          seoLine:
+            "2-day live online course · Video demonstration of the technique · For plastic surgeons and specialist physicians · Diploma from the American Alliance of Aesthetic Medicine of the United States, backed by an American university",
+          // Online course: JSON-LD with courseMode "Online" and no location.
+          courseMode: "Online",
+          // Single-block curriculum: its paragraphs without repeating the title.
+          structureSingleBlock: true,
+          faq: [
+            {
+              question: "Is the course online?",
+              answer: "Yes. It is a 2-day live online course, from 9:00 AM to 7:00 PM approx. The technique is demonstrated on video.",
+            },
+            {
+              question: "Who can take the course?",
+              answer: "It is intended for plastic surgeons. It is also suitable for specialist physicians who have a plastic surgeon at their clinic.",
+            },
+            {
+              question: "What topics are covered?",
+              answer: "History of facial rejuvenation techniques, facial anatomy, current rhytidoplasty techniques and their drawbacks, patient assessment and selection, applied surgical technique and clinical cases.",
+            },
+            {
+              question: "What does the course include?",
+              answer: "Reference and study material, and a practice video.",
+            },
+            {
+              question: "What certificate do I receive?",
+              answer: "Certificate of Attendance and Participation from the institute and a diploma from the American Alliance of Aesthetic Medicine of the United States, backed by an American university, upon passing the evaluation with a minimum of 80%.",
+            },
+            {
+              question: "When is the next date?",
+              answer: "We open groups with limited spots. Message us on WhatsApp to find out the next date.",
+            },
+          ],
           targetAudience: {
             title: "Course Directed For:",
             highlighted: "Plastic Surgeon",
@@ -220,10 +375,9 @@ export const academicPrograms = {
           includes: [
             "Reference and study materials",
             "Practice video",
-            "Practice supplies and materials",
           ],
           accreditations: [
-            "Upon completing the training, participants will undergo an assessment of their knowledge, skills, and competency, which must meet a minimum passing score to receive certification. Certificates are issued once **INSTITUTO MEX-COL-USA** has evaluated and confirmed that each participant passed the assessment, with a minimum required score of **80%**.\n\n**Certificate of Attendance and Participation:** Issued by **INSTITUTO MEX-COL-USA**, certifying active participation and completion of the course's theoretical and practical modules, providing academic and professional recognition.\n\n**Diploma:** INSTITUTO MEX-COL-USA, in partnership with the American Alliance of Aesthetic Medicine, a registered continuing education provider, and in order to support and formalize your training, will award you a certificate issued by the American Alliance of Aesthetic Medicine of the United States, which is backed by an American university, an institution that adds greater value, prestige and credibility to your professional career.",
+            "Upon completing the online demonstrative training, participants will undergo an assessment of their knowledge, skills, and competency, which must meet a minimum passing score to receive certification. Certificates are issued once **INSTITUTO MEX-COL-USA** has evaluated and confirmed that each participant passed the assessment, with a minimum required score of **80%**.\n\n**Certificate of Attendance and Participation:** Issued by **INSTITUTO MEX-COL-USA**, certifying active participation and completion of the course's theoretical and practical modules, providing academic and professional recognition.\n\n**Diploma:** INSTITUTO MEX-COL-USA, in partnership with the American Alliance of Aesthetic Medicine, a registered continuing education provider, and in order to support and formalize your training, will award you a certificate issued by the American Alliance of Aesthetic Medicine of the United States, which is backed by an American university, an institution that adds greater value, prestige and credibility to your professional career.",
           ],
         },
         "phlebotomy-course": {
@@ -235,11 +389,66 @@ export const academicPrograms = {
           format: "In-person",
           duration: "2 days Theoretical and Practical",
           schedule: "9:00 am – 5:00 pm approx.",
-          location: "Los Angeles, CA",
+          location: "Houston, Texas, USA",
           price: "Contact for pricing",
           capacity: "Limited enrollment",
           certification: "Yes",
           idCard: "Yes",
+          seoTitle: "Spanish Phlebotomy Course in Houston | Mex-Col-USA",
+          seoDescription:
+            "Phlebotomy course in Spanish in Houston for healthcare professionals: 2 days of theory and practice, technician certificate and 2-year national ID Card.",
+          seoLine:
+            "2 in-person days in Houston · Course taught in Spanish · Theory and practice · Phlebotomy Technician Certificate · ID Card valid for 2 years nationwide",
+          // Language the course is taught in (JSON-LD inLanguage).
+          inLanguage: "es",
+          // Single-block curriculum: its paragraphs without repeating the title.
+          structureSingleBlock: true,
+          venue: {
+            name: "Instituto Mex-Col-USA, Houston campus",
+            city: "Houston, Texas, USA",
+            address: "1250 West Sam Houston Parkway South, Suite 240, Houston, TX 77042",
+            postalAddress: {
+              streetAddress: "1250 West Sam Houston Parkway South, Suite 240",
+              addressLocality: "Houston",
+              addressRegion: "TX",
+              postalCode: "77042",
+              addressCountry: "US",
+            },
+          },
+          faq: [
+            {
+              question: "Who is the course for?",
+              answer: "For healthcare professionals and students: nurses, doctors, laboratory technicians, medical assistants, paramedics and health sciences students. No prior phlebotomy experience is required.",
+            },
+            {
+              question: "What language is it taught in?",
+              answer: "In Spanish.",
+            },
+            {
+              question: "What certification do I receive?",
+              answer: "A triple certification: Phlebotomy Technician Certificate, ID Card valid for 2 years nationwide and Certificate of Attendance and Participation from Instituto Mex-Col-USA.",
+            },
+            {
+              question: "What does the course include?",
+              answer: "Physical copy of the presentation, phlebotomy technician certificate, ID Card valid for 2 years nationwide and personalized practice.",
+            },
+            {
+              question: "How long is it and where is it held?",
+              answer: "2 in-person days, theory and practice, from 9:00 am to 5:00 pm approx., in Houston, Texas.",
+            },
+            {
+              question: "What is the practice like?",
+              answer: "Practice is done first on synthetic models and then among the students themselves, under supervision.",
+            },
+            {
+              question: "Is there an exam?",
+              answer: "Yes. At the end of the course there is an evaluation exam, which is required to obtain the certificate.",
+            },
+            {
+              question: "When is the next date?",
+              answer: "We open groups with limited spots. Message us on WhatsApp to find out the next date.",
+            },
+          ],
           targetAudience: {
             title: "Course Directed For:",
             highlighted: "Healthcare professionals",
@@ -265,7 +474,7 @@ export const academicPrograms = {
             "Personalized practice",
           ],
           accreditations: [
-            "**Accreditations and Institutional Support:**\n\nUpon successful completion of the **Phlebotomy Course**, participants receive **triple certification**, supporting their professional training and allowing them to work with recognized credentials at a national level within the United States.\n\n•   **Phlebotomy Technician Certificate:** \nConfirms the theoretical and practical competencies acquired during the program, certifying that the participant is qualified to perform blood collection procedures professionally and safely.\n\n•   **ID Card valid for 2 years nationwide:** \nOfficial identification that certifies the graduate as a certified phlebotomy technician, recognized throughout the United States and commonly required by medical institutions, clinics, and laboratories.\n\n•   **Certificate of Attendance and Participation:** \nIssued by **INSTITUTO MEX-COL-USA**, certifying active participation and completion of the course's theoretical and\n    practical modules, providing academic and formative support.\n\nThis combination of documents provides graduates with **solid and recognized training**, opening opportunities to **work in hospitals, clinics, laboratories, and healthcare centers throughout the United States**, with the confidence and institutional backing of an organization committed to professional excellence.",
+            "**Accreditations and Institutional Support:**\n\nUpon successful completion of the **Phlebotomy Course**, participants receive **triple certification**, supporting their professional training and allowing them to work with recognized credentials at a national level within the United States.\n\n•   **Phlebotomy Technician Certificate:** \nConfirms the theoretical and practical competencies acquired during the program, certifying that the participant is qualified to perform blood collection procedures professionally and safely.\n\n•   **ID Card valid for 2 years nationwide:** \nOfficial identification that certifies the graduate as a certified phlebotomy technician, recognized throughout the United States and commonly required by medical institutions, clinics, and laboratories.\n\n•   **Certificate of Attendance and Participation:** \nIssued by **INSTITUTO MEX-COL-USA**, certifying active participation and completion of the course's theoretical and practical modules, providing academic and formative support.\n\nThis combination of documents provides graduates with **solid and recognized training**, opening opportunities to **work in hospitals, clinics, laboratories, and healthcare centers throughout the United States**, with the confidence and institutional backing of an organization committed to professional excellence.",
           ],
         },
       },
@@ -274,7 +483,7 @@ export const academicPrograms = {
       courses: [
         {
           title:
-            "Facial Modeling, Profiling, and Harmonization with Botulinum Toxin, Hyaluronic Acid, Biostimulators, and PDO Threads",
+            "Facial Modeling, Profiling, and Harmonization with Botulinum Toxin, Hyaluronic Acid, and Biostimulators",
           description:
             "Learn advanced facial harmonization techniques for natural, precise results.",
           image: "@/assets/img-heros/img-hero-cursos/master-class-mx.webp",
@@ -300,23 +509,92 @@ export const academicPrograms = {
       courseDetails: {
         "facial-harmonization-course": {
           title:
-            "Facial Modeling, Profiling, and Harmonization with Botulinum Toxin, Hyaluronic Acid, Biostimulators, and PDO Threads",
+            "Facial Modeling, Profiling, and Harmonization with Botulinum Toxin, Hyaluronic Acid, and Biostimulators",
           subtitle: "Advanced Aesthetic Medicine Training",
           description:
             "Comprehensive training in facial harmonization techniques with the highest standards of safety, ethics, and scientific knowledge.",
           heroImage: "@/assets/img-heros/img-hero-cursos/master-class-MX.png",
           format: "In-person",
-          duration: "2 theoretical days and 2 practical days",
+          duration: "3 days, theoretical-practical",
           schedule: "9:00 am - 7:00 pm Approx",
           location: "Mexico City, Mexico",
           price: "Contact for pricing",
           capacity: "Limited enrollment",
           certification: "Yes",
+          seoTitle: "Facial Harmonization Course in Mexico City | Mex-Col-USA",
+          seoDescription:
+            "Learn botulinum toxin, hyaluronic acid and biostimulators with hands-on practice on real patients in Mexico City. In-person course for physicians.",
+          seoLine:
+            "3 in-person days in Mexico City · Hands-on practice with real patients · Products included · STPS curricular-value certificate · Certificate from the American Alliance of Aesthetic Medicine (USA), backed by an American university",
+          techniques: [
+            {
+              id: "toxina-botulinica",
+              icon: "vial",
+              name: "Botulinum toxin",
+              lead: "Learn to relax facial muscles to prevent and treat expression lines in:",
+              zones: ["Forehead", "Glabella", "Crow's feet", "Bunny lines"],
+            },
+            {
+              id: "acido-hialuronico",
+              icon: "syringe",
+              name: "Hyaluronic acid",
+              lead: "Master modeling techniques for:",
+              zones: ["Non-surgical rhinoplasty", "Cheeks", "Nasolabial folds", "Lips"],
+            },
+            {
+              id: "bioestimuladores",
+              icon: "test-tube",
+              name: "Collagen biostimulators",
+              lead: "Discover the main biostimulators available on the market and their application for:",
+              zones: ["Arms", "Abdomen", "Legs", "Buttocks", "Neck", "Face and more"],
+            },
+          ],
+          structureIntro:
+            "Gain comprehensive knowledge about **protocols, indications, contraindications, and management of adverse events** in each of the most innovative aesthetic medicine techniques:",
+          structureNote:
+            "Practical applications will be determined based on each participant's **professional profile, training, and scope of practice**.",
+          venue: {
+            name: "Instituto Mex-Col-USA, Mexico City campus",
+            city: "Mexico City, Mexico",
+            address: "Av. Insurgentes Sur 546-piso 7, Roma Sur, Cuauhtémoc, 06760, CDMX",
+            postalAddress: {
+              streetAddress: "Av. Insurgentes Sur 546-piso 7, Roma Sur, Cuauhtémoc",
+              addressLocality: "Ciudad de México",
+              postalCode: "06760",
+              addressCountry: "MX",
+            },
+          },
+          faq: [
+            {
+              question: "Does the course include botulinum toxin practice on real patients?",
+              answer: "Yes. Botulinum toxin, hyaluronic acid and biostimulators are practiced on real patients during the course.",
+            },
+            {
+              question: "Who can take the course?",
+              answer: "It is designed for physicians. Hands-on procedures are assigned according to each participant's professional profile and scope of practice.",
+            },
+            {
+              question: "Are products included?",
+              answer: "Yes. Each participant has the product included to work with their model.",
+            },
+            {
+              question: "What certificate do I receive?",
+              answer: "A Certificate of Attendance and Participation from the institute, a Certificate with Curricular Value registered with Mexico's STPS (valid for Mexican nationals) and a diploma from the American Alliance of Aesthetic Medicine (USA), backed by an American university, upon passing the exam with at least 80%.",
+            },
+            {
+              question: "How long is it and where is it held?",
+              answer: "3 in-person days in Mexico City, approx. 9:00 am to 7:00 pm.",
+            },
+            {
+              question: "When is the next date?",
+              answer: "We open groups with limited spots. Message us on WhatsApp to learn the next date.",
+            },
+          ],
           targetAudience: {
             title: "Course Designed For:",
             highlighted: "Specialist Physicians",
             description:
-              "Worldwide, numerous complications have arisen in aesthetic medicine treatments, many of them caused by procedures performed by **unqualified or improperly trained personnel**.\n\nAt **INSTITUTO MEX-COL-USA**, we take seriously our responsibility to help ensure this kind of negligence doesn't happen anywhere in the world.\n\nFor this reason, we are **committed to training and educating medical professionals and dentists** across their various specialties, ensuring that every treatment is carried out under the **highest standards of safety, ethics, and scientific knowledge**.\n\nOur goal is clear: **to train specialists who are prepared to safeguard the health, safety, and well-being of patients in every aesthetic procedure**.",
+              "Worldwide, numerous complications have arisen in aesthetic medicine treatments, many of them caused by procedures performed by **unqualified or improperly trained personnel**.\n\nAt **INSTITUTO MEX-COL-USA**, we take seriously our responsibility to help ensure this kind of negligence doesn't happen anywhere in the world.\n\nFor this reason, we are **committed to training and educating medical professionals** across their various specialties, ensuring that every treatment is carried out under the **highest standards of safety, ethics, and scientific knowledge**.\n\nOur goal is clear: **to train specialists who are prepared to safeguard the health, safety, and well-being of patients in every aesthetic procedure**.",
           },
 
           curriculum: [
@@ -336,13 +614,6 @@ export const academicPrograms = {
                 "Glabella",
                 "Crow’s feet",
                 "Bunny lines\n",
-                "**PDO threads (Smooth or Mono)**",
-                "Apply rejuvenation protocols with immediate lifting effect for:",
-                "Jawline contour",
-                "Double chin",
-                "Abdomen",
-                "Buttocks",
-                "Other body areas\n",
                 "**Collagen biostimulators**",
                 "Discover the main biostimulators available on the market and their application for:",
                 "Arms",
@@ -356,10 +627,9 @@ export const academicPrograms = {
             },
           ],
           includes: [
-            "Juvederm-Allergan Hyaluronic Acid (FDA, INVIMA, COFEPRIS certified)",
-            "Botox-Allergan Botulinum Toxin (FDA, INVIMA, COFEPRIS certified)",
-            "PDO Threads (Smooth or Mono) with international certifications",
-            "Collagen biostimulators Harmonyca or Radiesse (international certifications)",
+            "Hyaluronic acid (FDA, INVIMA, COFEPRIS certified)",
+            "Botulinum toxin (FDA, INVIMA, COFEPRIS certified)",
+            "Collagen biostimulator (international certifications)",
             "Complete educational materials",
             "International certificate upon completion",
             "Hands-on practice with real patients",
@@ -380,10 +650,9 @@ export const academicPrograms = {
             ],
             includedProducts: [
               "Included products for hands-on training:",
-              "Hyaluronic Acid: Juvederm (Allergan)",
-              "Botulinum Toxin: Botox (Allergan)",
-              "PDO Threads: Smooth or Mono",
-              "Biostimulator: Harmonyca or Radiesse",
+              "Hyaluronic Acid",
+              "Botulinum Toxin",
+              "Biostimulator",
             ],
           },
           testimonial: {
@@ -400,12 +669,72 @@ export const academicPrograms = {
             "Master chelation and regenerative medicine fundamentals applied to aesthetic treatments.",
           heroImage: "@/assets/img-heros/img-hero-cursos/suero-MX.png",
           format: "Online",
-          duration: "2 days",
+          duration: "2 days online",
           schedule: "9:00 AM – 6:00 PM (approx.)",
           location: "Mexico City, Mexico",
           price: "Contact for pricing",
           capacity: "Limited enrollment",
           certification: "Yes",
+          seoTitle: "Online IV Therapy and Regenerative Medicine | Mex-Col-USA",
+          seoDescription:
+            "Live online course in IV therapy, chelation and regenerative medicine for physicians: stem cells, exosomes and placenta implants. 2 days, STPS certificate.",
+          seoLine:
+            "2-day live online course · For medical professionals · STPS curricular-value certificate (Mexico) · Diploma from the American Alliance of Aesthetic Medicine of the United States",
+          // Online course: JSON-LD with courseMode "Online" and no location.
+          courseMode: "Online",
+          // Each technique points to a curriculum day by its exact title.
+          techniques: [
+            {
+              id: "sueroterapia",
+              icon: "droplets",
+              name: "Intravenous therapy",
+              heading: "Day 1 – Intravenous Therapy",
+            },
+            {
+              id: "medicina-regenerativa",
+              icon: "dna",
+              name: "Regenerative medicine",
+              heading: "Day 2 – Regenerative Medicine",
+            },
+          ],
+          venueNote: "This course is 100% online. These are the institute's offices.",
+          venue: {
+            name: "Instituto Mex-Col-USA, Mexico City campus",
+            city: "Mexico City, Mexico",
+            address: "Av. Insurgentes Sur 546-piso 7, Roma Sur, Cuauhtémoc, 06760, CDMX",
+            postalAddress: {
+              streetAddress: "Av. Insurgentes Sur 546-piso 7, Roma Sur, Cuauhtémoc",
+              addressLocality: "Ciudad de México",
+              postalCode: "06760",
+              addressCountry: "MX",
+            },
+          },
+          faq: [
+            {
+              question: "Is the course online?",
+              answer: "Yes. It is a 2-day live online course, from 9:00 AM to 6:00 PM approx. (Mexico City time).",
+            },
+            {
+              question: "Who can take the course?",
+              answer: "It is intended for medical professionals.",
+            },
+            {
+              question: "What topics are covered?",
+              answer: "Day 1 covers intravenous therapy: neurostimulation, cellular oxygenation, immune system, metabolism and heavy metal removal. Day 2 covers regenerative medicine: mesenchymal stem cells, exosomes, placenta implants and basic chelation.",
+            },
+            {
+              question: "What does the course include?",
+              answer: "Digital support material.",
+            },
+            {
+              question: "What certificate do I receive?",
+              answer: "Certificate of Attendance and Participation from the institute, a curricular-value certificate registered with the STPS (Mexico; valid only for Mexican nationals) and a diploma from the American Alliance of Aesthetic Medicine of the United States, upon passing the evaluation with a minimum of 80%.",
+            },
+            {
+              question: "When is the next date?",
+              answer: "We open groups with limited spots. Message us on WhatsApp to find out the next date.",
+            },
+          ],
           targetAudience: {
             title: "Course Directed For:",
             highlighted: "Medical Professionals",
@@ -428,17 +757,12 @@ export const academicPrograms = {
           ],
           includes: ["Includes digital support materials"],
           accreditations: [
-            "**Accreditations and Institutional Support:**\n\nAll continuing education courses and updates provided by our institution are registered with the Secretariat of Labor and Social Welfare (STPS) in Mexico. At the end of the practical training component, participants must complete a knowledge, skills, and competency assessment. Certification is subject to achieving the minimum required score of **80%**, after **INSTITUTO MEX-COL-USA** has evaluated and officially reported that the assessment was successfully approved by each participant.\n\n• **Certificate of Attendance and Participation:**\nIssued by **INSTITUTO MEX-COL-USA**, certifying active participation and successful completion of the theoretical and practical modules of the course, providing formal academic and professional support.\n\n• **Certificate with Curricular Value:**\nIssued and registered with the **Secretariat of Labor and Social Welfare (STPS)**, accrediting the participant's training as formal and recognized continuing education in Mexico. (Valid only for Mexican nationals).\n\n• **Diploma:**\nINSTITUTO MEX-COL-USA, in partnership with the American Alliance of Aesthetic Medicine, a registered continuing education provider, and in order to support and formalize your training, will award you a certificate issued by the American Alliance of Aesthetic Medicine of the United States, which is backed by an American university, an institution that adds greater value, prestige and credibility to your professional career.",
+            "**Accreditations and Institutional Support:**\n\nAll continuing education courses and updates provided by our institution are registered with the Secretariat of Labor and Social Welfare (STPS) in Mexico. At the end of the practical training component, participants must complete a knowledge, skills, and competency assessment. Certification is subject to achieving the minimum required score of **80%**, after **INSTITUTO MEX-COL-USA** has evaluated and officially reported that the assessment was successfully approved by each participant.\n\n• **Certificate of Attendance and Participation:**\nIssued by **INSTITUTO MEX-COL-USA**, certifying active participation and successful completion of the theoretical and practical modules of the course, providing formal academic and professional support.\n\n• **Certificate with Curricular Value:**\nIssued and registered with the **Secretariat of Labor and Social Welfare (STPS)**, accrediting the participant's training as formal and recognized continuing education in Mexico. (Valid only for Mexican nationals).\n\n• **Diploma:**\nINSTITUTO MEX-COL-USA, in partnership with the American Alliance of Aesthetic Medicine, a registered continuing education provider, and in order to support and formalize your training, will award you a certificate issued by the American Alliance of Aesthetic Medicine of the United States, which adds greater value, prestige and credibility to your professional career.",
           ],
           productQuality: {
             title: "Products of Guaranteed Quality and Safety:",
             description:
               "**INSTITUTO MEX-COL-USA** recommends laboratories that **stand behind the quality and reliability of their products**, ensuring quality in every treatment performed and sharing information about these suppliers as part of our courses.\n\nIt's important to note that **we do not sell products at our facilities or promote specific brands**, since the decision to purchase must be **made freely and responsibly by each student**. Each participant is responsible for verifying who they buy from, as well as checking permits, registrations, local regulations, and any other applicable legal requirements in their city or country before purchasing any product.",
-            includedProducts: [
-              "Included products for hands-on training:",
-              "Products used in Intravenous Therapy",
-              "Placenta implant",
-            ],
           },
         },
         "mini-lifting-techniques": {
@@ -455,6 +779,41 @@ export const academicPrograms = {
           price: "Contact for pricing",
           capacity: "Limited enrollment",
           certification: "Yes",
+          seoTitle: "Online 3-Point Mini Lifting Course in Mexico | Mex-Col-USA",
+          seoDescription:
+            "2-day live online course for physicians in Mexico: minimally invasive 3-Point Mini Lifting facial rejuvenation technique.",
+          seoLine:
+            "2-day live online course · Video demonstration of the technique · For plastic surgeons and specialist physicians · Diploma from the American Alliance of Aesthetic Medicine of the United States, backed by an American university",
+          // Online course: JSON-LD with courseMode "Online" and no location.
+          courseMode: "Online",
+          // Single-block curriculum: its paragraphs without repeating the title.
+          structureSingleBlock: true,
+          faq: [
+            {
+              question: "Is the course online?",
+              answer: "Yes. It is a 2-day live online course, from 9:00 AM to 7:00 PM approx. The technique is demonstrated on video.",
+            },
+            {
+              question: "Who can take the course?",
+              answer: "It is intended for plastic surgeons. It is also suitable for specialist physicians who have a plastic surgeon at their clinic.",
+            },
+            {
+              question: "What topics are covered?",
+              answer: "History of facial rejuvenation techniques, facial anatomy, current rhytidoplasty techniques and their drawbacks, patient assessment and selection, applied surgical technique and clinical cases.",
+            },
+            {
+              question: "What does the course include?",
+              answer: "Reference and study material, and a practice video.",
+            },
+            {
+              question: "What certificate do I receive?",
+              answer: "Certificate of Attendance and Participation from the institute and a diploma from the American Alliance of Aesthetic Medicine of the United States, backed by an American university, upon passing the evaluation with a minimum of 80%.",
+            },
+            {
+              question: "When is the next date?",
+              answer: "We open groups with limited spots. Message us on WhatsApp to find out the next date.",
+            },
+          ],
           targetAudience: {
             title: "Course Directed For:",
             highlighted: "Plastic Surgeon",
@@ -476,10 +835,9 @@ export const academicPrograms = {
           includes: [
             "Reference and study materials",
             "Practice video",
-            "Practice supplies and materials",
           ],
           accreditations: [
-            "Upon completing the training, participants will undergo an assessment of their knowledge, skills, and competency, which must meet a minimum passing score to receive certification. Certificates are issued once **INSTITUTO MEX-COL-USA** has evaluated and confirmed that each participant passed the assessment, with a minimum required score of **80%**.\n\n**Certificate of Attendance and Participation:** Issued by **INSTITUTO MEX-COL-USA**, certifying active participation and completion of the course's theoretical and practical modules, providing academic and professional recognition.\n\n**Diploma:** INSTITUTO MEX-COL-USA, in partnership with the American Alliance of Aesthetic Medicine, a registered continuing education provider, and in order to support and formalize your training, will award you a certificate issued by the American Alliance of Aesthetic Medicine of the United States, which is backed by an American university, an institution that adds greater value, prestige and credibility to your professional career.",
+            "Upon completing the online demonstrative training, participants will undergo an assessment of their knowledge, skills, and competency, which must meet a minimum passing score to receive certification. Certificates are issued once **INSTITUTO MEX-COL-USA** has evaluated and confirmed that each participant passed the assessment, with a minimum required score of **80%**.\n\n**Certificate of Attendance and Participation:** Issued by **INSTITUTO MEX-COL-USA**, certifying active participation and completion of the course's theoretical and practical modules, providing academic and professional recognition.\n\n**Diploma:** INSTITUTO MEX-COL-USA, in partnership with the American Alliance of Aesthetic Medicine, a registered continuing education provider, and in order to support and formalize your training, will award you a certificate issued by the American Alliance of Aesthetic Medicine of the United States, which is backed by an American university, an institution that adds greater value, prestige and credibility to your professional career.",
           ],
         },
       },
@@ -488,7 +846,7 @@ export const academicPrograms = {
       courses: [
         {
           title:
-            "Master Class: Four Techniques in Facial Harmonization, Facial Contouring, and Profiling Botulinum Toxin, Hyaluronic Acid, Biostimulators, and PDO Threads",
+            "Master Class: 3 Techniques in Facial Harmonization, Facial Contouring, and Profiling Botulinum Toxin, Hyaluronic Acid, and Biostimulators",
           description:
             "Learn advanced facial harmonization techniques for professional, natural results.",
           image: "@/assets/img-heros/img-hero-cursos/master-class-col.webp",
@@ -514,27 +872,77 @@ export const academicPrograms = {
       courseDetails: {
         "master-class-facial-modeling": {
           title:
-            "Master Class: Four Techniques in Facial Harmonization, Facial Contouring, and Profiling Botulinum Toxin, Hyaluronic Acid, Biostimulators, and PDO Threads",
+            "Master Class: 3 Techniques in Facial Harmonization, Facial Contouring, and Profiling Botulinum Toxin, Hyaluronic Acid, and Biostimulators",
           subtitle:
             "Comprehensive Training in Facial and Body Aesthetic Medicine",
           description:
             "In-person course with 2 theoretical days and 2 intensive practice days. Learn the most innovative techniques in aesthetic medicine with products from the world's best laboratories certified by INVIMA, FDA, and COFEPRIS.",
           heroImage: "@/assets/img-heros/img-hero-cursos/master-class-col.webp",
           format: "In-person",
-          duration: "2 theoretical days and 2 practical days",
+          duration: "4 days, Theory - Practice",
           schedule: "9:00 AM – 7:00 PM approx.",
           location: "Bogotá, Colombia",
           price: "Contact for pricing",
           capacity: "Small groups",
           certification: "Yes",
-          overview: [
-            "Responsible training with the highest standards of safety, ethics, and scientific knowledge",
-            "2-day intensive practice with internationally certified quality products",
-            "Complete protocols on indications, contraindications, and adverse event management",
-            "International certification endorsed by American Alliance of Aesthetic Medicine and SOPEME",
-            "Certificate registered with STPS (Mexico) with curricular validity",
-            "Products included: Juvederm-Allergan, Botox-Allergan, PDO Threads, Harmonyca/Radiesse",
-            "Knowledge, skills, and proficiency evaluation upon completion",
+          seoTitle: "Facial Harmonization Master Class in Bogotá | Mex-Col-USA",
+          seoDescription:
+            "Learn botulinum toxin, hyaluronic acid and biostimulators with hands-on practice on real patients in Bogotá. 4-day in-person course.",
+          seoLine:
+            "4 in-person days in Bogotá · Hands-on practice with real patients · Products included · Certificate from the American Alliance of Aesthetic Medicine (USA), backed by an American university",
+          techniques: [
+            {
+              id: "acido-hialuronico",
+              icon: "syringe",
+              name: "Hyaluronic acid",
+              heading: "**Hyaluronic Acid**",
+            },
+            {
+              id: "toxina-botulinica",
+              icon: "vial",
+              name: "Botulinum toxin",
+              heading: "**Botulinum Toxin**",
+            },
+            {
+              id: "bioestimuladores",
+              icon: "test-tube",
+              name: "Collagen biostimulators",
+              heading: "**Collagen Biostimulators**",
+            },
+          ],
+          // JSON-LD only (city, no fixed venue): no venue card is shown.
+          venue: {
+            name: "Bogotá, Colombia",
+            postalAddress: {
+              addressLocality: "Bogotá",
+              addressCountry: "CO",
+            },
+          },
+          faq: [
+            {
+              question: "Does the course include practice with real patients?",
+              answer: "Yes. Each participant practices on real patients under supervision, with the product included.",
+            },
+            {
+              question: "Who can take the course?",
+              answer: "It is designed for physicians. Hands-on procedures are assigned according to each participant's professional profile and scope of practice.",
+            },
+            {
+              question: "Are the products included?",
+              answer: "Yes. Each participant has the product included to work with their model.",
+            },
+            {
+              question: "What certificate do I receive?",
+              answer: "A Certificate of Attendance and Participation from the institute and a diploma from the American Alliance of Aesthetic Medicine (USA), backed by an American university, upon passing the exam with at least 80%.",
+            },
+            {
+              question: "How long is it and where is it held?",
+              answer: "4 in-person days (2 theoretical and 2 practical) in Bogotá, Colombia, from 9:00 AM to 7:00 PM approx.",
+            },
+            {
+              question: "When is the next date?",
+              answer: "We open groups with limited spots. Message us on WhatsApp to find out the next date.",
+            },
           ],
           targetAudience: {
             title: "Course Intended For",
@@ -542,7 +950,7 @@ export const academicPrograms = {
             description: [
               "Worldwide, numerous complications have arisen in aesthetic medicine treatments, many of them caused by procedures performed by **unqualified or improperly trained personnel**.",
               "At **INSTITUTO MEX-COL-USA**, we take seriously our responsibility to help ensure this kind of negligence doesn't happen anywhere in the world.",
-              "For this reason, we are **committed to training and educating medical professionals and dentists** across their various specialties, ensuring that every treatment is carried out under the **highest standards of safety, ethics, and scientific knowledge**.",
+              "For this reason, we are **committed to training and educating medical professionals** across their various specialties, ensuring that every treatment is carried out under the **highest standards of safety, ethics, and scientific knowledge**.",
               "Our goal is clear: **to train specialists who are prepared to safeguard the health, safety, and well-being of patients in every aesthetic procedure**.",
             ],
           },
@@ -563,13 +971,6 @@ export const academicPrograms = {
                 "Glabella (between the eyebrows)",
                 "Eye contour",
                 "Bunny lines\n",
-                "**PDO Threads (Smooth / Mono)**",
-                "Apply rejuvenation protocols with immediate lifting effects in:",
-                "Jawline",
-                "Double chin",
-                "Abdomen",
-                "Buttocks",
-                "Other body areas\n",
                 "**Collagen Biostimulators**",
                 "Learn about the main biostimulators available on the market and their application in:",
                 "Arms",
@@ -583,22 +984,15 @@ export const academicPrograms = {
             },
           ],
           includes: [
-            "Hyaluronic Acid Juvederm–Allergan (FDA, INVIMA, COFEPRIS certified)",
-            "Botulinum Toxin Botox–Allergan (FDA, INVIMA, COFEPRIS certified)",
-            "PDO Threads, Smooth or Mono (internationally certified)",
-            "Biostimulator Harmonyca or Radiesse (internationally certified)",
+            "Hyaluronic Acid (FDA, INVIMA, COFEPRIS certified)",
+            "Botulinum Toxin (FDA, INVIMA, COFEPRIS certified)",
+            "Biostimulator (internationally certified)",
             "Complete educational materials",
             "International certificate upon successful completion",
             "Access to hands-on practice with real patients",
           ],
-          prerequisites: [
-            "Professional degree in Medicine or Dentistry",
-            "Valid professional license",
-            "Commitment to patient ethics and safety",
-            "No prior experience in aesthetic medicine required",
-          ],
           accreditations: [
-            "**Accreditations and Institutional Support:**\n\nOur courses and continuing education programs, as part of continuing education, are registered with the Secretariat of Labor and Social Welfare (Mexico). At the end of the practical training, participants will undergo an evaluation of knowledge, skills, and competencies, which must meet a minimum score to qualify for certification. Certificates are issued once **INSTITUTO MEX-COL-USA** verifies successful completion with a minimum passing score of **80%**.\n\n**Certificate of Attendance and Participation:** Issued by **INSTITUTO MEX-COL-USA**, confirming active participation and completion of theoretical-practical modules, providing academic and formative support.\n\n**Diploma:** INSTITUTO MEX-COL-USA, in partnership with the American Alliance of Aesthetic Medicine, a registered continuing education provider, and in order to support and formalize your training, will award you a certificate issued by the American Alliance of Aesthetic Medicine of the United States, which is backed by an American university, an institution that adds greater value, prestige and credibility to your professional career.",
+            "**Accreditations and Institutional Support:**\n\nAt the end of your training, you will take a knowledge and skills assessment. A minimum score of **80%** is required to obtain certification.\n\n• **Certificate of Attendance and Participation:**\nIssued by **INSTITUTO MEX-COL-USA**, certifying active participation and completion of the theoretical and practical modules.\n\n• **Diploma:**\nINSTITUTO MEX-COL-USA, in partnership with the American Alliance of Aesthetic Medicine, a registered continuing education provider, and in order to support and formalize your training, will award you a certificate issued by the American Alliance of Aesthetic Medicine of the United States, which is backed by an American university, an institution that adds greater value, prestige and credibility to your professional career.",
           ],
           productQuality: {
             title: "Quality Products and Guaranteed Safety",
@@ -630,10 +1024,59 @@ export const academicPrograms = {
             "2-day online course on advanced Serum Therapy techniques and Regenerative Medicine principles with a practical and safe approach.",
           heroImage: "@/assets/img-heros/img-hero-cursos/suero-col.webp",
           format: "Online",
-          duration: "2 days",
+          duration: "2 days, theoretical-practical, demonstrative, online",
           schedule: "9:00 AM – 6:00 PM (approx.)",
           location: "Online",
           certification: "Yes",
+          seoTitle: "Online IV Therapy Course in Colombia | Mex-Col-USA",
+          seoDescription:
+            "Live online course in IV therapy, chelation and regenerative medicine for physicians in Colombia: stem cells, exosomes and placenta. 2 days.",
+          seoLine:
+            "2-day live online course · For medical professionals · Course recordings included · Diploma from the American Alliance of Aesthetic Medicine of the United States, backed by an American university",
+          // Online course: JSON-LD with courseMode "Online" and no location.
+          courseMode: "Online",
+          // Structure by days: each technique is a full curriculum day.
+          structureByDays: true,
+          techniques: [
+            {
+              id: "sueroterapia",
+              icon: "droplets",
+              name: "Intravenous therapy",
+              heading: "**Day 1 – Intravenous Therapy Theoretical Foundations**",
+            },
+            {
+              id: "medicina-regenerativa",
+              icon: "dna",
+              name: "Regenerative medicine",
+              heading: "**Day 2 – Regenerative Medicine Theoretical Foundations**",
+            },
+          ],
+          faq: [
+            {
+              question: "Is the course online?",
+              answer: "Yes. It is a 2-day live online course, from 9:00 AM to 6:00 PM approx.",
+            },
+            {
+              question: "Who can take the course?",
+              answer: "It is intended for medical professionals.",
+            },
+            {
+              question: "What topics are covered?",
+              answer: "Day 1 covers intravenous therapy: neurostimulation, cellular oxygenation, immune system, metabolism and heavy metal removal. Day 2 covers regenerative medicine: mesenchymal stem cells, exosomes, placenta implants and basic chelation.",
+            },
+            {
+              question: "What does the course include?",
+              answer: "Reference and study material, live demonstrative practice and course recordings.",
+            },
+            {
+              question: "What certificate do I receive?",
+              answer: "Certificate of Attendance and Participation from the institute and a diploma from the American Alliance of Aesthetic Medicine of the United States, backed by an American university, upon passing the evaluation with a minimum of 80%.",
+            },
+            {
+              question: "When is the next date?",
+              answer: "We open groups with limited spots. Message us on WhatsApp to find out the next date.",
+            },
+          ],
           targetAudience: {
             title: "Course Intended For:",
             highlighted: "Medical Professionals",
@@ -665,7 +1108,7 @@ export const academicPrograms = {
             "Access to course recordings",
           ],
           accreditations: [
-            "**Accreditations and Institutional Support**\n\nAll our training programs and continuing education courses are registered with the **Mexican Secretariat of Labor and Social Welfare (STPS)**.\n\nAt the end of the training, participants will undergo an evaluation of knowledge, skills, and competencies, which must be passed with a **minimum score of 80%** to obtain certification.\n\nCertificates are issued once **INSTITUTO MEX-COL-USA** has verified and officially reported satisfactory completion.\n\n**Certificate of Attendance and Participation:**\nIssued by **INSTITUTO MEX-COL-USA**, this document certifies active participation and completion of both theoretical and practical modules, providing academic and professional recognition.\n\n**Diploma:**\nINSTITUTO MEX-COL-USA, in partnership with the American Alliance of Aesthetic Medicine, a registered continuing education provider, and in order to support and formalize your training, will award you a certificate issued by the American Alliance of Aesthetic Medicine of the United States, which is backed by an American university, an institution that adds greater value, prestige and credibility to your professional career.",
+            "**Accreditations and Institutional Support**\n\nAt the end of the online training, participants will undergo an evaluation of knowledge, skills, and competencies, which must be passed with a **minimum score of 80%** to obtain certification.\n\nCertificates are issued once **INSTITUTO MEX-COL-USA** has verified and officially reported satisfactory completion.\n\n**Certificate of Attendance and Participation:**\nIssued by **INSTITUTO MEX-COL-USA**, this document certifies active participation and completion of both theoretical and practical modules, providing academic and professional recognition.\n\n**Diploma:**\nINSTITUTO MEX-COL-USA, in partnership with the American Alliance of Aesthetic Medicine, a registered continuing education provider, and in order to support and formalize your training, will award you a certificate issued by the American Alliance of Aesthetic Medicine of the United States, which is backed by an American university, an institution that adds greater value, prestige and credibility to your professional career.",
           ],
           productQuality: {
             title: "Quality Products and Safety Assurance",
@@ -689,6 +1132,41 @@ export const academicPrograms = {
           price: "Contact for pricing",
           capacity: "Limited enrollment",
           certification: "Yes",
+          seoTitle: "Online 3-Point Mini Lifting Course in Colombia | Mex-Col-USA",
+          seoDescription:
+            "2-day live online course for physicians in Colombia: minimally invasive 3-Point Mini Lifting facial rejuvenation technique.",
+          seoLine:
+            "2-day live online course · Video demonstration of the technique · For plastic surgeons and specialist physicians · Diploma from the American Alliance of Aesthetic Medicine of the United States, backed by an American university",
+          // Online course: JSON-LD with courseMode "Online" and no location.
+          courseMode: "Online",
+          // Single-block curriculum: its paragraphs without repeating the title.
+          structureSingleBlock: true,
+          faq: [
+            {
+              question: "Is the course online?",
+              answer: "Yes. It is a 2-day live online course, from 9:00 AM to 7:00 PM approx. The technique is demonstrated on video.",
+            },
+            {
+              question: "Who can take the course?",
+              answer: "It is intended for plastic surgeons. It is also suitable for specialist physicians who have a plastic surgeon at their clinic.",
+            },
+            {
+              question: "What topics are covered?",
+              answer: "History of facial rejuvenation techniques, facial anatomy, current rhytidoplasty techniques and their drawbacks, patient assessment and selection, applied surgical technique and clinical cases.",
+            },
+            {
+              question: "What does the course include?",
+              answer: "Reference and study material, and a practice video.",
+            },
+            {
+              question: "What certificate do I receive?",
+              answer: "Certificate of Attendance and Participation from the institute and a diploma from the American Alliance of Aesthetic Medicine of the United States, backed by an American university, upon passing the evaluation with a minimum of 80%.",
+            },
+            {
+              question: "When is the next date?",
+              answer: "We open groups with limited spots. Message us on WhatsApp to find out the next date.",
+            },
+          ],
           targetAudience: {
             title: "Course Directed For:",
             highlighted: "Plastic Surgeon",
@@ -710,10 +1188,9 @@ export const academicPrograms = {
           includes: [
             "Reference and study materials",
             "Practice video",
-            "Practice supplies and materials",
           ],
           accreditations: [
-            "Upon completing the training, participants will undergo an assessment of their knowledge, skills, and competency, which must meet a minimum passing score to receive certification. Certificates are issued once **INSTITUTO MEX-COL-USA** has evaluated and confirmed that each participant passed the assessment, with a minimum required score of **80%**.\n\n**Certificate of Attendance and Participation:** Issued by **INSTITUTO MEX-COL-USA**, certifying active participation and completion of the course's theoretical and practical modules, providing academic and professional recognition.\n\n**Diploma:** INSTITUTO MEX-COL-USA, in partnership with the American Alliance of Aesthetic Medicine, a registered continuing education provider, and in order to support and formalize your training, will award you a certificate issued by the American Alliance of Aesthetic Medicine of the United States, which is backed by an American university, an institution that adds greater value, prestige and credibility to your professional career.",
+            "Upon completing the online demonstrative training, participants will undergo an assessment of their knowledge, skills, and competency, which must meet a minimum passing score to receive certification. Certificates are issued once **INSTITUTO MEX-COL-USA** has evaluated and confirmed that each participant passed the assessment, with a minimum required score of **80%**.\n\n**Certificate of Attendance and Participation:** Issued by **INSTITUTO MEX-COL-USA**, certifying active participation and completion of the course's theoretical and practical modules, providing academic and professional recognition.\n\n**Diploma:** INSTITUTO MEX-COL-USA, in partnership with the American Alliance of Aesthetic Medicine, a registered continuing education provider, and in order to support and formalize your training, will award you a certificate issued by the American Alliance of Aesthetic Medicine of the United States, which is backed by an American university, an institution that adds greater value, prestige and credibility to your professional career.",
           ],
         },
       },

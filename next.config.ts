@@ -22,6 +22,8 @@ const nextConfig = {
       { source: '/academic-programs/usa', destination: '/academic-programs/', permanent: true },
       { source: '/academic-programs/mexico', destination: '/academic-programs/', permanent: true },
       { source: '/academic-programs/colombia', destination: '/academic-programs/', permanent: true },
+      // Master class USA: dirección anterior (con número) a la nueva.
+      { source: '/academic-programs/usa/master-class-4-techniques/:path*', destination: '/academic-programs/usa/master-class-facial-harmonization/', permanent: true },
     ];
   },
 };

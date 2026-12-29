@@ -15,7 +15,7 @@ export const home = {
       {
         country: "USA",
         course:
-          "Master class 4 técnicas armonización, modelación y perfilación facial “toxina botulínica / ácido hialurónico / bioestimuladores / hilos PDO”",
+          "Master class 3 técnicas armonización, modelación y perfilación facial “toxina botulínica / ácido hialurónico / bioestimuladores”",
         description:
           "Aprende técnicas avanzadas de armonización facial con resultados profesionales a través de capacitación práctica.",
         image: "https://picsum.photos/seed/usa/600/400",
