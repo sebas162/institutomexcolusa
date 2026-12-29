@@ -496,8 +496,8 @@ export const academicPrograms = {
           capacity: "Inscripción limitada",
           certification: "Sí",
           seoTitle: "Curso de Glúteos 3D en Houston | Instituto Mex-Col-USA",
-          seoDescription: "Glúteos 3D con bioestimuladores de colágeno: valoración, anatomía, técnicas y seguridad. 1 día demostrativo en Houston. Curso presencial para médicos.",
-          seoLine: "1 día presencial en Houston · Demostración en vivo · Material digital de apoyo · Diploma de la Alianza Americana de Medicina Estética de Estados Unidos, respaldada por una universidad americana",
+          seoDescription: "Glúteos 3D con bioestimuladores de colágeno: valoración, anatomía, técnicas y seguridad. 1 día práctico en Houston. Curso presencial para médicos.",
+          seoLine: "1 día presencial en Houston · Práctica con pacientes reales · Producto incluido · Constancia por la Alianza Americana de Medicina Estética de Estados Unidos, respaldada por una universidad americana",
           structureLabel: "Día 1 – Teórico-práctico",
           structureIntro: "Un día intensivo para valorar, planear y abordar la remodelación glútea tridimensional con bioestimuladores de colágeno, con enfoque en anatomía y seguridad clínica.",
           techniques: [
@@ -544,7 +544,7 @@ export const academicPrograms = {
               lead: "Prevención, signos de alarma y pacientes con antecedente de biopolímeros.",
             },
           ],
-          structureNote: "Cierra con análisis de casos clínicos, demostración en vivo y examen de evaluación.",
+          structureNote: "Cierra con análisis de casos clínicos, práctica con pacientes reales y examen de evaluación.",
           venue: {
             name: "Instituto Mex-Col-USA, sede Houston",
             city: "Houston, Texas, USA",
@@ -560,15 +560,15 @@ export const academicPrograms = {
           faq: [
             {
               question: "¿El curso incluye práctica con pacientes reales?",
-              answer: "No. En Estados Unidos la práctica es demostrativa: el director médico realiza cada técnica en vivo y los participantes observan, por regulación y licencias.",
+              answer: "Sí. Después de la parte teórica, cada participante trabaja con su paciente bajo supervisión docente.",
             },
             {
               question: "¿Quién puede tomar el curso?",
               answer: "Está dirigido únicamente a médicos.",
             },
             {
-              question: "¿Qué incluye el curso?",
-              answer: "Material digital de apoyo y la demostración en vivo de cada técnica.",
+              question: "¿Los productos están incluidos?",
+              answer: "Sí. Cada participante tiene incluido el producto para trabajar con su paciente.",
             },
             {
               question: "¿Qué certificado recibo?",
@@ -593,15 +593,13 @@ export const academicPrograms = {
             "Para la participación en el curso, estos requisitos no serán solicitados por la institución, siendo su cumplimiento responsabilidad exclusiva del profesional participante.",
           ],
           includes: [
-            "Demostración en vivo de cada técnica por el director médico",
-            "**Material de Apoyo Digital**\n\nAl finalizar el curso, los participantes recibirán un paquete de material de referencia y estudio, que incluye:",
-            "Libros y artículos especializados",
-            "Formatos de **consentimiento informado**",
-            "Guías de evaluación de pacientes",
-            "✨ *Todo el material será enviado a los estudiantes al finalizar el curso*",
+            "Bioestimulador de colágeno (certificados internacionales)",
+            "Material didáctico completo",
+            "Certificado internacional al aprobar",
+            "Acceso a práctica con pacientes reales",
           ],
           accreditations: [
-            "**Avales y Respaldos Institucionales:**\n\nAl finalizar la práctica de su capacitación, le será aplicada una evaluación de conocimiento, habilidades y destreza, la cual está sujeta al puntaje mínimo para obtener su certificado. Dicho certificado se expide una vez que **INSTITUTO MEX-COL-USA** haya evaluado y reportado que la evaluación fue aprobada por cada asistente, con un porcentaje mínimo del **80%**\n\n• **Constancia de Asistencia y Participación:**\nEmitida por **INSTITUTO MEX-COL-USA**,  certifica la participación activa y el cumplimiento de los módulos teórico-demostrativos del curso, brindando respaldo académico y formativo.\n\n• **Diploma:**\nINSTITUTO MEX-COL-USA, en convenio con la Alianza Americana de Medicina Estética, en su calidad de entidad registrada como educación continua, con el fin de respaldar y formalizar tu proceso de capacitación, será acreedor a una constancia por la Alianza Americana de Medicina Estética de Estados Unidos, misma que está respaldada por una universidad americana, institución que aportará mayor valor, prestigio y credibilidad a tu trayectoria profesional.",
+            "**Avales y Respaldos Institucionales:**\n\nAl finalizar la práctica de su capacitación, le será aplicada una evaluación de conocimiento, habilidades y destreza, la cual está sujeta al puntaje mínimo para obtener su certificado. Dicho certificado se expide una vez que **INSTITUTO MEX-COL-USA** haya evaluado y reportado que la evaluación fue aprobada por cada asistente, con un porcentaje mínimo del **80%**\n\n• **Constancia de Asistencia y Participación:**\nEmitida por **INSTITUTO MEX-COL-USA**,  certifica la participación activa y el cumplimiento de los módulos teórico-prácticos del curso, brindando respaldo académico y formativo.\n\n• **Diploma:**\nINSTITUTO MEX-COL-USA, en convenio con la Alianza Americana de Medicina Estética, en su calidad de entidad registrada como educación continua, con el fin de respaldar y formalizar tu proceso de capacitación, será acreedor a una constancia por la Alianza Americana de Medicina Estética de Estados Unidos, misma que está respaldada por una universidad americana, institución que aportará mayor valor, prestigio y credibilidad a tu trayectoria profesional.",
           ],
           productQuality: {
             title: "Productos de Calidad y Seguridad Garantizada",

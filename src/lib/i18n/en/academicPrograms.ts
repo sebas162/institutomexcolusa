@@ -496,8 +496,8 @@ export const academicPrograms = {
           capacity: "Limited enrollment",
           certification: "Yes",
           seoTitle: "3D Gluteal Course in Houston | Instituto Mex-Col-USA",
-          seoDescription: "3D gluteal remodeling with collagen biostimulators: assessment, anatomy, techniques and safety. 1 demonstrative day in Houston. In-person, for physicians.",
-          seoLine: "1 in-person day in Houston · Live demonstration · Digital support material · Diploma from the American Alliance of Aesthetic Medicine (USA), backed by an American university",
+          seoDescription: "3D gluteal remodeling with collagen biostimulators: assessment, anatomy, techniques and safety. 1 hands-on day in Houston. In-person, for physicians.",
+          seoLine: "1 in-person day in Houston · Hands-on practice with real patients · Product included · Certificate from the American Alliance of Aesthetic Medicine (USA), backed by an American university",
           structureLabel: "Day 1 – Theoretical-practical",
           structureIntro: "An intensive day to assess, plan and approach three-dimensional gluteal remodeling with collagen biostimulators, with a focus on anatomy and clinical safety.",
           techniques: [
@@ -544,7 +544,7 @@ export const academicPrograms = {
               lead: "Prevention, warning signs and patients with a history of biopolymers.",
             },
           ],
-          structureNote: "It closes with clinical case analysis, a live demonstration and an evaluation exam.",
+          structureNote: "It closes with clinical case analysis, hands-on practice with real patients and an evaluation exam.",
           venue: {
             name: "Instituto Mex-Col-USA, Houston campus",
             city: "Houston, Texas, USA",
@@ -560,15 +560,15 @@ export const academicPrograms = {
           faq: [
             {
               question: "Does the course include practice on real patients?",
-              answer: "No. In the United States the practice is demonstrative: the medical director performs each technique live and participants observe, due to regulations and licensing.",
+              answer: "Yes. After the theoretical part, each participant works with their patient under faculty supervision.",
             },
             {
               question: "Who can take the course?",
               answer: "It is designed exclusively for physicians.",
             },
             {
-              question: "What does the course include?",
-              answer: "Digital support material and a live demonstration of each technique.",
+              question: "Are products included?",
+              answer: "Yes. Each participant has the product included to work with their patient.",
             },
             {
               question: "What certificate do I receive?",
@@ -593,15 +593,13 @@ export const academicPrograms = {
             "These requirements will not be requested by the institution for participation in the course; compliance with them is the sole responsibility of the participating professional.",
           ],
           includes: [
-            "Live demonstration of each technique by the medical director",
-            "**Digital Support Material**\n\nAt the end of the course, participants will receive a reference and study material package, which includes:",
-            "Specialized books and articles",
-            "**Informed consent** templates",
-            "Patient evaluation guides",
-            "✨ *All materials will be sent to students upon course completion*",
+            "Collagen biostimulator (international certifications)",
+            "Complete educational materials",
+            "International certificate upon completion",
+            "Hands-on practice with real patients",
           ],
           accreditations: [
-            "**Accreditations and Institutional Support:**\n\nAt the end of your training, you will take a knowledge and skills assessment. A minimum score of **80%** is required to obtain certification.\n\n• **Certificate of Attendance and Participation:**\nIssued by **INSTITUTO MEX-COL-USA**, certifying active participation and completion of the theoretical and demonstrative modules.\n\n• **Diploma:**\nINSTITUTO MEX-COL-USA, in partnership with the American Alliance of Aesthetic Medicine, a registered continuing education provider, and in order to support and formalize your training, will award you a certificate issued by the American Alliance of Aesthetic Medicine of the United States, which is backed by an American university, an institution that adds greater value, prestige and credibility to your professional career.",
+            "**Accreditations and Institutional Support:**\n\nAt the end of your training, you will take a knowledge and skills assessment. A minimum score of **80%** is required to obtain certification.\n\n• **Certificate of Attendance and Participation:**\nIssued by **INSTITUTO MEX-COL-USA**, certifying active participation and completion of the theoretical and practical modules.\n\n• **Diploma:**\nINSTITUTO MEX-COL-USA, in partnership with the American Alliance of Aesthetic Medicine, a registered continuing education provider, and in order to support and formalize your training, will award you a certificate issued by the American Alliance of Aesthetic Medicine of the United States, which is backed by an American university, an institution that adds greater value, prestige and credibility to your professional career.",
           ],
           productQuality: {
             title: "Quality Products and Guaranteed Safety Standards",
