@@ -23,6 +23,8 @@ import MasterClassUSA from "@/assets/img-heros/img-hero-cursos/master-class-usa.
 import SueroUSA from "@/assets/img-heros/img-hero-cursos/suero-usa.webp";
 import MiniLiftingUSA from "@/assets/img-heros/img-hero-cursos/mini-lifting-usa.webp";
 import FlebotomiaUSA from "@/assets/img-heros/img-hero-cursos/flebotomia-usa.webp";
+import Gluteos3DMX from "@/assets/img-heros/img-hero-cursos/gluteos-3d-mx.webp";
+import Gluteos3DUSA from "@/assets/img-heros/img-hero-cursos/gluteos-3d-usa.webp";
 
 // Slug-to-image mapping
 const courseHeroMap: Record<string, any> = {
@@ -44,11 +46,9 @@ const courseHeroMap: Record<string, any> = {
 };
 
 // Cursos con el mismo slug en varios países: imagen por país.
-// Curso de glúteos 3D: portada TEMPORAL (la de Armonización de cada país)
-// hasta tener la definitiva.
 const courseHeroMapByCountry: Record<string, Record<string, any>> = {
-  mexico: { "3d-gluteal-remodeling-course": MasterClassMX },
-  usa: { "3d-gluteal-remodeling-course": MasterClassUSA },
+  mexico: { "3d-gluteal-remodeling-course": Gluteos3DMX },
+  usa: { "3d-gluteal-remodeling-course": Gluteos3DUSA },
 };
 
 /**
