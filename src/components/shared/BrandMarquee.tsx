@@ -13,7 +13,6 @@ import img7 from "@/assets/logos-marcas/image-20250917-235949.webp";
 import img8 from "@/assets/logos-marcas/image-20250918-000534.webp";
 import img9 from "@/assets/logos-marcas/logos-2.webp";
 import logoMarca1 from "@/assets/logos-marcas/logo-marca-1.webp";
-import logoMarca2 from "@/assets/logos-marcas/logo-marca-2.webp";
 
 const logos: StaticImageData[] = [
   img1,
@@ -26,7 +25,6 @@ const logos: StaticImageData[] = [
   img8,
   img9,
   logoMarca1,
-  logoMarca2,
 ];
 
 export default function BrandMarquee() {
