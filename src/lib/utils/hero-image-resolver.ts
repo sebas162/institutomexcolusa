@@ -25,6 +25,9 @@ import MiniLiftingUSA from "@/assets/img-heros/img-hero-cursos/mini-lifting-usa.
 import FlebotomiaUSA from "@/assets/img-heros/img-hero-cursos/flebotomia-usa.webp";
 import Gluteos3DMX from "@/assets/img-heros/img-hero-cursos/gluteos-3d-mx.webp";
 import Gluteos3DUSA from "@/assets/img-heros/img-hero-cursos/gluteos-3d-usa.webp";
+import MedRegenMX from "@/assets/img-heros/img-hero-cursos/medicina-regenerativa-mx.webp";
+import MedRegenUSA from "@/assets/img-heros/img-hero-cursos/medicina-regenerativa-usa.webp";
+import MedRegenCol from "@/assets/img-heros/img-hero-cursos/medicina-regenerativa-col.webp";
 
 // Slug-to-image mapping
 const courseHeroMap: Record<string, any> = {
@@ -49,13 +52,13 @@ const courseHeroMap: Record<string, any> = {
 const courseHeroMapByCountry: Record<string, Record<string, any>> = {
   mexico: {
     "3d-gluteal-remodeling-course": Gluteos3DMX,
-    "advanced-regenerative-medicine-course": SueroMX,
+    "advanced-regenerative-medicine-course": MedRegenMX,
   },
   usa: {
     "3d-gluteal-remodeling-course": Gluteos3DUSA,
-    "advanced-regenerative-medicine-course": SueroUSA,
+    "advanced-regenerative-medicine-course": MedRegenUSA,
   },
-  colombia: { "advanced-regenerative-medicine-course": SueroCol },
+  colombia: { "advanced-regenerative-medicine-course": MedRegenCol },
 };
 
 /**
