@@ -21,6 +21,11 @@ import MiniLiftingUSA from "@/assets/img-heros/img-hero-cursos/mini-lifting-usa.
 import MiniLiftingMX from "@/assets/img-heros/img-hero-cursos/mini-lifting-mx.webp";
 import MiniLiftingCol from "@/assets/img-heros/img-hero-cursos/mini-lifting-col.webp";
 import FlebotomiaUSA from "@/assets/img-heros/img-hero-cursos/flebotomia-usa.webp";
+import Gluteos3DMX from "@/assets/img-heros/img-hero-cursos/gluteos-3d-mx.webp";
+import Gluteos3DUSA from "@/assets/img-heros/img-hero-cursos/gluteos-3d-usa.webp";
+import MedRegenMX from "@/assets/img-heros/img-hero-cursos/medicina-regenerativa-mx.webp";
+import MedRegenUSA from "@/assets/img-heros/img-hero-cursos/medicina-regenerativa-usa.webp";
+import MedRegenCol from "@/assets/img-heros/img-hero-cursos/medicina-regenerativa-col.webp";
 
 // Mapeo de rutas de imágenes a imports
 const imageMap: Record<string, any> = {
@@ -34,6 +39,11 @@ const imageMap: Record<string, any> = {
   "@/assets/img-heros/img-hero-cursos/mini-lifting-mx.webp": MiniLiftingMX,
   "@/assets/img-heros/img-hero-cursos/mini-lifting-col.webp": MiniLiftingCol,
   "@/assets/img-heros/img-hero-cursos/flebotomia-usa.webp": FlebotomiaUSA,
+  "@/assets/img-heros/img-hero-cursos/gluteos-3d-mx.webp": Gluteos3DMX,
+  "@/assets/img-heros/img-hero-cursos/gluteos-3d-usa.webp": Gluteos3DUSA,
+  "@/assets/img-heros/img-hero-cursos/medicina-regenerativa-mx.webp": MedRegenMX,
+  "@/assets/img-heros/img-hero-cursos/medicina-regenerativa-usa.webp": MedRegenUSA,
+  "@/assets/img-heros/img-hero-cursos/medicina-regenerativa-col.webp": MedRegenCol,
 };
 
 type Country = "usa" | "mexico" | "colombia";

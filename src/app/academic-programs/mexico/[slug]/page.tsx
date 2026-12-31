@@ -43,6 +43,8 @@ export async function generateStaticParams() {
     { slug: "facial-harmonization-course" },
     { slug: "intravenous-therapy-mexico" },
     { slug: "mini-lifting-techniques" },
+    { slug: "3d-gluteal-remodeling-course" },
+    { slug: "advanced-regenerative-medicine-course" },
   ];
 }
 
@@ -99,7 +101,7 @@ export default async function Page({
           name: "Instituto Mex-Col-USA",
           sameAs: "https://www.institutomexcolusa.com/",
         },
-        image: `${baseUrl}${resolveHeroImage(slug).src}`,
+        image: `${baseUrl}${resolveHeroImage(slug, "mexico").src}`,
         ...(separateBreadcrumb ? {} : { breadcrumb: breadcrumbList }),
         ...(courseDetails.duration
           ? {

@@ -126,7 +126,7 @@ export default function ClientPage({ slug }: { slug: string }) {
       >
         <div className="absolute inset-0">
           <OptimizedImage
-            src={resolveHeroImage(slug)}
+            src={resolveHeroImage(slug, "mexico")}
             alt={courseDetails.title}
             className="absolute inset-0 w-full h-full object-cover"
             priority
@@ -201,7 +201,7 @@ export default function ClientPage({ slug }: { slug: string }) {
                       href={`#${technique.id}`}
                       className="inline-flex items-center rounded-full border border-white/40 bg-white/10 px-4 py-1.5 text-sm font-medium text-white backdrop-blur-sm transition-colors duration-200 hover:bg-white/25 hover:border-white/60"
                     >
-                      {technique.name}
+                      {technique.chip || technique.name}
                     </a>
                   ))}
                 </nav>
@@ -310,7 +310,8 @@ export default function ClientPage({ slug }: { slug: string }) {
 
                 {courseDetails.location &&
                   (slug === "mini-lifting-techniques" ||
-                    slug === "facial-harmonization-course") && (
+                    slug === "facial-harmonization-course" ||
+                    slug === "3d-gluteal-remodeling-course") && (
                     <div className="flex items-start gap-3">
                       <MapPin className="h-5 w-5 text-primary mt-0.5" />
                       <div>
@@ -415,6 +416,21 @@ export default function ClientPage({ slug }: { slug: string }) {
                         </p>
                       ))}
                   </div>
+                  {/* Aviso regulatorio opcional (regulatoryNotice) */}
+                  {(courseDetails as any).regulatoryNotice && (
+                    <div className="space-y-3">
+                      {(courseDetails as any).regulatoryNotice.map(
+                        (paragraph: string, idx: number) => (
+                          <p
+                            key={idx}
+                            className="text-sm text-[#475569] leading-relaxed"
+                          >
+                            {formatText(paragraph)}
+                          </p>
+                        ),
+                      )}
+                    </div>
+                  )}
                 </CardContent>
               </Card>
             )}
